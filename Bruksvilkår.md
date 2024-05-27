@@ -1,4 +1,5 @@
-Her beskriver vi bruksvilkårene for kommunelegen - i stor grad handler det om å redusere at data kommer på avveie og at alt går riktig for seg.
+Her beskriver vi bruksvilkårene for kommunelegen - i stor grad handler det om å redusere sjansen for at data kommer på avveie og bidra at alt går riktig for seg. Dette er ikke det samme som de formelle avtalene som eventuelt må underskrives: Etter smittevernloven §2-8-8 har kommunelegen rett på data - men FHI må og forhindre at data ved en misforståelse blir delt med noen som ikke har det.
+
 27.5.23 Denne siden er på ingen måte ferdig!!!
 
 ## Hva må du huske på som bruker
