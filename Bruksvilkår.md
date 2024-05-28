@@ -5,8 +5,8 @@ Her beskriver vi bruksvilkårene for kommunelegen - i stor grad handler det om �
 ## Hva må du huske på som bruker
 
 - De statistikkene du ser regnes som personsensitive og du kan derfor
-   - Dele dem med andre
-   - Ta kopier eller skjermbilder av dem 
+   - IKKE dele dem med andre
+   - IKKE ta kopier eller skjermbilder av dem 
 
 ## Formelle avtaler
 <Her kommer en beskrivelse av hvilke formelle avtaler som må være på plass før du kan slippe inn i tjenesten>
