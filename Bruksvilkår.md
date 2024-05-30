@@ -7,8 +7,8 @@ Her beskriver vi bruksvilkårene for kommunelegen - i stor grad handler det om �
 De statistikkene du ser regnes som personsensitive i situasjoner der små tall (eller andeler opp mot 1) gjør det mulig å identifisere enkeltindivider om man har tilgang til mer data. Definisjonen her er både juridisk og teknisk komplisert så all statistikk skal regenes som sensitiv.
 
 - I praksis vil det som regel bety at du 
-   - IKKE kan dele dem med andre
-   - IKKE kan ta kopier eller skjermbilder av statistikker
+   - IKKE kan dele statistikkene med andre
+   - IKKE kan ta kopier eller skjermbilder av statistikker ut av FIDA systemet
 
 
 Det er kommuneoverlegen som er ansvarlig for at oppbevaring av data skjer i tråd med lovbestemt taushetsplikt, og innenfor de rettslige vilkår som følger av [smittevernloven §2-2](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_2#KAPITTEL_2) åttende ledd, jf. [§1-1](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_1#KAPITTEL_1).
