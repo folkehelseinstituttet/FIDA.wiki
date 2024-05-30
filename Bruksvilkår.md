@@ -2,11 +2,17 @@ Her beskriver vi bruksvilkårene for kommunelegen - i stor grad handler det om �
 
 27.5.23 Denne siden er på ingen måte ferdig!!!
 
-## Hva må du huske på som bruker
+## Hva må du huske på som kommuneoverlege
 
-- De statistikkene du ser regnes som personsensitive og du kan derfor
-   - IKKE dele dem med andre
-   - IKKE ta kopier eller skjermbilder av dem 
+De statistikkene du ser regnes som personsensitive i situasjoner der små tall (eller andeler opp mot 1) gjør det mulig å identifisere enkeltindivider om man har tilgang til mer data. Definisjonen her er både juridisk og teknisk komplisert så all statistikk skal regenes som sensitiv.
+
+- I praksis vil det som regel bety at du 
+   - IKKE kan dele dem med andre
+   - IKKE kan ta kopier eller skjermbilder av statistikker
+
+
+Det er kommuneoverlegen som er ansvarlig for at oppbevaring av data skjer i tråd med lovbestemt taushetsplikt, og innenfor de rettslige vilkår som følger av [smittevernloven §2-2](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_2#KAPITTEL_2) åttende ledd, jf. [§1-1](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_1#KAPITTEL_1).
+
 
 ## Formelle avtaler
 <Her kommer en beskrivelse av hvilke formelle avtaler som må være på plass før du kan slippe inn i tjenesten>
