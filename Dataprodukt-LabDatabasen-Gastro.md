@@ -1,0 +1,1 @@
+Se og [Dataprodukt LabDatabasen Luftvei](Dataprodukt-LabDatabasen-Luftvei)
