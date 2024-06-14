@@ -5,6 +5,8 @@ Statistikk fra databasen viser testaktivitet i form av antall positive og negati
 ## Tilgjengelighet
 Ikke tilgjengelig enda.
 
+< Her vil det komme noen lenker >
+
 ## Kontaktinformasjon
 Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 
@@ -38,3 +40,4 @@ Resultatene stammer fra prøver tatt i luftveiene
 - RS-virus
 - SARS-CoV-2
 
+# Eksempeldata
