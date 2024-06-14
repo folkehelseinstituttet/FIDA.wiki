@@ -30,11 +30,11 @@ Ukentlig
 #### Luftvei
 Resultatene stammer fra prøver tatt i luftveiene
 - Adenovirus
-- _Bordetella pertussis_ (kikhoste)
-- _Chlamydia pneumoniae_
+- Bordetella pertussis (kikhoste)
+- Chlamydia pneumoniae
 - Influensavirus
 - Metapneumovirus
-- _Mycoplasma pneumoniae_
+- Mycoplasma pneumoniae
 - Parainfluensavirus
 - Rhinovirus
 - RS-virus
