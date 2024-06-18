@@ -15,7 +15,7 @@ Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens
-- Geografi: Kommunenummer
+- Geografi: Kommunenummer (og dydelsnummer for Bergen og Oslo)
 - Alderskategorier
 - Totalt tester
 - Antall positive tester 
