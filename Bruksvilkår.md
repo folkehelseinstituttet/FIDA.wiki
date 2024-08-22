@@ -15,7 +15,11 @@ Det er kommuneoverlegen som er ansvarlig for at oppbevaring av data skjer i trå
 
 
 ## Formelle avtaler
-<Her kommer en beskrivelse av hvilke formelle avtaler som må være på plass før du kan slippe inn i tjenesten>
+Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
+1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk FHI-tjenester i KS FIKS (avtale mellom KS og kommunen)
+2. Kommune v/ kommunedirektør tildeler rettigheter til ansatte i kommunen (her kommuneoverlege) som skal ha tilgang til applikasjonen (her statistikk for kommuneoverleger) i KS FIKS
+3. Kommune v/ kommunedirektør bekrefter bruksvilkår for bruk av (alle) tjenester som FHI tilbyr (avtale mellom FHI og kommunene)
+
 
 ## DPIA/GDPR/Hjemler
 Her - eventuelt på en annen side - vil det sannsynligvis kommer en lenke til [vurdering av personvernskonsekvenser (DPIA)](https://www.datatilsynet.no/rettigheter-og-plikter/virksomhetenes-plikter/vurdering-av-personvernkonsekvenser/)
