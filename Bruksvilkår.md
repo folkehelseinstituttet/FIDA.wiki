@@ -18,7 +18,9 @@ Det er kommuneoverlegen som er ansvarlig for at oppbevaring av data skjer i trå
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
 1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk FHI-tjenester i KS FIKS (avtale mellom KS og kommunen)
 2. Kommune v/ kommunedirektør tildeler rettigheter til ansatte i kommunen (her kommuneoverlege) som skal ha tilgang til applikasjonen (her statistikk for kommuneoverleger) i KS FIKS
-3. Kommune v/ kommunedirektør bekrefter bruksvilkår for bruk av (alle) tjenester som FHI tilbyr (avtale mellom FHI og kommunene)
+3. Kommune v/ kommunedirektør bekrefter bruksvilkår for bruk av (alle) tjenester som FHI tilbyr (avtale mellom FHI og kommunene) i Altinn (digital signatur av en signaturberettiget, f.eks. kommunedirektør)
+4. Kommuneoverlege logger seg inn i DHIS2 og må bekrefte å ha lest og forstått de viktigste delene av bruksvilkårene (ingen formell avtale men da vet vi sikker at de har sett dem). Bekrefter dem ikke dette får de heller ikke tilgang til DHIS2.
+
 
 
 ## DPIA/GDPR/Hjemler
