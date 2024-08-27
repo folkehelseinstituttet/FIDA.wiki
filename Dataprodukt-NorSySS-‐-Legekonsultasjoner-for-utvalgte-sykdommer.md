@@ -12,12 +12,17 @@ Ikke tilgjengelig
 ## Variabler
 
 **Dimensjoner:**
+
 Kommune
+
 Uke
+
 Aldersgruppe
 
 **Responsvariabler:**
+
 Totalt antall konsultasjoner
+
 Antall konsultasjoner per responskode/sykdom (foreløpig kun influensa, kikhoste og covid19)
 
 ## Oppdatering
