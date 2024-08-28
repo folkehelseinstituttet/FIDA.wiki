@@ -14,4 +14,8 @@ Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare
 ### Når blir data tilgjengelig for alle
 Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at noe data kan bli tilgjengelig alt på slutten av 2024.
 
+### Kommunetilgang
+<Avsnittet er ikke ferdig/diskuteres>
+Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. Det gjøres ved å <beskrivelse kommer her>
+
 
