@@ -16,6 +16,10 @@ Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle lan
 
 ### Kommunetilgang
 <Avsnittet er ikke ferdig/diskuteres>
-Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. Det gjøres ved å <beskrivelse kommer her>
+Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
+
+Det gjøres ved å 
+
+**`Her kommer det en egen beskrivelse av hvordan starte og bruke en app i DHIS2.`**
 
 
