@@ -10,7 +10,7 @@ De statistikkene du ser regnes som personsensitive i situasjoner der små tall (
    - IKKE kan dele statistikkene med andre
    - IKKE kan ta kopier eller skjermbilder av statistikker ut av FIDA systemet
 
-Du skal kun bruke egne egen mobiltelefon/pc til å se på data, og ikke bruke offentlige nett (flyplasser, kafeer) etc.
+Du skal kun bruke egen mobiltelefon/pc til å se på data, og ikke bruke offentlige nett (flyplasser, kafeer) etc.
 
 
 Det er kommuneoverlegen som er ansvarlig for at oppbevaring av data skjer i tråd med lovbestemt taushetsplikt, og innenfor de rettslige vilkår som følger av [smittevernloven §2-2](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_2#KAPITTEL_2) åttende ledd, jf. [§1-1](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_1#KAPITTEL_1).
