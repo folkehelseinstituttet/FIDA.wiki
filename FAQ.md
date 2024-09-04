@@ -3,7 +3,7 @@ FIDA er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-o
 
 
 ### Hva er et dataprodukt?
-Se egen side om [dataprodukter](Dataprodukter)
+Se egen side om [dataprodukter](Dataprodukt)
 
 
 ### Hvordan får jeg tilgang på FIDA
@@ -21,5 +21,16 @@ Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2
 Det gjøres ved å 
 
 **`Her kommer det en egen beskrivelse av hvordan starte og bruke en app i DHIS2.`**
+
+### Når er dataene fra
+Enkleste måte er å se når data er fra er å se på nyeste tidsperiode. Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
+
+DHIS2-tjeneren du bruker laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg 
+grunnet sen rapportering pasientjournal-system/Helfo/laboratoriesystemer.  Se dokumentasjon på dataprodukter for diskusjon om forsinkelser for noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
+
+Bruker med riktige privilegier kan (om logget på DHIS2) se laste-tidspunktene i [denne rapporten](https://internal-fida.fhi.no/dhis-web-maintenance/index.html#/sqlViews/ZetUz5k1X3g). 
+
+Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk finnes i statistikkene.
+
 
 
