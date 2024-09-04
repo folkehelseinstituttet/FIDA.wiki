@@ -6,7 +6,7 @@ FIDA er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-o
 Se egen side om [dataprodukter](Dataprodukt)
 
 
-### Hvordan får jeg tilgang på FIDA
+### Hvordan får jeg tilgang på dataene for kommunen min
 Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare tilgjengelige for 
 1. Utvalgte kommuneleger som er med på piloten får innsyn i sine kommuner og noen nabokommuner
 1. Registrene som leverer data til kommunelegene får innsyn i alle data
