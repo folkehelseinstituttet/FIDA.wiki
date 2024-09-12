@@ -10,6 +10,9 @@ Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdata
 
 Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse ennå)
 
+## Anonymitetsvurderinger
+Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. 
+
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens
