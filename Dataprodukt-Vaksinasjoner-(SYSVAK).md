@@ -1,0 +1,27 @@
+# Kilde
+Statistikk fra [SYSVAK](https://allvis.fhi.no/sysvak/antall-vaksinerte) om vaksinasjon for kommuner i forskjellige aldersgrupper.
+
+## Tilgjengelighet
+Data er enda ikke synlig i løsningen. Her vil det komme lenker til dashboard når det skjer. 
+
+## Kontaktinformasjon
+
+Henvendelser om SYSVAK-registeret kan sendes på e-post til: sysvak@fhi.no
+
+## Anonymitetsvurderinger
+Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. 
+
+For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommune og høy vaksinasjonsdekning. Statistikk fra SYSVAK der antall vaksinerte eller ikke-vaksinerte er under 5, eller nevner er under 10, skal fjernes fra datasettet. Dette gjelder også i tilfeller der det ikke leveres andeler, men der data fra SYSVAK kan sammenstilles med befolkningstall som er offentlig tilgjengelig informasjon. 
+
+
+# Datagrunnlag
+## Variable
+- Antall vaksinerte og antall ikke-vaksinerte i hver gruppe
+- Kommunenummer
+- Alderskategorier
+- Sesong
+
+
+## Oppdateringsfrekvens
+Ikke bestemt.
+
