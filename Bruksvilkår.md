@@ -23,7 +23,3 @@ Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommun
 3. Kommune v/ kommunedirektør bekrefter bruksvilkår for bruk av (alle) tjenester som FHI tilbyr (avtale mellom FHI og kommunene) i Altinn (digital signatur av en signaturberettiget, f.eks. kommunedirektør)
 4. Kommuneoverlege logger seg inn i DHIS2 og må bekrefte å ha lest og forstått de viktigste delene av bruksvilkårene (ingen formell avtale men da vet vi sikker at de har sett dem). Bekrefter dem ikke dette får de heller ikke tilgang til DHIS2.
 
-
-
-## DPIA/GDPR/Hjemler
-Her - eventuelt på en annen side - vil det sannsynligvis kommer en lenke til [vurdering av personvernskonsekvenser (DPIA)](https://www.datatilsynet.no/rettigheter-og-plikter/virksomhetenes-plikter/vurdering-av-personvernkonsekvenser/)
