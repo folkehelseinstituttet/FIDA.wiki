@@ -1,3 +1,11 @@
-I den tidlige fasen av prosjektet vi er, er dataprodukter rett og slett utvalgte statistikker som det og følger med en visualisering til.
+I den tidlige fasen av prosjektet vi er, er dataprodukter rett og slett utvalgte statistikker som det og følger med en eller flere  visualisering til. Brukere vil se dette gjennom [dahboards](Dashboard) som er tilpasset deres behov og rettigheter. 
 
-Se menyen til høyre for eksempler.
+Se menyen til høyre for liste over dataprodukter. Under de forskjellige dataproduktene vil du og finne tekniske detaljer om kvalitet og kontaktinformasjon til de som har levert data (som regel et helseregister). 
+
+Data og statistikker du ser i løsningen er _indirekte_ identifiserbare og regnes som personsensitive etter Personvernforordningen (GDPR). Du har som bruker ansvaret for at denne informasjonen ikke kommer på avveie. Samtidig er du som f.eks kommunelege avhengig av å dokumentere/kommunisere/begrunne valg og blir nødt til å gjøre anonymitetsvurderinger.
+
+# Om anonymitet
+Selv om du i løsningen vil se mye data/statistikker som regnes som personsenstive, er ikke alle statistikker/tall det: Opplysningene vil i noen tilfeller kunne regnes som anonyme, f.eks. dersom de er aggregert på år eller for kommuner med stor befolkning. Anonyme opplysninger er ikke å regne som personopplysninger, og derfor ikke omfattet av personvernregelverket.
+
+Anonymitetsvurderinger må gjøres konkret for bruk av data utenfor løsningen. Se egen side med detaljer om [Anonymitetsvurderinger](Anonymitetsvurderinger).
+
