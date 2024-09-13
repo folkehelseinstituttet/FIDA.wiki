@@ -9,7 +9,7 @@ Data er enda ikke synlig i løsningen. Her vil det komme lenker til dashboard n�
 Henvendelser om SYSVAK-registeret kan sendes på e-post til: sysvak@fhi.no
 
 ## Anonymitetsvurderinger
-Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. 
+Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
 
 For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommune og høy vaksinasjonsdekning. Statistikk fra SYSVAK der antall vaksinerte eller ikke-vaksinerte er under 5, eller nevner er under 10, skal fjernes fra datasettet. Dette gjelder også i tilfeller der det ikke leveres andeler, men der data fra SYSVAK kan sammenstilles med befolkningstall som er offentlig tilgjengelig informasjon. 
 
