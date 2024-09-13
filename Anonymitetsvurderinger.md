@@ -1,4 +1,6 @@
-Data du ser i løsningen er indirekte identifiserbare og regnes som personsensitive etter Personvernforordningen (GDPR). Opplysningene vil i noen tilfeller kunne regnes som anonyme, f.eks. dersom de er aggregert på år eller for kommuner med stor befolkning. Anonyme opplysninger er ikke å regne som personopplysninger, og er derfor ikke omfattet av personvernregelverket. Anonymitetsvurderinger må gjøres konkret for bruk av data utenfor løsningen. 
+**Viktig:** Dersom du trenger råd til anonymitetsvurderinger, se avsnittet om _Kontaktinformasjon_ som du finner på alle [dataprodukter](Dataprodukt).
+
+Data og statistikker du ser i løsningen er indirekte identifiserbare og regnes som personsensitive etter Personvernforordningen (GDPR). Opplysningene vil i noen tilfeller kunne regnes som anonyme, f.eks. dersom de er aggregert på år eller for kommuner med stor befolkning. Anonyme opplysninger er ikke å regne som personopplysninger, og derfor ikke omfattet av personvernregelverket. Anonymitetsvurderinger må gjøres konkret for bruk av data utenfor løsningen. 
 
 # Generelle vurderinger som alltid bør inngå i en anonymitetsvurdering 
 
