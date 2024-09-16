@@ -16,7 +16,7 @@ For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommu
 
 # Datagrunnlag
 ## Variable
-- Antall vaksinerte og antall ikke-vaksinerte i hver gruppe
+- Antall vaksinerte
 - Kommunenummer
 - Alderskategorier
 - Sesong
