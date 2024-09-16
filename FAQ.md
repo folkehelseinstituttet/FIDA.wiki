@@ -11,6 +11,14 @@ Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare
 1. Utvalgte kommuneleger som er med på piloten får innsyn i sine kommuner og noen nabokommuner
 1. Registrene som leverer data til kommunelegene får innsyn i alle data
 
+#### Formelle avtaler som må være på plass
+Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
+1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk FHI-tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
+1. Kommune v/ kommunedirektør tildeler rettigheter til ansatte i kommunen (her kommuneoverlege) som skal ha tilgang til applikasjonen (her statistikk for kommuneoverleger) i KS FIKS. Ofte vil da kommunelegen ta kontakt med den i kommunen som kan gi tilgang (varierer fra kommune til kommune)
+1. Kommuneoverlege logger seg inn i DHIS2 og må bekrefte å ha lest og forstått de viktigste delene av bruksvilkårene (ingen formell avtale men da vet vi sikker at de har sett dem). Bekrefter dem ikke dette får de heller ikke tilgang til DHIS2.
+
+
+
 ### Når blir data tilgjengelig for alle
 Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at noe data kan bli tilgjengelig alt på slutten av 2024.
 
