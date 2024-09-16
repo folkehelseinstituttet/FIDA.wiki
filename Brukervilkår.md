@@ -1,4 +1,4 @@
-## Bruksvilkår for pilotperioden 
+## Brukervilkår for pilotperioden 
 
 Dersom du ikke er deltakende kommuneoverlege eller bydelsoverlege i pilotperioden, skal du ikke godkjenne brukervilkårene. Meld fra til administrator i din kommune.  
 
