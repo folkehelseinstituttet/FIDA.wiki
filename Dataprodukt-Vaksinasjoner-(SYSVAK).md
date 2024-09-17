@@ -17,10 +17,11 @@ For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommu
 # Datagrunnlag
 ## Variable
 - Antall vaksinerte
-- Kommunenummer
-- Alderskategorier
-- Sesong
-
+- Geografi
+- Alder
+- Kjønn
+- Tid (uke)
+- Preparat (kun for covid-19 vaksinasjon)
 
 ## Oppdateringsfrekvens
 Ikke bestemt.
