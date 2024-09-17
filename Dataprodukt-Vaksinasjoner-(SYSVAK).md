@@ -1,4 +1,4 @@
-# # Kilde
+# Kilde
 Statistikk fra [SYSVAK](https://allvis.fhi.no/sysvak/antall-vaksinerte) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
@@ -24,5 +24,5 @@ Det leveres data på vaksinasjon mot influensa.
 - Tid (uke)
 
 ## Oppdateringsfrekvens
-Ikke bestemt.
+Ikke bestemt. (Ukentlig?)
 
