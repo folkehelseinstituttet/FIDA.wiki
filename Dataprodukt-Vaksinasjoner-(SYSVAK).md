@@ -1,4 +1,4 @@
-# Kilde
+# # Kilde
 Statistikk fra [SYSVAK](https://allvis.fhi.no/sysvak/antall-vaksinerte) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
@@ -15,13 +15,13 @@ For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommu
 
 
 # Datagrunnlag
+Det leveres data på vaksinasjon mot influensa.
 ## Variable
-- Antall vaksinerte
-- Geografi
+- Antall vaksinerte personer
+- Geografi (nasjonalt, fylke, kommune, bydel)
 - Alder
 - Kjønn
 - Tid (uke)
-- Preparat (kun for covid-19 vaksinasjon)
 
 ## Oppdateringsfrekvens
 Ikke bestemt.
