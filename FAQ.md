@@ -4,8 +4,9 @@ FIDA er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-o
 
 ### Hvordan får jeg tilgang på dataene for kommunen min
 Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare tilgjengelige for 
-1. Utvalgte kommuneleger som er med på piloten. Disse får innsyn i sine kommuner og andre de trenger
-1. Registrene som leverer data til kommunelegene får innsyn i sine egne data for hele landet
+
+1. Kommuneoverleger fra kommuner som er med på piloten. Disse får innsyn i sine kommuner og andre de trenger. Kommunene er Bodø, Drammen, Lier, Molde, Oslo, Sunndal, Ullensaker.
+1. Registrene/produsenter av data til kommuneoverlegene. De får innsyn i sine egne data. 
 
 Dersom du er en av pilotbrukerne må kommunen din ha gitt deg tilgang til løsningen - det skjer via en administrator som kan gi deg tilgang til KS produkter. Du vil default se data fra den kommunen som har gitt deg tilgang. 
 
