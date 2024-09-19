@@ -7,10 +7,21 @@ Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare
 1. Utvalgte kommuneleger som er med på piloten. Disse får innsyn i sine kommuner og andre de trenger
 1. Registrene som leverer data til kommunelegene får innsyn i sine egne data for hele landet
 
-Dersom du er en av pilotbrukerne må kommunen din ha gitt deg tilgang til løsningen - det skjer via en administrator som kan gi deg tilgang til KS produkter. 
+Dersom du er en av pilotbrukerne må kommunen din ha gitt deg tilgang til løsningen - det skjer via en administrator som kan gi deg tilgang til KS produkter. Du vil default se data fra den kommunen som har gitt deg tilgang. 
 
 #### Hvordan kan jeg se andre kommuner enn min egen
-Se [Kommunetilgang](#Kommunetilgang) under. 
+Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
+
+Smittevernloven gir deg rett på å se de data du trenger. Etterhvert vil det bli en selvbetjeningsløsning på dette, til å begynne med kan du melde fra om behov/begrunnelse og varighet via mail (adressen får du i slack-kanalen som pilotbrukerne har tilgang på ). 
+
+### Det er feil i data for landet/fylket
+Se punktet under. Feilen kan komme av at aggregering på fylkes/kommunenivå er gjort ut ifra de kommunene du faktisk har tilgang til. 
+### Hvordan får jeg tilgang på data for landet/fylket
+Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet. 
+[FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
+<Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
+
+
 #### Formelle avtaler som må være på plass for kommuneleger
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
 1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk FHI-tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
@@ -21,12 +32,6 @@ Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommun
 
 ### Når blir data tilgjengelig for alle
 Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at noe data kan bli tilgjengelig alt på slutten av 2024.
-
-### Kommunetilgang
-<Avsnittet er ikke ferdig/diskuteres>
-Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
-
-Smittevernsloven gir deg rett på å se de data du trenger. Etterhvert vil det bli en selvbetjeningsløsning på dette, til å begynne med kan du melde fra om behov/begrunnelse og varighet via mail (adressen får du i slack-kanalen som pilotbrukerne har tilgang på ). 
 
 
 ### Når er dataene fra
