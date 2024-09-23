@@ -5,7 +5,7 @@ Beregnet på kommunelegene og vil typisk inneholde data fra flere kilder - kan f
 
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
-| Influensaoverikt | [Influensaoverikt Dashboard](https://internal-fida.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
+| [Influsensaoversikt](Dashboard-Influensa) | [Influensaoverikt Dashboard](https://internal-fida.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
 | Luftveisstatus - Data om de luftveissykdommene det finnes data for i systemet| [DHIS2 Ukesrapport](https://internal-fida.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
 
 
