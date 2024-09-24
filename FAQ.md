@@ -41,7 +41,7 @@ Enkleste måte er å se når data er fra er å se på nyeste tidsperiode. Men de
 DHIS2-tjeneren du bruker laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg 
 grunnet sen rapportering pasientjournal-system/Helfo/laboratoriesystemer.  Se dokumentasjon på dataprodukter for diskusjon om forsinkelser for noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
 
-Bruker med riktige privilegier kan (om logget på DHIS2) se laste-tidspunktene i [denne rapporten](https://internal-fida.fhi.no/dhis-web-maintenance/index.html#/sqlViews/ZetUz5k1X3g). 
+Bruker med riktige privilegier kan (om logget på DHIS2) se laste-tidspunktene i [denne rapporten](https://fida-kol.fhi.no/dhis-web-maintenance/index.html#/sqlViews/ZetUz5k1X3g). 
 
 Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk finnes i statistikkene.
 
