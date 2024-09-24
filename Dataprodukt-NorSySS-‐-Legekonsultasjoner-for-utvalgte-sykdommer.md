@@ -2,7 +2,7 @@
 NorSySS dataproduktet inneholder aggregerte legekonsultasjoner for enkelte sykdommer. Kontaktperson Richard White.
 
 # Beskrivelse
-NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på konsultasjonsdata fra Helfo. Disse forteller oss hvor mange konsultasjoner som fant sted i en gitt periode, og hvilken utfallskode disse konsultasjonene fikk.
+NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på konsultasjonsdata fra Helfo. Disse forteller oss hvor mange konsultasjoner som fant sted i en gitt periode, og hvilken utfallskode disse konsultasjonene fikk. Data stammer fra fastlege- og legevaktkonsultasjoner.
 
 # Tilgjengelighet
 Ikke tilgjengelig
