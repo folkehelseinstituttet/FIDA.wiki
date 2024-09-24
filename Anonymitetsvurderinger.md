@@ -5,7 +5,7 @@ Data du ser i løsningen er indirekte identifiserbare og regnes som personsensit
 # Behandlingsansvar
 Det er kommuneoverlegen som er ansvarlig for at oppbevaring av data skjer i tråd med lovbestemt taushetsplikt, og innenfor de rettslige vilkår som følger av [smittevernloven §2-2](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_2#KAPITTEL_2) åttende ledd, jf. [§1-1](https://lovdata.no/dokument/NL/lov/1994-08-05-55/KAPITTEL_1#KAPITTEL_1).
 
-Når du har tilgang på data i løsningen, er du behandlingsasvarlig. Det betyr at du, i tillegg til anonymitetsvurderinger beskrevet under, og tar forholdsregler som gjør at data ikke lekkes gjennom utstyret ditt.  Du skal f.eks kun bruke egen mobiltelefon/pc til å se på data, og ikke bruke offentlige nett (flyplasser, kafeer) etc.
+Når du har tilgang på data i løsningen, er du behandlingsansvarlig. Det betyr at du, i tillegg til anonymitetsvurderinger beskrevet under, og tar forholdsregler som gjør at data ikke kommer på avveie.  Du skal f.eks kun bruke egen mobiltelefon/pc til å se på data, og ikke bruke offentlige nett (flyplasser, kafeer) etc.
 
 # Generelle vurderinger som alltid bør inngå i en anonymitetsvurdering 
 
