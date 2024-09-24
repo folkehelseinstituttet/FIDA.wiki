@@ -12,9 +12,9 @@ Det er du som bruker som er ansvarlig for at oppbevaring av data som trekkes ut 
 ## Hva lagrer vi om deg? 
 
 For å ivareta sikkerheten og sporbarheten i systemet lagrer vi følgende informasjon om deg:  
-- For å identifisere deg bruker og lagrer vi fødselsnummeret ditt 
+- Fødselsnummer for å identifisere deg  
 - Pålogginger og ip-adresse du bruker 
 - Spesialtilpasninger du gjør i systemet 
 - Når du har gitt deg selv tilgang til data fra andre kommuner enn din egen 
 - Logg over hva du gjør i systemet 
-- At du har godtatt bruksvilkårene
+- At du har godtatt brukervilkårene
