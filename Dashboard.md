@@ -5,8 +5,9 @@ Beregnet på kommunelegene og vil typisk inneholde data fra flere kilder - kan f
 
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
-| [Influsensaoversikt](Dashboard-Influensa) | [Influensaoverikt Dashboard](https://internal-fida.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
-| Luftveisstatus - Data om de luftveissykdommene det finnes data for i systemet| [DHIS2 Ukesrapport](https://internal-fida.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
+| [Influsensaoversikt](Dashboard-Influensa) | [Influensaoverikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
+| [Koronaoversikt](Dashboard-Korona) | [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  |
+| Luftveisstatus - Data om de luftveissykdommene det finnes data for i systemet| [DHIS2 Ukesrapport](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
 
 
 # Register-dashboard
@@ -14,6 +15,6 @@ Disse er først og fremst beregnet på dataeier og inneholder oversikt over data
 
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
-| MSIS Labdatabasen - Luftveisinfeksjoner | [MSIS Labdatabasen - Luftveisinfeksjoner](https://internal-fida.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
-| [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer)  | [DHIS2 NorSySS](https://internal-fida.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL)  |
+| MSIS Labdatabasen - Luftveisinfeksjoner | [MSIS Labdatabasen - Luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
+| [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer)  | [DHIS2 NorSySS](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL)  |
 
