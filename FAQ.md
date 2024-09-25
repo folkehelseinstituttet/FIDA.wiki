@@ -50,6 +50,9 @@ Se egen side om [dataprodukter](Dataprodukt)
 
 ### Hva er dette Slack
 Det er en meldingstjeneste som er tilgjengelig for alle pilotbrukere og der prosjektet kan kommunisere. [Dette er adressen](https://ksfiks.slack.com/archives/C062X15H2R5), men den virker bare dersom du alt har vært invitert og laget en bruker. 
+
+Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc](https://slack.com/downloads/windows)(mobil-lenker ligger nederst på 'windows'-siden)
+
 <Om det er nødvendig beskriver vi mer her>
 
 
