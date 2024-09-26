@@ -21,10 +21,6 @@ Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommun
 1. Kommune v/ kommunedirektør tildeler rettigheter til ansatte i kommunen (her kommuneoverlege) som skal ha tilgang til applikasjonen (her statistikk for kommuneoverleger) i KS FIKS. Ofte vil da kommunelegen ta kontakt med den i kommunen som kan gi tilgang (varierer fra kommune til kommune)
 1. Kommuneoverlege logger seg inn i DHIS2 og må bekrefte å ha lest og forstått de viktigste delene av bruksvilkårene (ingen formell avtale men da vet vi sikker at de har sett dem). Bekrefter dem ikke dette får de heller ikke tilgang til DHIS2.
 
- 
-
-### Det er feil i data for landet/fylket
-Se punktet under. Feilen kan komme av at aggregering på fylkes/kommunenivå er gjort ut ifra de kommunene du faktisk har tilgang til. 
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet. 
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
