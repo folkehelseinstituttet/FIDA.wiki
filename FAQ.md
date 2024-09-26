@@ -26,6 +26,9 @@ Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet.
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
 <Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
 
+### Kan jeg få tilgang til bydeler i min bydel
+Ingen av datakildene har levert data på bydelsnivå, men så snart vi får de vil de være tilgjengelig. Datakildene kommer gradvis til å levere bydelsdata: Enten har kilden bydelsdata for alle byer eller ingen. 
+
 
 ### Når blir data tilgjengelig for alle
 Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at noe data kan bli tilgjengelig alt på slutten av 2024.
