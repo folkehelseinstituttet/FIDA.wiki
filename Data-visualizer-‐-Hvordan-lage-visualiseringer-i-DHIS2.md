@@ -11,7 +11,7 @@ Trykk på nedrekksmenyen ved siden av "Series" og velg hvilke år du vil sammenl
 
 ![image](https://github.com/user-attachments/assets/39586017-438c-41f7-bb36-9c8ed54cda82)
 
-Trykk på nedtrekksmenyen ved siden av "Category" og velg tidsperioden du ønsker.
+Trykk på nedtrekksmenyen ved siden av "Category" og velg tidsoppløsning og tidsperioden innad i årene du ønsker å sammenlikne.
 
 ![image](https://github.com/user-attachments/assets/66f828d1-906a-4d92-9da4-a69c885ad686)
 
