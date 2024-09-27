@@ -15,10 +15,37 @@ Trykk på nedtrekksmenyen ved siden av "Category" og velg tidsoppløsning og tid
 
 ![image](https://github.com/user-attachments/assets/66f828d1-906a-4d92-9da4-a69c885ad686)
 
-Trykk på "data" og velg den tidsserien du vil se på.
+Trykk på "data" og dobbeltklikk på den tidsserien du vil se på.
 
 ![image](https://github.com/user-attachments/assets/47fac2b7-e640-4f56-8d8c-5520706d8615)
 
 Du skal nå ha en visualisering som viser sammenlikning av tidsserien år for år.
 ![image](https://github.com/user-attachments/assets/b57c82a6-f902-4f29-9efd-395a7da4b63d)
+
+# Linjegraf som viser samme tidsserie for forskjellige kommuner
+
+Trykk på "Data" og velg tidsserien du vil se på. Trykk på "Update".
+
+![image](https://github.com/user-attachments/assets/d37ab586-73e4-4edb-b7b3-6e30a639585f)
+
+Trykk på "Organisation unit".
+
+![image](https://github.com/user-attachments/assets/5046a7be-8fa8-49df-9b4d-d1b2495be482)
+
+Velg kommunene du vil sammenlikne og trykk "Update".
+
+![image](https://github.com/user-attachments/assets/9573b8b3-a6ba-4f92-a22b-a20cfbcc2058)
+
+Velg linjegraf som visualiseringstype.
+
+![image](https://github.com/user-attachments/assets/3782923e-d9d2-4d57-8b50-8969dc1c4bf8)
+
+Ta tak i boksen det står "Organisation unit" på og flytt den over til "Series". Trykk "Update" etterpå.
+
+![image](https://github.com/user-attachments/assets/de6c6903-9f4a-4824-98f8-15e4cfd8ae6a)
+
+Du vil nå ha en sammenlikning av de valgte kommunene for default perioden (siste 12 uker). Trykk "Period" og endre om ønskelig.
+
+
+
 
