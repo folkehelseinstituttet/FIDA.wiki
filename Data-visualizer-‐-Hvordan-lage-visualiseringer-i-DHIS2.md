@@ -46,6 +46,32 @@ Ta tak i boksen det står "Organisation unit" på og flytt den over til "Series"
 
 Du vil nå ha en sammenlikning av de valgte kommunene for default perioden (siste 12 uker). Trykk "Period" og endre om ønskelig.
 
+# Søylediagram med linje på sekundærakse
+
+Noen ganger vil man sammenlikne to størrelser på forskjellig skala, for eksempel et antall og en prosentandel. DHIS2 har støtte for dette.
+
+Trykk på "Data" og dobbeltklikk på de to størrelsene du vil sammenlikne. Trykk "Update".
+
+![image](https://github.com/user-attachments/assets/2cc72ca3-6b5b-49d5-9ca1-0a14e6bdc163)
+
+Velg visualiseringstype "Column".
+
+![image](https://github.com/user-attachments/assets/9ca856e1-f733-414e-b574-9aa6ed0edf9a)
+
+Trykk på "Options" og "Series".
+
+![image](https://github.com/user-attachments/assets/e8635f1b-16cc-409c-a010-a35d8bfc99a1)
+
+Trykk på linjeikonet og "Axis 2" for størrelsen du vil ha på sekundæraksen. Trykk "Update".
+
+![image](https://github.com/user-attachments/assets/e1a5608e-a851-4106-953d-69900ef2c094)
+
+Du skal nå ha en visualisering med både stolper og en linje.
+
+![image](https://github.com/user-attachments/assets/9d58f146-381b-47e5-8b8d-c579cc2e01ba)
+
+
+
 
 
 
