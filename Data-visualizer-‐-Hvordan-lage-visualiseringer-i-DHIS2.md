@@ -1,4 +1,10 @@
-Her kommer noen enkle guider for å lage eller modifisere visualiseringer i DHIS2. For å komme i gang, logg den inn i DHIS2 og gå til "Data visualizer":
+Her kommer noen enkle guider for å lage eller modifisere visualiseringer i DHIS2. Om skjermen din er bred nok, vil du se en innholdsfortegnelse til høyre for denne teksten: 
+
+![image](https://github.com/user-attachments/assets/d4232933-bd4f-4c06-9c12-fcb42204ab27)
+
+
+For å komme i gang, logg den inn i DHIS2 og gå til "Data visualizer": 
+(Du kan og klikke på de tre prikkene oppe til høyre i en visualisering du ser i et dashboard)
 
 ![image](https://github.com/user-attachments/assets/2b98c823-ad8e-4cf3-ae33-9c236ec5f8d3)
 
