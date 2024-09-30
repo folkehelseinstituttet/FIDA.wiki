@@ -54,5 +54,11 @@ Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc]
 
 <Om det er nødvendig beskriver vi mer her>
 
+### Bugs
+#### Når jeg logger på får jeg en fæl feilmelding
+30.9.24: 
+![image](https://github.com/user-attachments/assets/31c9c6ab-9f41-4415-824d-04f74c03cc04)
+DERSOM du får denne, så kan du bare redigere bort service-worker.js fra nettadressen - eller kanskje enklere: Trykke på lenken du brukte om igjen. Du er nemlig pålogget og vil komme rett dit du skal.
+
 
 
