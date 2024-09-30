@@ -6,7 +6,7 @@ Beregnet på kommunelegene og vil typisk inneholde data fra flere kilder - kan f
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
 | [Influsensaoversikt](Dashboard-Influensa) | [Influensaoverikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
-| [Influsensa Kommunesammenligning]| Ikke laget enda |
+| [Influsensa Kommunesammenligning](Dashbord-Influensa-kommunesammenlikning)| [Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) |
 | [Koronaoversikt](Dashboard-Korona) | [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  |
 | [Luftveisstatus](Dashboard-Luftveisstatus)| [Luftveisstatus Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
 
