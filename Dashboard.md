@@ -9,6 +9,7 @@ Beregnet på kommunelegene og vil typisk inneholde data fra flere kilder - kan f
 | [Influsensa Kommunesammenligning](Dashbord-Influensa-kommunesammenlikning)| [Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) |
 | [Koronaoversikt](Dashboard-Korona) | [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  |
 | [Luftveisstatus](Dashboard-Luftveisstatus)| [Luftveisstatus Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
+| [Influensa per aldersgruppe mot terskelverdier](Dashbord-‐-Influensa-per-aldersgruppe-mot-terskelverdier) | [Dashbord](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) |
 
 
 # Register-dashboard
