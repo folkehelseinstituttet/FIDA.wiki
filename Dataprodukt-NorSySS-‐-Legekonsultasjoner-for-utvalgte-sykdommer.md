@@ -32,5 +32,5 @@ Daglig.
 For brukere med tilgang til å lage egne visualiseringer: 
 Fordi rapporteringen til Helfo fra enkelte leger kan være mange uker forsinket, må man være forsiktig med å se på antall konsultasjoner: Andel er et mye mer robust mål. 
 
-Det er andeler som blir vist i dashboardene som er laget (her er et [eksempel-dashboard](https://internal-fida.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL) som krever pålogging og som ikke alle har tilgang til) . 
+Det er andeler som blir vist i dashboardene som er laget (her er et [eksempel-dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL) som krever pålogging og som ikke alle har tilgang til) . 
 Man må 7-8 uker tilbake i tid for å få pålitelige tall på antall konsultasjoner mens andelen er ofte riktig lenge før antall konsultasjoner er meldt inn.
