@@ -11,7 +11,7 @@ NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på k
 - Spesialisthelsetjenesten (bl.a sykehus) og sykehjem er f.eks ikke med. 
 
 # Tilgjengelighet
-Ikke tilgjengelig
+Oppdatert ca. daglig (skal automatiseres ytterligere)
 
 # Datagrunnlag
 
