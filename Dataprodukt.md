@@ -15,3 +15,11 @@ Statistikker basert på data innrapportert til FHI. Noen ganger kan det være fo
 ## Ufullstendige tidsperioder
 De fleste statistikker har oppløsning på uker eller måneder. F.eks vil inneværende uke ikke være komplett før uken er over. 
 
+# Felles definisjoner
+Gjelder med mindre er angitt eksplisitt på dataproduktene.
+## Ukenummer
+Følger [ISO 8601](https://en.wikipedia.org/wiki/ISO_week_date) standarden. 
+- Uker starter på mandag og slutter på søndager
+- Årets første uke (dvs. uke 1) er den første uken i året som inneholder en torsdag. Dette betyr at man [enkelte år](https://webspace.science.uu.nl/~gent0113/calendar/isocalendar_text_2.htm) kan ha en uke 53 som inneholder de første dagene av januar året etter ...
+
+
