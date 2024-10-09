@@ -1,5 +1,5 @@
 # Kilde
-Statistikk fra [SYSVAK](https://allvis.fhi.no/sysvak/antall-vaksinerte) om vaksinasjon for kommuner i forskjellige aldersgrupper.
+Statistikk fra [SYSVAK](https://statistikk.fhi.no/) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
 Data er enda ikke synlig i løsningen. Her vil det komme lenker til dashboard når det skjer. 
