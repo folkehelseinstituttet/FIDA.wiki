@@ -9,3 +9,9 @@ Selv om du i løsningen vil se mye data/statistikker som regnes som personsensti
 
 Anonymitetsvurderinger må gjøres konkret for bruk av data utenfor løsningen. Se egen side med detaljer om [Anonymitetsvurderinger](Anonymitetsvurderinger).
 
+# Om forsinkelser i dataene
+Statistikker basert på data innrapportert til FHI. Noen ganger kan det være forsinkelser i rapporteringen - alt fra dager til måneder. Det betyr at data som regel er mer pålitelige jo lengre tilbake i tid man går. 
+
+## Ufullstendige tidsperioder
+De fleste statistikker har oppløsning på uker eller måneder. F.eks vil inneværende uke ikke være komplett før uken er over. 
+
