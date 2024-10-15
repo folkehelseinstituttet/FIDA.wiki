@@ -27,7 +27,7 @@ Det leveres data på vaksinasjon mot influensa og korona.
 - Tid (uke)
 
 ## Oppdateringsfrekvens
-Ukentlig
+Daglig
 
 # Se og
 
