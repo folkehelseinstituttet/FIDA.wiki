@@ -4,7 +4,7 @@ Nasjonalt vaksinasjonsregister SYSVAK inneholder opplysninger om vaksinasjoner p
 Statistikk fra [SYSVAK](https://statistikk.fhi.no/) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
-Data om influensa- og koronavaksinasjon. 
+Data om influensa- og koronavaksinasjon. (https://internal-fida.fhi.no/dhis-web-login/#/)
 Vaksinasjoner mot andre sykdommer vil komme etterhvert. 
 
 ## Kontaktinformasjon
