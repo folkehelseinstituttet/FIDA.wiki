@@ -5,6 +5,7 @@ Statistikk fra [SYSVAK](https://statistikk.fhi.no/) om vaksinasjon for kommuner 
 
 ## Tilgjengelighet
 Data om influensa- og koronavaksinasjon. 
+Vaksinasjoner mot andre sykdommer vil komme etterhvert. 
 
 ## Kontaktinformasjon
 
