@@ -5,9 +5,9 @@ NorSySS dataproduktet inneholder aggregerte legekonsultasjoner for enkelte sykdo
 NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på konsultasjonsdata fra Helfo. Disse forteller oss hvor mange konsultasjoner som fant sted i en gitt periode, og hvilken utfallskode disse konsultasjonene fikk. 
 
 - Data stammer fra fastlege- og legevaktkonsultasjoner
-- Kommunetilhørighet er koblet til organisasjonsnummeret der konsultasjonen skjedde
-    - Dette er en god ting for f.eks studenter som ikke har meldt flytting
-    - Dette er uheldig for små kommuner hvor konsultasjonen kan ha skjedd utenfor kommunen
+- Kommunetilhørighet er pasients bostedskommune, som registrert i folkeregistreret.
+    - Dette er dårlig for studenter som ikke har meldt flytting.
+    - Det eneste alternativet er kommunen hvor legekontorets organisasjonsnummer er registrert i Brønnøysundregisteret, som er uheldig for selskaper som dekker flere kommuner (enten gjennom flere legekontorer eller en stor "catchment area").
 - Spesialisthelsetjenesten (bl.a sykehus) og sykehjem er f.eks ikke med. 
 
 # Tilgjengelighet
