@@ -10,16 +10,16 @@ Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare
 
 Dersom du er en av pilotbrukerne må kommunen din ha gitt deg tilgang til løsningen - det skjer via en administrator som kan gi deg tilgang til KS produkter. Du vil default se data fra den kommunen som har gitt deg tilgang. 
 
-#### Hvordan kan jeg se andre kommuner enn min egen
-Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
-
-Smittevernloven gir deg rett på å se de data du trenger. Etterhvert vil det bli en selvbetjeningsløsning på dette, til å begynne med kan du melde fra om behov/begrunnelse og varighet via mail (adressen får du i slack-kanalen som pilotbrukerne har tilgang på ).
-
 #### Formelle avtaler som må være på plass for kommuneleger
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
 1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk FHI-tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
 1. Kommune v/ kommunedirektør tildeler rettigheter til ansatte i kommunen (her kommuneoverlege) som skal ha tilgang til applikasjonen (her statistikk for kommuneoverleger) i KS FIKS. Ofte vil da kommunelegen ta kontakt med den i kommunen som kan gi tilgang (varierer fra kommune til kommune)
-1. Kommuneoverlege logger seg inn i DHIS2 og må bekrefte å ha lest og forstått de viktigste delene av bruksvilkårene (ingen formell avtale men da vet vi sikker at de har sett dem). Bekrefter dem ikke dette får de heller ikke tilgang til DHIS2.
+1. Kommuneoverlege kan registrere seg selv og andre med tjenestelig behov som brukere og kan da logge seg inn i DHIS2. Bruker må bekrefte å ha lest og forstått [brukervilkårene](Brukervilkår).
+
+### Hvordan kan jeg se andre kommuner enn min egen
+Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
+
+Smittevernloven gir deg rett på å se de data du trenger. Etterhvert vil det bli en selvbetjeningsløsning på dette, til å begynne med kan du melde fra om behov/begrunnelse og varighet via mail (adressen får du i slack-kanalen som pilotbrukerne har tilgang på ).
 
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet. 
