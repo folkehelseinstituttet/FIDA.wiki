@@ -1,17 +1,14 @@
 
-NorSySS dataproduktet inneholder aggregerte legekonsultasjoner for enkelte sykdommer. Kontaktperson Richard White.
+NorSySS dataproduktet inneholder aggregerte legekonsultasjoner for utvalgte sykdommer. Kontaktperson Richard White.
 
 # Beskrivelse
-NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på konsultasjonsdata fra Helfo. Disse forteller oss hvor mange konsultasjoner som fant sted i en gitt periode, og hvilken utfallskode disse konsultasjonene fikk. 
+NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på konsultasjonsdata fra Helfo. Disse forteller hvor mange konsultasjoner som fant sted i en gitt periode, og hvilken ICPC2 utfallskode disse konsultasjonene fikk. 
 
 - Data stammer fra fastlege- og legevaktkonsultasjoner
 - Kommunetilhørighet er pasients bostedskommune, som registrert i folkeregistreret.
-    - Dette er dårlig for studenter som ikke har meldt flytting.
-    - Det eneste alternativet er kommunen hvor legekontorets organisasjonsnummer er registrert i Brønnøysundregisteret, som er uheldig for selskaper som dekker flere kommuner (enten gjennom flere legekontorer eller en stor "catchment area").
-- Spesialisthelsetjenesten (bl.a sykehus) og sykehjem er f.eks ikke med. 
-
-# Tilgjengelighet
-Oppdatert ca. daglig (skal automatiseres ytterligere)
+    - Dette er dårlig for studenter og andre som ikke har meldt flytting og som ikke bor i kommunen
+    - (Et alternativ som har vært brukt tidligere er å hente kommune fra Brønnøysundregisteret basert på organisasjonsnummeret til det legekontoret der konsultasjonen fant sted. Dette gir feil i statistikken for selskaper som dekker flere kommuner (enten ved at selskapet har flere legekontorer eller der hvor innbyggere bruker legekontorer i nabokommuner )) 
+- Hverken spesialisthelsetjenesten (bl.a sykehus) eller sykehjem er med i statistikkene
 
 # Datagrunnlag
 
