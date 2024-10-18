@@ -1,0 +1,1 @@
+Dashboardet inneholder data fra [laboratorietester](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-LabDatabasen-Gastro) fordelt på virus og bakterier.
