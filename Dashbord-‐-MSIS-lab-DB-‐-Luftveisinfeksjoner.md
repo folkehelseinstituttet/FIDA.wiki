@@ -1,0 +1,1 @@
+Dashboardet inneholder data fra [laboratorietester](Dataprodukt-LabDatabasen-Luftvei) fordelt på virus og bakterier.
