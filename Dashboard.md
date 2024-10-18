@@ -17,6 +17,7 @@ Disse er først og fremst beregnet på dataeier og inneholder oversikt over data
 
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
-| MSIS Labdatabasen - Luftveisinfeksjoner | [MSIS Labdatabasen - Luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
+| [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord - MSIS Labdatabasen - Luftveisinfeksjoner)| [MSIS Labdatabasen - Luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
+| [MSIS Labdatabasen - Gastroinfeksjoner](Dashbord - MSIS Labdatabasen - Gastroinfeksjoner)| [MSIS Labdatabasen - Gastroinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7)  |
 | [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer)  | [DHIS2 NorSySS](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL)  |
 
