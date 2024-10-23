@@ -33,11 +33,11 @@ Tallene oppdateres daglig, men prøvesvar vil ofte være forsinkede inn til MSIS
 
 ### Sykdommer/Agens
 
-Resultatene stammer fra prøver tatt i avføring og har følgende agens
--Adenovirus
--Astrovirus
--Norovirus
--Rotavirus
--Sapovirus
+Resultatene stammer fra prøver tatt i avføring og dekker følgende agens
+- Adenovirus
+- Astrovirus
+- Norovirus
+- Rotavirus
+- Sapovirus
 
 # Eksempeldata
