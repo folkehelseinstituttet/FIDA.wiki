@@ -7,7 +7,7 @@ Data i statistikkene oppdateres daglig, men det kan være litt forsinkelse fra l
 Statistikk fra MSIS-Labdatabasen i denne løsningen er indirekte identifiserbar, og er beregnet for tilgjengeliggjøring til kommuneleger etter autentisering og autorisering.
 
 ## Tilgjengelighet
-Data er synlig i [dette dashbordet](https://internal-fida.fhi.no/dhis-web-dashboard/index.html#/wtivPXtmnqC)
+Data er synlig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)
 
 ## Kontaktinformasjon
 Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
