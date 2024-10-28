@@ -1,5 +1,5 @@
 # Kilde
-[MSIS-Labdatabase](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) inneholder prøvesvar fra landets mikrobiologiske laboratorier.
+[MSIS-Labdatabasen](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) inneholder prøvesvar fra landets mikrobiologiske laboratorier.
 Statistikk fra databasen viser testaktivitet i form av antall positive og negative prøvesvar, samt positivitetsrate som en trend, fordelt på geografi og prøveuke og -år. 
 
 Data i statistikkene oppdateres daglig, men det kan være litt forsinkelse fra laboratoriene som utfører testene til de blir rapportert til MSIS Labdatabasen. Se avsnittet [Oppdatering](#Oppdatering) under
