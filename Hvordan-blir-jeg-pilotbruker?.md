@@ -1,11 +1,11 @@
 # NB! Avsnittet er under utvikling
 # Bakgrunn
-Vi kjører nå (oktober 2024) en pilotperiode med et utvalg av kommuner, men kan dessverre ikke ta inn mer en 30 til å begynne med. I skrivende stund har vi åpnet for 9 kommuner (eller regioner) og vil oppdatere denne teksten så fort nye kommer til. Se [deltagende kommuner](#Deltagende-kommuner) under.
+Vi kjører nå (oktober 2024) en pilotperiode med et utvalg av kommuner, men kan dessverre ikke ta inn mer enn 30 til å begynne med. Se [deltagende kommuner](#Deltagende-kommuner) under.
 
 Hvilke data som er tilgjengelig blir fortløpende oppdatert på [dashboard](/Dashboard) siden. Til å begynne med stammer data fra 
-- [MSIS (Meldingssystem for smittsomme sykdommer)](https://www.fhi.no/ut/msis/) 
 - [MSIS-Labdatabasen](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) som inneholder prøvesvar fra landets mikrobiologiske laboratorier
 - [SYSVAK (Nasjonalt Vaksinasjonsregister)](https://www.fhi.no/va/sysvak/) 
+- [MSIS-registeret (Meldingssystem for smittsomme sykdommer)](https://www.fhi.no/ut/msis/) 
 
 # Om piloten og deltagelse
 I pilotfasen er det begrenset med data fra de ulike kildene, og produksjonsriggen kan ikke garantere kontinuerlig oppetid. 
