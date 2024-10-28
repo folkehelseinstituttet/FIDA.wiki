@@ -44,5 +44,3 @@ Resultatene stammer fra prøver tatt i luftveiene
 - Rhinovirus
 - RS-virus
 - SARS-CoV-2
-
-# Eksempeldata
