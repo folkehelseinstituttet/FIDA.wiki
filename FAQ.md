@@ -1,20 +1,14 @@
-### Hva er FIDA
+### Hva er FIDA for kommuneoverlegen
 FIDA er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-offentlige statistikker til kommuneoverlegene sammen med KS. Statistikkene er ikke offentlig tilgjengelig av personvernhensyn: De kan inneholder informasjon som for sjeldne sykdommer/små kommuner kan brukes til å identifisere mennesker. 
 
 
 ### Hvordan får jeg tilgang på dataene for kommunen min
-Beklager men dette er et pilotprosjekt veldig få får tilgang på. Data er bare tilgjengelige for 
+Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November 2024 tenker vi å utvide med noen flere kommuner, se [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker).
 
-1. Kommuneoverleger fra kommuner som er med på piloten. Disse får innsyn i sine kommuner og andre de trenger. Kommunene er Bodø, Drammen, Lier, Molde, Oslo, Sunndal, Ullensaker.
-1. Registrene/produsenter av data til kommuneoverlegene. De får innsyn i sine egne data. 
-
-Dersom du er en av pilotbrukerne må kommunen din ha gitt deg tilgang til løsningen - det skjer via en administrator som kan gi deg tilgang til KS produkter. Du vil default se data fra den kommunen som har gitt deg tilgang. 
-
-#### Formelle avtaler som må være på plass for kommuneleger
+#### Formelle avtaler som må være på plass for kommuneoverleger
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
-1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk FHI-tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
-1. Kommune v/ kommunedirektør tildeler rettigheter til ansatte i kommunen (her kommuneoverlege) som skal ha tilgang til applikasjonen (her statistikk for kommuneoverleger) i KS FIKS. Ofte vil da kommunelegen ta kontakt med den i kommunen som kan gi tilgang (varierer fra kommune til kommune)
-1. Kommuneoverlege kan registrere seg selv og andre med tjenestelig behov som brukere og kan da logge seg inn i DHIS2. Bruker må bekrefte å ha lest og forstått [brukervilkårene](Brukervilkår).
+1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
+1. Kommune v/ kommunedirektør tegner avtale med FHI om å få tilgang på FHI sine tjenester publisert gjennom KS FIKS. Pr. 1.11.2024 arbeides det med denne, men pilotkommuner kan allikevel få tilgang [etter avtale med prosjektet](Hvordan-blir-jeg-pilotbruker).
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
@@ -27,11 +21,12 @@ Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet.
 <Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
 
 ### Kan jeg få tilgang til bydeler i min bydel
-Ingen av datakildene har levert data på bydelsnivå, men så snart vi får de vil de være tilgjengelig. Datakildene kommer gradvis til å levere bydelsdata: Enten har kilden bydelsdata for alle byer eller ingen. 
+Datakildene kommer gradvis til å levere bydelsdata: Disse vil dukke opp i løsningen som en 'organization': 
+![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
 
 
 ### Når blir data tilgjengelig for alle
-Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at noe data kan bli tilgjengelig alt på slutten av 2024.
+Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at løsningen blir tilgjengelig for alle i løpet at 2025.
 
 
 ### Når er dataene fra
