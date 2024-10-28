@@ -7,7 +7,7 @@ Data i statistikkene oppdateres daglig, men det kan være litt forsinkelse fra l
 Statistikk fra MSIS-Labdatabasen i denne løsningen er indirekte identifiserbar, og er beregnet for tilgjengeliggjøring til kommuneleger etter autentisering og autorisering.
 
 ## Tilgjengelighet
-Data er synlig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q) for påloggede brukere
+Data er synlig i [dasboardet MSIS lab DB - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q) for påloggede brukere
 
 ## Kontaktinformasjon
 Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
