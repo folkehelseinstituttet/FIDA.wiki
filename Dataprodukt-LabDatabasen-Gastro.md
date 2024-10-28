@@ -6,6 +6,8 @@ Data i statistikkene oppdateres daglig, men det kan være litt forsinkelse fra l
 
 Statistikk fra MSIS-Labdatabasen i denne løsningen er indirekte identifiserbar, og er beregnet for tilgjengeliggjøring til kommuneleger etter autentisering og autorisering.
 
+**NB:** Vær oppmerksom på at tall for gastroenterittvirus ikke er komplette: For 2023 manglet fire mikrobiologiske laboratorier (Akershus universitetssykehus, Bærum sykehus, Helse Fonna HF og Sykehuset Innlandet HF) og for 2024 mangler data fra ett laboratorium (Sykehuset Innlandet HF).
+
 ## Tilgjengelighet
 Data er synlig i [dasboardet MSIS lab DB - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q) for påloggede brukere
 
