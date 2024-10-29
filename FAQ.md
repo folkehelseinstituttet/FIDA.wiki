@@ -8,7 +8,7 @@ Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November
 #### Formelle avtaler som må være på plass for kommuneoverleger
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
 1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
-1. Kommune v/ kommunedirektør tegner avtale med FHI om å få tilgang på FHI sine tjenester publisert gjennom KS FIKS. Pr. 1.11.2024 arbeides det med denne, men pilotkommuner kan allikevel få tilgang [etter avtale med prosjektet](Hvordan-blir-jeg-pilotbruker).
+1. Kommune v/ kommunedirektør tegner avtale med FHI om å få tilgang på FHI sine tjenester publisert gjennom KS FIKS. Pr. 1.11.2024 arbeides det med denne, men pilotkommuner kan allikevel få tilgang [etter avtale med prosjektet](Hvordan-blir-jeg-pilotbruker). Merk og at du foreløpig ikke kan logge deg på gjennom FIKS plattformen, men kan bruke lenkene du finner på denne wikien. 
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
