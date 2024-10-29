@@ -15,7 +15,7 @@ NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på k
 ## Variabler
 
 **Dimensjoner:**
-- Kommune
+- Kommune (men ikke bydeler)
 - Uke
 - Aldersgruppe
 
