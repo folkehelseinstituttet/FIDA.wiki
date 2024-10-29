@@ -68,7 +68,7 @@ Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessve
 
 For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS og MSIS-Labdatabasen), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt. 
 
-Dessverre er dette ikke helt enkelt og fikse så det kan ta litt tid før dette er ordnet. 
+Dessverre er ikke dette helt enkelt å fikse så det kan ta litt tid før dette er ordnet. 
 
 
 
