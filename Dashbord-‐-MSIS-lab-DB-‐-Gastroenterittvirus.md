@@ -21,7 +21,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter.
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens
-- Geografi: Kommunenummer (og bydelsnummer for Bergen og Oslo)
+- Geografi: Kommunenummer (og bydelsnummer for Bergen og Oslo). Se detaljer om [Gamle bydeler i Oslo](/FAQ#Gamle-bydeler-i-Oslo)
 - Alderskategorier
 - Totalt tester
 - Antall positive tester 
@@ -29,7 +29,7 @@ Testaktivitet for luftveisagens
 
 
 ## Oppdatering
-Tallene oppdateres daglig, men prøvesvar vil ofte være forsinkede inn til MSIS labdatabasen. Testaktivitet og andel positive prøvesvar for en gitt uke vil som regel være stabil først fra onsdag uken etter.
+Tallene oppdateres daglig, men prøvesvar vil ofte være forsinkede inn til MSIS Labdatabasen. Testaktivitet og andel positive prøvesvar for en gitt uke vil som regel være stabil først fra onsdag uken etter.
 
 ## Spesielle detaljer
 
