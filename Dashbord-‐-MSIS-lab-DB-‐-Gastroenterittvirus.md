@@ -21,7 +21,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter.
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens
-- Geografi: Kommunenummer (og bydelsnummer for Bergen og Oslo). Se detaljer om [Gamle bydeler i Oslo](/FAQ#Gamle-bydeler-i-Oslo)
+- Geografi: Kommunenummer (og bydelsnummer for Bergen og Oslo). Se detaljer om [Gamle bydeler i Oslo](FAQ#Gamle-bydeler-i-Oslo)
 - Alderskategorier
 - Totalt tester
 - Antall positive tester 
