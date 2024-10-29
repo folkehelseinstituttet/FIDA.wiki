@@ -20,16 +20,25 @@ Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet.
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
 <Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
 
-### Kan jeg få tilgang til bydeler i min bydel
+### Kan jeg få tilgang til bydeler i min bydel?
 Datakildene kommer gradvis til å levere bydelsdata: Disse vil dukke opp i løsningen som en 'organization': 
 ![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
 
 
-### Når blir data tilgjengelig for alle
+
+
+
+
+
+
+
+Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#Gamle-bydeler-i-Oslo) under
+
+### Når blir data tilgjengelig for alle?
 Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at løsningen blir tilgjengelig for alle i løpet at 2025.
 
 
-### Når er dataene fra
+### Når er dataene fra?
 Enkleste måte er å se når data er fra er å se på nyeste tidsperiode. Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
 
 DHIS2-tjeneren du bruker laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg 
@@ -42,7 +51,7 @@ Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk fi
 ### Hva er et dataprodukt?
 Se egen side om [dataprodukter](Dataprodukt)
 
-### Hva er dette Slack
+### Hva er dette 'Slack'
 Det er en meldingstjeneste som er tilgjengelig for alle pilotbrukere og der prosjektet kan kommunisere. [Dette er adressen](https://ksfiks.slack.com/archives/C062X15H2R5), men den virker bare dersom du alt har vært invitert og laget en bruker. 
 
 Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc](https://slack.com/downloads/windows)(mobil-lenker ligger nederst på 'windows'-siden)
@@ -53,7 +62,14 @@ Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc]
 #### Når jeg logger på får jeg en fæl feilmelding
 30.9.24: 
 ![image](https://github.com/user-attachments/assets/31c9c6ab-9f41-4415-824d-04f74c03cc04)
-DERSOM du får denne, så kan du bare redigere bort service-worker.js fra nettadressen - eller kanskje enklere: Trykke på lenken du brukte om igjen. Du er nemlig pålogget og vil komme rett dit du skal.
+DERSOM du får denne, så kan du bare redigere bort service-worker.js fra nettadressen - eller kanskje enklere: Trykke på lenken du brukte om igjen. Du er nemlig pålogget og vil komme rett dit du skal
+#### Gamle bydeler i Oslo
+Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra administrativ bydel og ikke geografisk bydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
+
+For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS og MSIS-Labdatabasen), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt. 
+
+Dessverre er dette ikke helt enkelt og fikse så det kan ta litt tid før dette er ordnet. 
+
 
 
 
