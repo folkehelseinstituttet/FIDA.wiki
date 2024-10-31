@@ -27,14 +27,14 @@ Du vil få svar innen en uke.
 - Bodø
 - Drammen 
 - (Grimstad. Snart og som en del av et annet prosjekt (PAD))
+- (Heim (snart))
 - Lier
 - Molde
 - Oslo 
+- (Rindal (snart))
 - Sunndal
+- (Tingvoll (snart))
 - Ullensaker
+- (Vestnes (snart))
 - (Værnesregionen (Meråker, Selbu, Stjørdal, Tydal) Snart og som en del av et annet prosjekt (PAD)))
-- Tingvoll (snart)
-- Heim (snart)
-- Vestnes (snart)
-- Rindal (snart)
 
