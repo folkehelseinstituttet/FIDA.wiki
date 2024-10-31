@@ -33,4 +33,8 @@ Du vil få svar innen en uke.
 - Sunndal
 - Ullensaker
 - (Værnesregionen (Meråker, Selbu, Stjørdal, Tydal) Snart og som en del av et annet prosjekt (PAD)))
+- Tingvoll (snart)
+- Heim (snart)
+- Vestnes (snart)
+- Rindal (snart)
 
