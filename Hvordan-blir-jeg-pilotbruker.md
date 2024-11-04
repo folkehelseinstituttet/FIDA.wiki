@@ -25,6 +25,7 @@ Du vil få svar innen en uke.
 ('snart' under er satt ca 1.11.2024 ... Forbehold om at vi glemmer å oppdatere siden i med det samme de får tilgang).
 # Deltagende kommuner
 - Asker(snart)
+- Bergen (snart)
 - Bodø
 - Drammen 
 - (Grimstad. Snart og som en del av et annet prosjekt (PAD))
