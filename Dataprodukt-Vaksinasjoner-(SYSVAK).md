@@ -21,7 +21,7 @@ For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommu
 Det leveres data på vaksinasjon mot influensa og korona.
 ## Variable
 - Antall vaksinerte personer
-- Geografi (nasjonalt, fylke, kommune, bydel)
+- Geografi - basert på folkeregistrert adresse til den vaksinerte (nasjonalt, fylke, kommune, bydel)
 - Alder
 - Kjønn
 - Tid (uke)
