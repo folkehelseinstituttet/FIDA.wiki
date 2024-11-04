@@ -22,7 +22,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter.
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens
-- Geografi: Kommunenummer (og bydelsnummer for Bergen og Oslo). Se detaljer om [Gamle bydeler i Oslo](FAQ#Gamle-bydeler-i-Oslo)
+- Geografi: Kommunenummer (og bydelsnummer for Oslo, Bergen, Trondheim og Stavanger). Se detaljer om [Gamle bydeler i Oslo](FAQ#Gamle-bydeler-i-Oslo)
 - Alderskategorier
 - Totalt tester
 - Antall positive tester 
@@ -47,3 +47,6 @@ Resultatene stammer fra prøver tatt i luftveiene
 - Rhinovirus
 - RS-virus
 - SARS-CoV-2
+
+### Kjente feil og manlger
+- Per 2024-11-04 blir bydel som regel satt til "Uoppgitt" for barn i MSIS Lab Databasen. Dette gjør at de yngste vil være underrepresentert for når man ser på data per bydel.
