@@ -22,8 +22,9 @@ Vi har fortløpende dialog med alle pilotdeltakerne og tar imot innspill og erfa
 Dersom du/din kommune er interessert i å være med etter å ha lest avsnittet [Forutsetninger for deltagelse](#Forutsetninger-for-deltagelse) over, så ta kontakt med xxxxx. 
 
 Du vil få svar innen en uke. 
-
+('snart' under er satt ca 1.11.2024 ... Forbehold om at vi glemmer å oppdatere siden i med det samme de får tilgang).
 # Deltagende kommuner
+- Asker(snart)
 - Bodø
 - Drammen 
 - (Grimstad. Snart og som en del av et annet prosjekt (PAD))
@@ -35,6 +36,8 @@ Du vil få svar innen en uke.
 - Sunndal
 - (Tingvoll (snart))
 - Ullensaker
+- Ullstein (snart)
 - (Vestnes (snart))
-- (Værnesregionen (Meråker, Selbu, Stjørdal, Tydal) Snart og som en del av et annet prosjekt (PAD)))
+- Værnesregionen (Meråker, Selbu, Stjørdal, Tydal) Snart og som en del av et annet prosjekt (PAD))
+- Ås (snart)
 
