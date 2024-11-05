@@ -1,4 +1,4 @@
-# FIDA Dataprodukt wiki.
+# Løsning for kommuneleger: Ikke-offentlig statistikker for kommunen
 Denne wikien har ikke fått sitt fulle innhold enda. 
 Viktige sider her er:
 
