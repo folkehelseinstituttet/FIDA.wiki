@@ -1,0 +1,1 @@
+[Dashboardet](https://internal-fida.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t) inneholder data fra [MSIS](Dataprodukt-MSIS). Følg lenken til dataproduktet for å se de ulike sykdommene.
