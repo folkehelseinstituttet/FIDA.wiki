@@ -1,10 +1,10 @@
 # Kilde
-Statistikker stammer fra [MSIS](https://www.fhi.no/ut/msis/) står for _Meldingssystem for smittsomme sykdommer_.
-Dataproduktene er delt inn i Luftvei/Tuberkulose/Mat-Dyr-Vann/Seksuelt overførbare  infeksjoner, disse er beskrevet i egne avsnitt under. 
+Data kommer fra Meldingssystem for smittsomme sykdommer, [MSIS](https://www.fhi.no/ut/msis/).
+Visualisering deles inn etter sykdomsgruppe eller spesifikke sykdommer, som beskrives i avsnitt under.  
 
 ## Kontaktinformasjon
 
-Henvendelser om MSIS <her kommer det bedre tekst>
+Henvendelser om data fra MSIS sendes til msis.data@fhi.no.
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
