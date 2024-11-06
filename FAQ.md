@@ -58,17 +58,26 @@ Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc]
 
 <Om det er nødvendig beskriver vi mer her>
 
+### Bruk av DHIS til visualisering
+#### Jeg finner ikke alle dataelementer
+6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Det er (noen ganger?) løgn! Prøv å velg f.eks Data elements så finner du det du leter etter 
+![image](https://github.com/user-attachments/assets/4dab126c-54af-4345-97e4-4f2c22c2c7fc)
+
+
+
 ### Bugs
 #### Når jeg logger på får jeg en fæl feilmelding
 30.9.24: 
 ![image](https://github.com/user-attachments/assets/31c9c6ab-9f41-4415-824d-04f74c03cc04)
 DERSOM du får denne, så kan du bare redigere bort service-worker.js fra nettadressen - eller kanskje enklere: Trykke på lenken du brukte om igjen. Du er nemlig pålogget og vil komme rett dit du skal
 #### Gamle bydeler i Oslo
-Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra administrativ bydel og ikke geografisk bydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
+Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra geografisk bydel og ikke behandlingsbydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
 
 For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS og MSIS-Labdatabasen), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt. 
 
-Dessverre er ikke dette helt enkelt å fikse så det kan ta litt tid før dette er ordnet. 
+Dessverre er ikke dette helt enkelt å fikse så det kan ta litt tid før dette er ordnet
+
+
 
 
 
