@@ -1,6 +1,6 @@
 # Kilde
 Data kommer fra Meldingssystem for smittsomme sykdommer, [MSIS](https://www.fhi.no/ut/msis/).
-Visualisering deles inn etter sykdomsgruppe eller spesifikke sykdommer, som beskrives i avsnitt under.  
+Visualisering deles inn etter sykdomsgruppe eller spesifikke sykdommer, som beskrives i avsnitt under. Merk at aldersgruppeinndelingen er tilpasset den enkelte sykdom/sykdomsgruppe, og ikke nødvendigvis er like på tvers av sykdommene som presenteres fra MSIS.   
 
 ## Kontaktinformasjon
 
@@ -20,7 +20,7 @@ Daglig.
 
 ## Variable
 - Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den vaksinerte (nasjonalt, fylke, kommune, bydel)
+- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
 - Alder (Aldersgrupper (MSIS)) 
 - Kjønn 
 
@@ -29,15 +29,15 @@ Tellepunkter:
 
 # MSIS Mat-Dyr-Vann
 ## Dataelements:
-- MSIS-Campylogbacteriose
+- MSIS-Campylobacteriose
 
 ## Variable
 - Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den vaksinerte (nasjonalt, fylke, kommune, bydel)
-- Alder (Aldersgrupper (MSIS)) 
+- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+- Alder (Aldersgrupper (MSIS))
 - Kjønn 
 - Smittemåte (Mat/Vann/Dyr)
-- Smittet i utlandet 
+- Smittet i utlandet (Smittet i Norge/Utland/Ukjent)
 
 Tellepunkter:
 - Antall Tilfeller
@@ -49,10 +49,10 @@ Tellepunkter:
 
 ## Variable
 - Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den vaksinerte (nasjonalt, fylke, kommune, bydel)
-- Alder (Aldersgrupper (MSIS)) 
+- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+- Alder (Aldersgrupper (MSIS))
 - Kjønn 
-- Organ lunge
+- Organ lunge (Ja/Nei) Angir om tilfellet er lungetuberkulose eller at andre organ er rammet.
 
 Tellepunkter:
 - Antall tilfeller
@@ -63,11 +63,11 @@ Tellepunkter:
 
 ## Variable
 - Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den vaksinerte (nasjonalt, fylke, kommune, bydel)
-- Alder (Ladersgruppe (SOI tilfeller)) - merk at denne er litt forskjellige fra andre MSIS aldersinndelinger
+- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+- Alder (Aldersgruppe (SOI tilfeller)) - 
 - Kjønn 
-- Smittemmåte (SOI)
-- Smittet i utlandet
+- Smittemåte (Seksuelt overførbare smittemåter)
+- Smittet i utlandet (Norge/Utland/Ukjent)
 
 Tellepunkter:
 - Antall tilfeller
