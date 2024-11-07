@@ -14,6 +14,10 @@ Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommun
 Kommuneleger har tilgang på kommunestatistikken hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
 
 Smittevernloven gir deg rett på å se de data du trenger. Etterhvert vil det bli en selvbetjeningsløsning på dette, til å begynne med kan du melde fra om behov/begrunnelse og varighet via mail (adressen får du i slack-kanalen som pilotbrukerne har tilgang på ).
+Her er en liten mal du kan klippe inn i mailen: 
+Kommuner jeg trenger:
+Begrunnelse:
+Jeg ønsker tilgang fram til: 
 
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet. 
