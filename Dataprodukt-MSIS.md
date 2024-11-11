@@ -14,11 +14,13 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Tren
 Daglig.
 
 # MSIS Luftvei
-## Dataelements:
+## Dataelements
+(Dataelements (engelsk) er termen brukt i (engelsk) DHIS2 når man skal plukke dataelementer (norsk) til sine grafer)
+
 - MSIS-Covid-19
 - MSIS-Kikhoste
 
-## Variable
+## Variabler
 - Tid (uke)
 - Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
 - Alder (Aldersgrupper (MSIS)) 
