@@ -34,6 +34,7 @@ Du vil få svar innen en uke.
 - Heim (snart)
 - Lier
 - Molde
+- Nordre Follo (snart)
 - Oslo 
 - Rindal (snart)
 - Sunndal
