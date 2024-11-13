@@ -36,6 +36,7 @@ Du vil få svar innen en uke.
 - Molde
 - Nordre Follo (snart)
 - Oslo 
+- Rauma (snart)
 - Rindal (snart)
 - Sunndal
 - Tingvoll (snart)
