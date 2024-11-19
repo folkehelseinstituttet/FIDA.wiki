@@ -73,3 +73,19 @@ Tellepunkter:
 
 Tellepunkter:
 - Antall tilfeller
+
+# MSIS Resistente mikrober
+## Dataelements:
+- MSIS-MRSA
+- MSIS-Clostridiodes difficile
+
+## Variable
+- Tid (uke)
+- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+- Alder (Aldersgruppe (resistente mikrober))
+- Kjønn 
+- Infeksjonsstatus (Bærerskap/Infeksjon/Ukjent infeksjonsstatus) (gjelder ikke CDI)
+- Smittet i utlandet (Norge/Utland/Ukjent smittested)
+
+Tellepunkter:
+- Antall tilfeller
