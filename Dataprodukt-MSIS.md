@@ -77,7 +77,7 @@ Tellepunkter:
 # MSIS Resistente mikrober
 ## Dataelements:
 - MSIS-MRSA
-- MSIS-Clostridiodes difficile
+- MSIS-Clostridioides difficile
 
 ## Variable
 - Tid (uke)
