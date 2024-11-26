@@ -24,25 +24,25 @@ Dersom du/din kommune er interessert i å være med etter å ha lest avsnittet [
 Du vil få svar innen en uke. 
 ('snart' under er satt ca 1.11.2024 ... Forbehold om at vi glemmer å oppdatere siden i med det samme de får tilgang).
 # Deltagende kommuner
-- Asker(snart)
-- Aukra(snart)
-- Bergen (snart)
-- Bærum(snart)
+- Asker
+- Aukra
+- Bergen 
+- Bærum
 - Bodø
 - Drammen 
-- Grimstad. (Snart og som en del av et annet prosjekt (PAD))
-- Heim (snart)
+- Grimstad
+- Heim 
 - Lier
 - Molde
-- Nordre Follo (snart)
+- Nordre Follo
 - Oslo 
-- Rauma (snart)
-- Rindal (snart)
+- Rauma
+- Rindal
 - Sunndal
-- Tingvoll (snart)
+- Tingvoll
 - Ullensaker
-- Ullstein (snart)
-- Vestnes (snart)
-- Værnesregionen (Meråker, Selbu, Stjørdal, Tydal) (Snart og som en del av et annet prosjekt (PAD))
-- Ås (snart)
+- Ullstein
+- Vestnes
+- Værnesregionen (Meråker, Selbu, Stjørdal, Tydal)
+- Ås
 
