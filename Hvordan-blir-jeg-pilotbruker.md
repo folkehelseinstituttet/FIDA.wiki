@@ -28,7 +28,8 @@ Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsn
 
 Merk 
 - De aller fleste kommuner har alt signert tjenesteavtalen, så det er bare avsnittet 'Konfigurasjon' som er relevant
-- Det er _Fida-KOL_ som skal aktiveres (og IKKE _kommunale helsedata_ ).
+- Det er _Fida-KOL_ som skal aktiveres (og IKKE _kommunale helsedata_ )
+- Det skal IKKE gis tilgang til andre en kommunens egne kommuneleger
 
 
 # Deltagende kommuner
