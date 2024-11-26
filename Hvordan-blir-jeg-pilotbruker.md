@@ -18,11 +18,19 @@ Vi har fortløpende dialog med alle pilotdeltakerne og tar imot innspill og erfa
 1. Prosjektet bruker en løsning ([Slack](https://slack.com/help/articles/115004071768-What-is-Slack-)) for å kommunisere informasjon/besvare spørsmål. Dette er gratis for deg, men du må følge informasjonskanalen. Sensitive tall (inkludert skjermbilder med slike tall) skal ikke deles på Slack.
 1. Du oppfordres til innspill - men vi kan selvsagt ikke love at vi greier å ta hensyn til alt. 
 
-## Hvordan få tilgang 
-Dersom du/din kommune er interessert i å være med etter å ha lest avsnittet [Forutsetninger for deltagelse](#Forutsetninger-for-deltagelse) over, så ta kontakt med xxxxx. 
+### Praktisk hjelp for å komme igang.
+Kontakt først og alltid kommunens FIKS administrator. Dersom du ikke vet hvem det kan du kontakte KS brukerstøtte ([fiks@ks.no](mailto:fiks@ks.no)) som vil fortelle deg det. NB! KS Brukerstøtte kan ikke hjelpe deg som kommuneoverlege med selve løsningen, men kan hjelpe kommune-administratoren med å gi deg tilgang.
 
-Du vil få svar innen en uke. 
-('snart' under er satt ca 1.11.2024 ... Forbehold om at vi glemmer å oppdatere siden i med det samme de får tilgang).
+Kommune-administrator trenger denne beskjeden:
+
+Fiks autentisering (Fiks FHI) er nå tilrettelagt med to nye pilot-apper fra Folkehelseinstituttet. Denne henvendelsen gjelder appen _Fida KOL_. For å gi tilgang må administrator i din kommune aktivere og legge til brukere i appen som heter _Fida-KOL_
+Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsningen: [Veileder Fiks autentisering (FHI) - KS Digital](https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fksdigital.no%2Fveileder-fiks-autentisering-fhi%2F&data=05%7C02%7CASA.KAREN.OTTERSTEDT%40fhi.no%7C9d156d508cfe4052653108dd0e0eed62%7C54475f801baa4ea99185c0de5cc603fe%7C0%7C0%7C638682179460654172%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=rV0K13EH39U%2FrxZ6bOTY3KUTwP%2BRQEjZjDxgiIfMpfo%3D&reserved=0)
+
+Merk 
+- De aller fleste kommuner har alt signert tjenesteavtalen, så det er bare avsnittet 'Konfigurasjon' som er relevant
+- Det er _Fida-KOL_ som skal aktiveres (og IKKE _kommunale helsedata_ ).
+
+
 # Deltagende kommuner
 - Asker
 - Aukra
