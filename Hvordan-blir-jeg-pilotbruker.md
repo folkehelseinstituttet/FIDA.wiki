@@ -1,6 +1,5 @@
-# NB! Avsnittet er under utvikling
 # Bakgrunn
-Vi kjører nå (oktober 2024) en pilotperiode med et utvalg av kommuner, men kan dessverre ikke ta inn mer enn 30 til å begynne med. Se [deltagende kommuner](#Deltagende-kommuner) under.
+Vi kjører nå (November 2024) en pilotperiode med et utvalg av kommuner, men kan dessverre ikke ta inn mer enn 30 til å begynne med. Se [deltagende kommuner](#Deltagende-kommuner) under.
 
 Hvilke data som er tilgjengelig blir fortløpende oppdatert på [dashboard](Dashboard) siden. Til å begynne med stammer data fra 
 - [MSIS-Labdatabasen](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) som inneholder prøvesvar fra landets mikrobiologiske laboratorier
@@ -33,25 +32,26 @@ Merk
 
 
 # Deltagende kommuner
-- Asker
-- Aukra
-- Bergen 
-- Bærum
-- Bodø
-- Drammen 
-- Grimstad
-- Heim 
-- Lier
-- Molde
-- Nordre Follo
-- Oslo 
-- Rauma
-- Rindal
-- Sunndal
-- Tingvoll
-- Ullensaker
-- Ullstein
-- Vestnes
-- Værnesregionen (Meråker, Selbu, Stjørdal, Tydal)
-- Ås
+Alfabetisk rekkefølge
+1. Asker
+1. Aukra
+1. Bergen 
+1. Bærum
+1. Bodø
+1. Drammen 
+1. Grimstad
+1. Heim 
+1. Lier
+1. Molde
+1. Nordre Follo
+1. Oslo 
+1. Rauma
+1. Rindal
+1. Sunndal
+1. Tingvoll
+1. Ullensaker
+1. Ullstein
+1. Vestnes
+1. Værnesregionen (Meråker, Selbu, Stjørdal, Tydal)
+1. Ås
 
