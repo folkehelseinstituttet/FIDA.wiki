@@ -1,6 +1,7 @@
-### Hva er FIDA for kommuneoverlegen
-FIDA er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-offentlige statistikker til kommuneoverlegene sammen med KS. Statistikkene er ikke offentlig tilgjengelig av personvernhensyn: De kan inneholder informasjon som for sjeldne sykdommer/små kommuner kan brukes til å identifisere mennesker. 
+### Hva er Kommunens sykdomsoversikt (KoSy)
+... er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-offentlige statistikker til kommuneoverlegene sammen med KS. Statistikkene er ikke offentlig tilgjengelig av personvernhensyn: De kan inneholder informasjon som for sjeldne sykdommer/små kommuner kan brukes til å identifisere mennesker. 
 
+Løsningen er levert levert av et prosjekt som heter FIDA - og FIDA er blitt brukt som et synonym fram til desember 2024.
 
 ### Hvordan får jeg tilgang på dataene for kommunen min
 Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November 2024 tenker vi å utvide med noen flere kommuner, se [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker).
