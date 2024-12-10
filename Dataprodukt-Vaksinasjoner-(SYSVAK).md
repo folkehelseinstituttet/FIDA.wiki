@@ -1,7 +1,7 @@
 # Kilde
 Nasjonalt vaksinasjonsregister SYSVAK inneholder opplysninger om vaksinasjoner på individnivå. Alle vaksinasjoner er meldepliktige til SYSVAK, og skal registreres uten samtykke.
 
-Statistikk fra [SYSVAK](https://statistikk.fhi.no/) om vaksinasjon for kommuner i forskjellige aldersgrupper.
+Statistikk fra [SYSVAK](https://statistikk.fhi.no/sysvak/lVZP7gy37LbTSTh0xgF7rg) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
 Data om influensa- og koronavaksinasjon. 
