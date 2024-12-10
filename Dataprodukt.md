@@ -1,6 +1,6 @@
 I den tidlige fasen av prosjektet vi er, er dataprodukter rett og slett utvalgte statistikker som det og følger med en eller flere  visualisering til. Brukere vil se dette gjennom [dahboards](Dashboard) som er tilpasset deres behov og rettigheter. 
 
-Se menyen til høyre for liste over dataprodukter. Under de forskjellige dataproduktene vil du og finne tekniske detaljer om kvalitet og kontaktinformasjon til de som har levert data (som regel et helseregister). 
+Se menyen til høyre for liste over dataprodukter (det kan lønnes seg å taste _Dataprodukt_ der det står 'Find a Page'). Under de forskjellige dataproduktene vil du og finne tekniske detaljer om kvalitet og kontaktinformasjon til de som har levert data (som regel et helseregister). 
 
 Data og statistikker du ser i løsningen er _indirekte_ identifiserbare og regnes som personsensitive etter Personvernforordningen (GDPR). Du har som bruker ansvaret for at denne informasjonen ikke kommer på avveie. Samtidig er du som f.eks kommunelege avhengig av å dokumentere/kommunisere/begrunne valg og blir nødt til å gjøre anonymitetsvurderinger.
 
