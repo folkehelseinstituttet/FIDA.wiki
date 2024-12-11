@@ -111,4 +111,4 @@ Tellepunkter:
 # Se også
 
 [FHI Statistikk](https://allvis.fhi.no/msis) Du kan velge sykdommer og lage egne grafer her. 
-Noen eksempler er laget/lenket til på sykdomene over. 
+Se lenker for noen sykdommer over for eksempler. 
