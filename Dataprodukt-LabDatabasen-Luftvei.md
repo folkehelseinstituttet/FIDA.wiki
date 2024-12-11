@@ -50,3 +50,6 @@ Resultatene stammer fra prøver tatt i luftveiene
 
 ### Kjente feil og manlger
 - Per 2024-11-04 blir bydel som regel satt til "Uoppgitt" for barn i MSIS Lab Databasen. Dette gjør at de yngste vil være underrepresentert for når man ser på data per bydel.
+
+# Se også
+<Her kommer det lenker til andre statistikker, f.eks anonyme på kommune & landsbasis>
