@@ -11,6 +11,7 @@ NB: Vær oppmerksom på at tall for gastroenterittvirus ikke er komplette: For 2
 ## Tilgjengelighet
 Data er synlig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7)
 
+
 ## Kontaktinformasjon
 Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 
@@ -44,3 +45,6 @@ Resultatene stammer fra prøver tatt i avføring og dekker følgende agens
 
 ### Kjente feil og manlger
 - Per 2024-11-04 blir bydel som regel satt til "Uoppgitt" for barn i MSIS Lab Databasen. Dette gjør at de yngste vil være underrepresentert for når man ser på data per bydel.
+
+# Se også
+<Her kommer det lenker til andre statistikker, f.eks anonyme på kommune & landsbasis>
