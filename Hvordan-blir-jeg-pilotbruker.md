@@ -18,18 +18,25 @@ Vi har fortløpende dialog med alle pilotdeltakerne og tar imot innspill og erfa
 1. Du oppfordres til innspill - men vi kan selvsagt ikke love at vi greier å ta hensyn til alt. 
 
 ### Praktisk hjelp for å komme igang etter å ha blitt godkjent av FHI
-Kontakt alltid kommunens FIKS administrator. Dersom du ikke vet hvem det er kan du kontakte _KS brukerstøtte_ ([fiks@ks.no](mailto:fiks@ks.no)). NB! _KS Brukerstøtte_ kan ikke hjelpe deg som kommuneoverlege med selve løsningen, men kan hjelpe kommune-administratoren med å gi deg tilgang.
+* Kontakt kommunens FIKS administrator (dersom du ikke vet hvem det er kan du kontakte KS brukerstøtte ([fiks@ks.no](mailto:fiks@ks.no)). 
 
-Kommune-administrator trenger denne beskjeden når du bestiller tilgang:
-Fiks autentisering (Fiks FHI) er nå tilrettelagt med to nye pilot-apper fra Folkehelseinstituttet. Denne henvendelsen gjelder appen _Fida KOL_. For å gi tilgang må administrator i din kommune aktivere og legge til brukere i appen som heter Fida-KOL. Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsningen: 
+* Kommune-administrator trenger denne beskjeden når du bestiller tilgang:
 
-Fiks autentisering (Fiks FHI) er nå tilrettelagt med to nye pilot-apper fra Folkehelseinstituttet. Denne henvendelsen gjelder appen _Fida KOL_. 
-For å gi tilgang må administrator i din kommune aktivere og legge til brukere i appen som heter _Fida-KOL_.
-Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsningen: [Veileder Fiks autentisering (FHI) - KS Digital](https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fksdigital.no%2Fveileder-fiks-autentisering-fhi%2F&data=05%7C02%7CASA.KAREN.OTTERSTEDT%40fhi.no%7C9d156d508cfe4052653108dd0e0eed62%7C54475f801baa4ea99185c0de5cc603fe%7C0%7C0%7C638682179460654172%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=rV0K13EH39U%2FrxZ6bOTY3KUTwP%2BRQEjZjDxgiIfMpfo%3D&reserved=0)
+Fiks autentisering (Fiks FHI) er nå tilrettelagt med to nye pilot-apper fra Folkehelseinstituttet.  
+På admin sidene i dag vises disse to appene  
 
-Merk 
-- Det er _Fida-KOL_ som skal aktiveres (og IKKE _kommunale helsedata_ )
-- Det skal IKKE gis tilgang til andre en kommunens egne kommunelege(r)
+•	Kommunens sykdomsoversikt (KoSy)  
+•	Kommunale helsedata (som er et foreløpig arbeidsnavn)
+
+Denne henvendelsen gjelder appen Kommunens sykdomsoversikt (KoSy)
+
+For å gi tilgang må administrator legge til deg som bruker i appen som heter Kommunens sykdomsoversikt (KoSy)
+Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsningen: [Veileder Fiks autentisering (FHI) - KS Digital](https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fksdigital.no%2Fveileder-fiks-autentisering-fhi%2F&data=05%7C02%7CAlexanderJosefTheo.Wetzel%40fhi.no%7C77b8836c97b84110621c08dd19b72c4d%7C54475f801baa4ea99185c0de5cc603fe%7C0%7C0%7C638694996685033902%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=a6DYIZVVeLnlXRygOfz4n7KTwFq5T7ANjd5n0MZYixE%3D&reserved=0)
+Merk
+•	Det skal IKKE gis tilgang til andre en kommunens egne kommuneleger
+•	Appen kommunale helsedata skal ikke aktiveres
+
+
 
 
 # Deltagende kommuner
@@ -40,6 +47,7 @@ Alfabetisk rekkefølge
 1. Bærum
 1. Bodø
 1. Drammen 
+1. Enebak
 1. Grimstad
 1. Heim 
 1. Lier
