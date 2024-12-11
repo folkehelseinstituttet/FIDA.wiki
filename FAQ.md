@@ -21,7 +21,7 @@ Her er en liten mal du kan klippe inn i mailen:
 - Jeg ønsker tilgang fram til: 
 
 ### Hvordan får jeg tilgang på data for landet/fylket
-Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til hele landet. 
+Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til alle kommuner i hele landet. 
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
 <Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
 
