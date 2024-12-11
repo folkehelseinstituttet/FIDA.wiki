@@ -89,3 +89,7 @@ Tellepunkter:
 
 Tellepunkter:
 - Antall tilfeller
+
+# Se også
+
+- [FHI Statistikk](https://allvis.fhi.no/msis) Du kan velge sykdommer og lage egne grafer her. Det finnes egen ferdig oppsatt statistikk/eksempel for [Covid](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=713)
