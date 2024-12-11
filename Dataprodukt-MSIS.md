@@ -29,6 +29,10 @@ Daglig.
 Tellepunkter:
 - Antall Tilfeller
 
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Covid](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=713)
+
 # MSIS Mat-Dyr-Vann
 ## Dataelements:
 - MSIS-Campylobacteriose
@@ -44,10 +48,15 @@ Tellepunkter:
 Tellepunkter:
 - Antall Tilfeller
 
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Campylobacteriose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=901,301&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+
 # MSIS Tuberkulose
 ## Dataelements:
 - MSIS-Tuberkulose - aktiv sykdom
 - MSIS-Tuberkulose - forebyggende behandling
+
 
 ## Variable
 - Tid (uke)
@@ -58,6 +67,11 @@ Tellepunkter:
 
 Tellepunkter:
 - Antall tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Tuberkulose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=aar&diagnose=102&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+
 
 # MSIS Seksuelt overførbare infeksjoner
 ## Dataelements:
@@ -73,6 +87,10 @@ Tellepunkter:
 
 Tellepunkter:
 - Antall tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 # MSIS Resistente mikrober
 ## Dataelements:
@@ -92,4 +110,5 @@ Tellepunkter:
 
 # Se også
 
-- [FHI Statistikk](https://allvis.fhi.no/msis) Du kan velge sykdommer og lage egne grafer her. Det finnes egen ferdig oppsatt statistikk/eksempel for [Covid](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=713)
+[FHI Statistikk](https://allvis.fhi.no/msis) Du kan velge sykdommer og lage egne grafer her. 
+Noen eksempler er laget/lenket til på sykdomene over. 
