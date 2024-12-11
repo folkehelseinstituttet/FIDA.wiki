@@ -34,5 +34,5 @@ Ukentlig.
 
 # Se og
 
-- [Anonym fylkesstatistikk Influensavaksinasjon](https://statistikk.fhi.no/sysvak/lVZP7gy37LbTSTh0xgF7rg)
-- [Anonym fylkesstatistikk Koronavaksinasjon](https://statistikk.fhi.no/sysvak/xUfrAVu2ee3mLX82cesVgQ)
+- [Anonym fylkesstatistikk Influensavaksinasjon](https://statistikk.fhi.no/sysvak/lVZP7gy37LbTSTh0xgF7rg?MEASURE_TYPE=Antall&Geografi=03,11,15,18,31,32,33,34,39,40,42,46,50,55,56&Aldersgruppe=Alle&Kjonn=Begge&Uke=2024.48,2024.49,2024.50)
+- [Anonym fylkesstatistikk Koronavaksinasjon](https://statistikk.fhi.no/sysvak/xUfrAVu2ee3mLX82cesVgQ?MEASURE_TYPE=Antall&Geografi=03,11,15,18,31,32,33,34,39,40,42,46,50,55,56&Preparat=Alle&Aldersgruppe=Alle&Kjonn=Begge&Uke=2024.47,2024.48,2024.49,2024.50)
