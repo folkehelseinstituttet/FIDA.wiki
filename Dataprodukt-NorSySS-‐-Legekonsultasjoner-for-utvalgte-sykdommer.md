@@ -31,3 +31,6 @@ Fordi rapporteringen til Helfo fra enkelte leger kan være mange uker forsinket,
 
 Det er andeler som blir vist i dashboardene som er laget (her er et [eksempel-dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL) som krever pålogging og som ikke alle har tilgang til) . 
 Man må 7-8 uker tilbake i tid for å få pålitelige tall på antall konsultasjoner mens andelen er ofte riktig lenge før antall konsultasjoner er meldt inn.
+
+## Kommunehistorikk
+Kommunehistorikk vil alltid oppgis etter dagens kommuneinndeling. Dette gjøres ved at antallet konsultasjoner historisk blir ganget med befolkningsandelen i kommunen som ble overført til en ny kommune. Ved sammenslåing vil dette være 100%, men ved oppsplitting, er det befolkningsbrøken som styrer de historiske tallene.
