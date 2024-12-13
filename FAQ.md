@@ -55,6 +55,13 @@ Bruker med riktige privilegier kan (om logget på DHIS2) se laste-tidspunktene i
 
 Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk finnes i statistikkene.
 
+### Hvordan håndteres kommunesammenslåinger og -oppsplittinger?
+I utgangspunkter skal kommunene i Kommunens Sykdomsoversikt reflektere nåværende kommuneinndeling, også for historiske år. I tilfeller der kommuner har blitt sammenslått, vil de historiske dataene være den aggregerte verdien for de daværende kommunene. For eksempel, vil antallet tilfeller av influensa som blir oppgitt for Stavanger i 2019, være summen av influensatilfeller som ble registrert i de historiske kommunene Stavanger, Finnøy og Rennesøy. 
+
+Kommuneoppsplitting kan ikke håndteres på samme måte siden det ikke er klart hvilken av dagens kommuner de historiske dataen skulle blitt assosiert med. Dette vil som regel håndteres ved at de historiske kommunene vil være tilgjengelige i Kommunens Sykdomsoversikt, og at tallene som ble registrert i perioden kommuenen eksisterte blir assosiert med den kommunen. For eksempel, vil Ålesund (1507) fortsatt ha alle data som ble registrert i perioden 2020 til og med 2023, mens data for 2024 til dags dato vil være assosiert med Ålesund (1508) og Haram (1580). **OBS! Noen kilder vil ha annen logikk for dette.** Se dataproduktsidene om du er i tvil.
+
+Kilde for kommuneendringer er [SSB](https://www.ssb.no/klass/klassifikasjoner/131/koder).
+
 ### Hva er et dataprodukt?
 Se egen side om [dataprodukter](Dataprodukt)
 
