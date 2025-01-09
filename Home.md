@@ -8,5 +8,3 @@ Viktige sider her er:
 - [Brukervilkår](Brukervilkår)
 - [Dataprodukter](Dataprodukt)
 - [Dashboard](Dashboard)
-
--
