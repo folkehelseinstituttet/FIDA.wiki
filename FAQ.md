@@ -73,7 +73,7 @@ Her er noen lenker vi håper kan være nyttige:
    - [Legemiddelstatistikk](https://statistikk.fhi.no/lmr) pr ATC kode (nasjonale tall) 
 - Antibiotika 
    - Statistikk [Antibiotika-bruk](https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/legemidler)
-   - [Antibiotikarapport](https://www.fhi.no/nyheter/2024/na-kan-leger-fa-en-oversikt-over-egne-forskrivninger-av-antibiotika/) - Dette er beregnet på hva du som lege har skrevet ut, ikke på statistikk i kommunen.
+   - [Antibiotikarapport](https://www.fhi.no/nyheter/2024/na-kan-leger-fa-en-oversikt-over-egne-forskrivninger-av-antibiotika/) - Dette er beregnet på hva du som lege har skrevet ut, ikke på statistikk i kommunen. Tilgang krever pålogging gjennom [Tjenesteportalen for helseaktører](https://internett-portal.helsedirektoratet.no/)
 
 #### Dødsårsaksregisteret
 KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare.
