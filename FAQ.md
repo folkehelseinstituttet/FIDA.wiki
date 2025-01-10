@@ -42,8 +42,7 @@ Datakildene kommer gradvis til å levere bydelsdata: Disse vil dukke opp i løsn
 Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#Gamle-bydeler-i-Oslo) under
 
 ### Når blir data tilgjengelig for alle?
-Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at løsningen blir tilgjengelig for alle i løpet at 2025.
-
+Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at løsningen blir tilgjengelig for alle i løpet av 2025.
 
 ### Når er dataene fra?
 Enkleste måte er å se når data er fra er å se på nyeste tidsperiode. Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
@@ -64,6 +63,21 @@ Kilde for kommuneendringer er [SSB](https://www.ssb.no/klass/klassifikasjoner/13
 
 ### Hva er et dataprodukt?
 Se egen side om [dataprodukter](Dataprodukt)
+
+### Andre datakilder
+
+#### Jeg ønsker data om legemiddel-bruk i min kommune (antibiotika, antidepressiva etc)
+Det kan vi dessverre ikke tilby enda, her er det både utfordringer både i det juridiske, det logistiske og det datatekniske.
+Her er noen lenker vi håper kan være nyttige:
+- [Portal for legemiddelstatistikk](https://www.fhi.no/he/legemiddelbruk/)
+   - [Legemiddelstatistikk](https://statistikk.fhi.no/lmr) pr ATC kode (nasjonale tall) 
+- Antibiotika 
+   - Statistikk [Antibiotika-bruk](https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/legemidler)
+   - [Antibiotikarapport](https://www.fhi.no/nyheter/2024/na-kan-leger-fa-en-oversikt-over-egne-forskrivninger-av-antibiotika/) - Dette er beregnet på hva du som lege har skrevet ut, ikke på statistikk i kommunen.
+
+#### Dødsårsaksregisteret
+KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare.
+
 
 ### Hva er dette 'Slack'
 Det er en meldingstjeneste som er tilgjengelig for alle pilotbrukere og der prosjektet kan kommunisere. [Dette er adressen](https://ksfiks.slack.com/archives/C062X15H2R5), men den virker bare dersom du alt har vært invitert og laget en bruker. 
