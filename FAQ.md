@@ -86,12 +86,20 @@ Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc]
 
 <Om det er nødvendig beskriver vi mer her>
 
-### Bruk av DHIS til visualisering
+### Bruk av DHIS2
 #### Jeg finner ikke alle dataelementer
-6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Det er (noen ganger?) løgn! Prøv å velg f.eks Data elements så finner du det du leter etter 
+6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Med dette menyvalget er det ikke alltid alle dataelementer dukker opp. Velg 'Data elements' så finner du alle dataelementer som er tilgjengelig. 
 ![image](https://github.com/user-attachments/assets/4dab126c-54af-4345-97e4-4f2c22c2c7fc)
 
+#### Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?
+Ved å trykke på menyvalget "Add filter" får man opp en rekke alternativer for filtrering av hele dashbordet:
+![image](https://github.com/user-attachments/assets/8f61cc33-c0c9-4fb1-bfdf-61cb3a68691e)
+![image](https://github.com/user-attachments/assets/5af2d006-a279-4ac9-b5ef-1d0cf27efa54)
 
+Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger aldersgruppe, vil man få opp en meny hvor man kan velge de forskjellige gruppene som er tilgjengelig:
+![image](https://github.com/user-attachments/assets/7475f68d-1bbe-409b-ac4c-356b23e7121d)
+
+Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _òg_ 10-19.
 
 ### Bugs
 #### Når jeg logger på får jeg en fæl feilmelding
