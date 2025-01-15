@@ -36,6 +36,7 @@ Fylke/landsoversikter på FHI Statistikk
 # MSIS Mat-Dyr-Vann
 ## Dataelements:
 - MSIS-Campylobacteriose
+- MSIS-Salmonellose
 
 ## Variable
 - Tid (uke)
