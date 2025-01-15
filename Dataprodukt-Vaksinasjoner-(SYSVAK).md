@@ -27,6 +27,7 @@ Det leveres data på vaksinasjon mot influensa og korona.
 - Tid (uke)
 - Preparat
 
+
 For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med preparatnavn.
 
 ## Oppdateringsfrekvens
