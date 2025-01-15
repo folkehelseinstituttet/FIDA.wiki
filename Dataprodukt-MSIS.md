@@ -1,28 +1,29 @@
 # Kilde
-Data kommer fra Meldingssystem for smittsomme sykdommer, [MSIS](https://www.fhi.no/ut/msis/).
-Visualisering deles inn etter sykdomsgruppe eller spesifikke sykdommer, som beskrives i avsnitt under. Merk at aldersgruppeinndelingen er tilpasset den enkelte sykdom/sykdomsgruppe, og ikke nødvendigvis er like på tvers av sykdommene som presenteres fra MSIS.   
+Data kommer fra Meldingssystem for smittsomme sykdommer, [MSIS](https://www.fhi.no/ut/msis/). Visualiseringer er presentert etter sykdomsgruppe eller for spesifikke sykdommer, disse beskrives i avsnitt under. 
+
+## Generelle kommentarer til data fra MSIS:
+- Data for de enkelte sykdommene er representert i DHIS2 ved såkalte data elements ("MSIS-_navn på sykdom_"). 
+- Geografi (organisation unit) er basert på folkeregistrert adresse til den registrerte. 
+- Med mindre annet er presisert, er tidsperiode (period) lik ISO-uke for tilfellets første prøvetakingsdato. 
+- Aldersgruppeinndelingen er tilpasset den enkelte sykdom/sykdomsgruppe, og er ikke nødvendigvis like på tvers av sykdommene som presenteres fra MSIS.
 
 ## Kontaktinformasjon
-
 Henvendelser om data fra MSIS sendes til msis.data@fhi.no.
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
-
 
 ## Oppdateringsfrekvens
 Daglig.
 
 # MSIS Luftvei
 ## Dataelements
-(Dataelements (engelsk) er termen brukt i (engelsk) DHIS2 når man skal plukke dataelementer (norsk) til sine grafer)
-
 - MSIS-Covid-19
 - MSIS-Kikhoste
 
 ## Variabler
-- Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+- Tid 
+- Geografi
 - Alder (Aldersgrupper (MSIS)) 
 - Kjønn 
 
@@ -31,16 +32,17 @@ Tellepunkter:
 
 ## Se også
 Fylke/landsoversikter på FHI Statistikk
-- [Covid](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=713)
+- [Covid-19](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=713&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Kikhoste](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=101&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
-# MSIS Mat-Dyr-Vann
+# MSIS Mat/Vann/Dyr
 ## Dataelements:
 - MSIS-Campylobacteriose
 - MSIS-Salmonellose
 
 ## Variable
-- Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+- Tid 
+- Geografi 
 - Alder (Aldersgrupper (MSIS))
 - Kjønn 
 - Smittemåte (Mat/Vann/Dyr)
@@ -51,27 +53,28 @@ Tellepunkter:
 
 ## Se også
 Fylke/landsoversikter på FHI Statistikk
-- [Campylobacteriose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=901,301&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Campylobacteriose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=301&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Salmonellose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=302&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 # MSIS Tuberkulose
 ## Dataelements:
 - MSIS-Tuberkulose - aktiv sykdom
 - MSIS-Tuberkulose - forebyggende behandling
 
-
-## Variable
-- Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+## Variabler
+- Tid - for tilfeller av forebyggende behandling er tidsperiode basert på ISO-uke for oppstart behandling der denne er kjent, ellers på ISO-uke for registrering i MSIS.
+- Geografi
 - Alder (Aldersgrupper (MSIS))
 - Kjønn 
-- Organ lunge (Ja/Nei) Angir om tilfellet er lungetuberkulose eller at andre organ er rammet.
+- Organ lunge (Ja/Nei) - kun for aktiv sykdom: angir om tilfellet er lungetuberkulose eller at andre organ er rammet
 
 Tellepunkter:
 - Antall tilfeller
 
 ## Se også
 Fylke/landsoversikter på FHI Statistikk
-- [Tuberkulose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=aar&diagnose=102&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Tuberkulose - aktiv sykdom](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=102&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Tuberkulose - forebyggende behandling](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=111&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 
 # MSIS Seksuelt overførbare infeksjoner
@@ -79,11 +82,11 @@ Fylke/landsoversikter på FHI Statistikk
 - MSIS-Gonore
 
 ## Variable
-- Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
-- Alder (Aldersgruppe (SOI tilfeller)) - 
+- Tid
+- Geografi 
+- Alder (Aldersgruppe (SOI tilfeller))
 - Kjønn 
-- Smittemåte (Seksuelt overførbare smittemåter)
+- Smittemåte (SOI)
 - Smittet i utlandet (Norge/Utland/Ukjent)
 
 Tellepunkter:
@@ -91,16 +94,16 @@ Tellepunkter:
 
 ## Se også
 Fylke/landsoversikter på FHI Statistikk
-- [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=maaned&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,311)
 
 # MSIS Resistente mikrober
 ## Dataelements:
 - MSIS-MRSA
 - MSIS-Clostridioides difficile
 
-## Variable
-- Tid (uke)
-- Geografi - basert på folkeregistrert adresse til den registrerte (nasjonalt, fylke, kommune, bydel)
+## Variabler
+- Tid
+- Geografi
 - Alder (Aldersgruppe (resistente mikrober))
 - Kjønn 
 - Infeksjonsstatus (Bærerskap/Infeksjon/Ukjent infeksjonsstatus) (gjelder ikke CDI)
@@ -112,4 +115,4 @@ Tellepunkter:
 # Se også
 
 [FHI Statistikk](https://allvis.fhi.no/msis) Du kan velge sykdommer og lage egne grafer her. 
-Se lenker for noen sykdommer over for eksempler. 
+Se lenker over for eksempler. 
