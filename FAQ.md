@@ -93,10 +93,13 @@ Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc]
 
 #### Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?
 Ved å trykke på menyvalget "Add filter" får man opp en rekke alternativer for filtrering av hele dashbordet:
+1.
 ![image](https://github.com/user-attachments/assets/8f61cc33-c0c9-4fb1-bfdf-61cb3a68691e)
+2.
 ![image](https://github.com/user-attachments/assets/5af2d006-a279-4ac9-b5ef-1d0cf27efa54)
 
 Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger aldersgruppe, vil man få opp en meny hvor man kan velge de forskjellige gruppene som er tilgjengelig:
+3.
 ![image](https://github.com/user-attachments/assets/7475f68d-1bbe-409b-ac4c-356b23e7121d)
 
 Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _òg_ 10-19.
