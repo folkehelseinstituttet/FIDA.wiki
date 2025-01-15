@@ -27,7 +27,7 @@ Daglig.
 - Alder (Aldersgrupper (MSIS)) 
 - Kjønn 
 
-Tellepunkter:
+## Tellepunkter:
 - Antall Tilfeller
 
 ## Se også
@@ -48,7 +48,7 @@ Fylke/landsoversikter på FHI Statistikk
 - Smittemåte (Mat/Vann/Dyr)
 - Smittet i utlandet (Smittet i Norge/Utland/Ukjent)
 
-Tellepunkter:
+## Tellepunkter:
 - Antall Tilfeller
 
 ## Se også
@@ -68,7 +68,7 @@ Fylke/landsoversikter på FHI Statistikk
 - Kjønn 
 - Organ lunge (Ja/Nei) - kun for aktiv sykdom: angir om tilfellet er lungetuberkulose eller at andre organ er rammet
 
-Tellepunkter:
+## Tellepunkter:
 - Antall tilfeller
 
 ## Se også
@@ -89,7 +89,7 @@ Fylke/landsoversikter på FHI Statistikk
 - Smittemåte (SOI)
 - Smittet i utlandet (Norge/Utland/Ukjent)
 
-Tellepunkter:
+## Tellepunkter:
 - Antall tilfeller
 
 ## Se også
@@ -109,10 +109,10 @@ Fylke/landsoversikter på FHI Statistikk
 - Infeksjonsstatus (Bærerskap/Infeksjon/Ukjent infeksjonsstatus) (gjelder ikke CDI)
 - Smittet i utlandet (Norge/Utland/Ukjent smittested)
 
-Tellepunkter:
+## Tellepunkter:
 - Antall tilfeller
 
-# Se også
-
-[FHI Statistikk](https://allvis.fhi.no/msis) Du kan velge sykdommer og lage egne grafer her. 
-Se lenker over for eksempler. 
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [MRSA](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=806&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Clostridioides difficile](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=808&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
