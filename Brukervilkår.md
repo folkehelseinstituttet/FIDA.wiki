@@ -17,4 +17,4 @@ For å ivareta sikkerheten og sporbarheten i systemet lagrer vi følgende inform
 - Spesialtilpasninger du gjør i systemet 
 - Når du har gitt deg selv tilgang til data fra andre kommuner enn din egen 
 - Logg over hva du gjør i systemet 
-- At du har godtatt brukervilkårene.
+- At du har godtatt brukervilkårene
