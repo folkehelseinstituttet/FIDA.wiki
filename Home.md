@@ -4,7 +4,7 @@ er en løsning under utvikling/pilot for kommuneleger som gir tilgang ikke-offen
 Denne wikien har ikke fått sitt fulle innhold enda. 
 Viktige sider her er:
 
-- [FAQ](FAQ) - beskriver bl.a på piloten
+- [FAQ](FAQ) - beskriver blandt annet piloten
 - [Brukervilkår](Brukervilkår)
 - [Dataprodukter](Dataprodukt)
 - [Dashboard](Dashboard)
