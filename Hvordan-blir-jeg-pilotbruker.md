@@ -5,7 +5,7 @@ Hvilke data som er tilgjengelig blir fortløpende oppdatert på [dashboard](Dash
 - [MSIS-Labdatabasen](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) som inneholder prøvesvar fra landets mikrobiologiske laboratorier
 - [SYSVAK (Nasjonalt Vaksinasjonsregister)](https://www.fhi.no/va/sysvak/) 
 - [MSIS-registeret (Meldingssystem for smittsomme sykdommer)](https://www.fhi.no/ut/msis/) 
-- Data om legekonsultasjoner [Data om legekonsultasjoner](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer)
+- [Data om legekonsultasjoner](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer)
 
 # Om piloten og deltagelse
 I pilotfasen er det begrenset med data fra de ulike kildene, og vi kan ikke garantere kontinuerlig oppetid. 
