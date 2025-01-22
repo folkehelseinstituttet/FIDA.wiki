@@ -1,0 +1,24 @@
+# Om tilgang og app
+Du som kommuneoverlege har lov å se data fra andre kommuner dersom du vurderer at det er nødvendig. Mest vanlig er interesse for nabokommuner, men det kan og være sammenligning med kommuner som ligner. Du kan gi deg selv tilgang til andre kommuner midlertidig ved hjelp av en selvbetjenings-app etter at du er logget på.
+
+App'en får du tilgang til ved å klikke på ikonet som består av 9 små prikker, øverst til høyre på skjermen din:
+![image](https://github.com/user-attachments/assets/1b6cf422-2dbf-4cfe-8f04-8b5c0aa9e255)
+
+# Hvordan gi deg selv tilgang til andre kommuner
+## Velge kommune(r)
+Du navigerer deg rundt ved å 'åpne' fylker og klikke på ikonet 
+![image](https://github.com/user-attachments/assets/8ea01f3d-dc3e-4209-8bfa-33b34914fd2d) : Da får du opp en datovelger og kan sette en dato. Du vil ha tilgang til kommunen fram t.o.m denne datoen - etter det må du eventuelt tildele deg selv kommunen på nytt. Du kan velge flere kommuner på en gang, det er ikke nødvendig å trykke save for hver gang. Du kan og endre på datoer du har satt tidligere. 
+
+Det er deg som bruker som får ekstra kommuner, så om det er flere kommuneleger i en kommune må hver gjøre dette.
+
+## Begrunne hvorfor
+Du må velge en Årsak (nedtrekksmeny). Du kan og skrive en melding i en fritekstboks om du vil gi ekstra informasjon. For enkelte genrelle valg (f.eks Annet) må du skrive en begrunnelse før lagrer endringene dine
+
+## Lagre/Save
+Tilgangen gis etter at du har trykket `Save`
+
+## Eksempel
+Her er et eksempel på et utfylt skjema som gir ekstra tilgang til Halden og der det er blitt valgt en dato.
+
+Du trenger ikke å gi deg selv tilgang til den kommunen du kommer fra.
+![image](https://github.com/user-attachments/assets/56f94a47-e5c6-4f5e-83bf-ce2de4a0f574)
