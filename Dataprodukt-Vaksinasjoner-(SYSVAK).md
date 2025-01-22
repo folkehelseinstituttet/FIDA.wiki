@@ -9,7 +9,7 @@ Vaksinasjoner mot andre sykdommer vil komme etterhvert.
 
 ## Kontaktinformasjon
 
-Henvendelser om SYSVAK-registeret kan sendes på e-post til: sysvak@fhi.no
+Henvendelser om Nasjonalt vakisnasjonsregister SYSVAK kan sendes på e-post til: sysvak@fhi.no
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
@@ -22,13 +22,21 @@ Det leveres data på vaksinasjon mot influensa og korona.
 ## Variabler
 - Antall vaksinerte personer
 - Geografi - basert på folkeregistrert adresse til den vaksinerte (nasjonalt, fylke, kommune, bydel)
-- Alder
+- Alder ved vaksinasjonstidspunkt
 - Kjønn
 - Tid (uke)
 - Preparat 
-- Årsak (**OBS!** Høy usikkerhet)
+- Årsak til vaksinasjon (**OBS!** Høy usikkerhet)
 
-For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med preparatnavn. Både årsak og preparat blir registrert manuelt av vaksinatør, så disse har høy usikkerhet relatert til feilregistreringer. Vaksinasjonsårsakene som er tilgjengelige er helsepersonell, risikogruppe, graviditet 2. trimester og graviditet 3. trimester samt annen årsak og ukjent årsak.
+For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med preparatnavn. Verken årsak til vaksinasjon eller preparat er obligatorisk i innmeldingen til SYSVAK, så variablene har dårlig kvalitet da de ikke alltid er utfylt. 
+
+Årsaker til vaksinasjon som er tilgjengelige:
+- Helsepersonell
+- Risikogruppe
+- Graviditet 2. trimester 
+- Graviditet 3. trimester
+- Annen årsak
+- Ukjent årsak
 
 ## Oppdateringsfrekvens
 Ukentlig.
