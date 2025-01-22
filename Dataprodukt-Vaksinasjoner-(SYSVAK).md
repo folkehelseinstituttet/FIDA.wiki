@@ -25,10 +25,10 @@ Det leveres data på vaksinasjon mot influensa og korona.
 - Alder
 - Kjønn
 - Tid (uke)
-- Preparat
+- Preparat 
+- Årsak (**OBS!** Høy usikkerhet)
 
-
-For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med preparatnavn.
+For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med preparatnavn. Både årsak og preparat blir registrert manuelt av vaksinatør, så disse har høy usikkerhet relatert til feilregistreringer. Vaksinasjonsårsakene som er tilgjengelige er helsepersonell, risikogruppe, graviditet 2. trimester og graviditet 3. trimester samt annen årsak og ukjent årsak.
 
 ## Oppdateringsfrekvens
 Ukentlig.
