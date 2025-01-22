@@ -61,6 +61,9 @@ Kommuneoppsplitting kan ikke håndteres på samme måte siden det ikke er klart 
 
 Kilde for kommuneendringer er [SSB](https://www.ssb.no/klass/klassifikasjoner/131/koder).
 
+### Hvordan håndteres Svalbard?
+Den generelle regelen er at data for Svalbard skal registreres på kommune 2100 - Svalbard. Det varierer dog hvorvidt registrene har informasjon om hendelser som skjedde på Svalbard. Det vil derfor variere fra kilde til kilde hvorvidt data for Svalbard rapporteres på kommune 2100 - Svalbard eller 9999 - Uoppgitt.
+
 ### Hva er et dataprodukt?
 Se egen side om [dataprodukter](Dataprodukt)
 
