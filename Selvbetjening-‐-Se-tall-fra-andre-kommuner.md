@@ -1,8 +1,8 @@
 # Om tilgang og app
 Du som kommuneoverlege har lov å se data fra andre kommuner dersom du vurderer at det er nødvendig. Mest vanlig er interesse for nabokommuner, men det kan og være sammenligning med kommuner som ligner. Du kan gi deg selv tilgang til andre kommuner midlertidig ved hjelp av en selvbetjenings-app etter at du er logget på.
 
-App'en får du tilgang til ved å klikke på ikonet som består av 9 små prikker, øverst til høyre på skjermen din:
-![image](https://github.com/user-attachments/assets/7308f22b-6941-4700-b14a-28d56a3ec03b)
+App'en (KoSy Kommuneplukker) får du tilgang til ved å klikke på ikonet som består av 9 små prikker, øverst til høyre på skjermen din:
+![image](https://github.com/user-attachments/assets/8ea594ac-a6df-4c92-a7ad-323c0eaa637b)
 
 
 # Hvordan gi deg selv tilgang til andre kommuner
