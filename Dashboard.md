@@ -3,7 +3,7 @@ Merk at lenken til statistikkene bare virker om man er pålogget og har tilgang.
 # Kommunelege-dashboard
 Beregnet på kommunelegene og vil typisk inneholde data fra flere kilder - kan f.eks være sykdomsovervåking. 
 
-Man kan ha tilgang på flere kommuner (eller gi seg selv det). Muligheter og utfordringer med kommune sammenligninger er beskrevet [på denne siden](Selvbetjening-‐-Se-tall-fra-andre-kommuner))
+Man kan ha tilgang på flere kommuner (eller gi seg selv det). Muligheter og utfordringer med kommune sammenligninger er beskrevet [på denne siden](Selvbetjening-‐-Se-tall-fra-andre-kommuner). 
 
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
