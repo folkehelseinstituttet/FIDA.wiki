@@ -4,8 +4,8 @@ Du som kommuneoverlege kan gi deg selv tilgang til data fra andre kommuner derso
 Tilgangen til data er bl.a hjemlet i smittevernloven §2-2 (se mer informasjon i [bruksvilkårene](Bruksvilkår)). Dette er en svært vid hjemmel, og du kan derfor selv bestemme hvilke kommuner du skal ha tilgang til, men du må beskrive hvorfor og hvor lenge. 
 
 App'en `KoSy Kommuneplukker` får du tilgang til ved å klikke på ikonet som består av 9 små prikker, øverst til høyre på skjermen din (du må være pålogget KoSy):
-![image](https://github.com/user-attachments/assets/8ea594ac-a6df-4c92-a7ad-323c0eaa637b)
 
+![image](https://github.com/user-attachments/assets/8ea594ac-a6df-4c92-a7ad-323c0eaa637b)
 
 # Hvordan gi deg selv tilgang til andre kommuner
 ## Velge kommune(r)
