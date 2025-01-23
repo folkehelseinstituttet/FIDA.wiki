@@ -16,7 +16,7 @@ Det er deg som bruker som får ekstra kommuner, så om det er flere kommuneleger
 Du må velge en Årsak (nedtrekksmeny). Du kan og skrive en melding i en fritekstboks om du vil gi ekstra informasjon. For enkelte genrelle valg (f.eks Annet) må du skrive en begrunnelse før lagrer endringene dine
 
 ## Lagre/Save
-Tilgangen gis etter at du har trykket `Save`
+Tilgangen gis etter at du har trykket `Save`. Det er ikke mulig å fjerne datoer som er satt, men de kan flyttes fram i tid. Tilgangen fjernes automatisk ved utløpsdato.
 
 ## Bydeler
 Kortversjonen er: Gi deg selv tilgang til kommuner og ikke bydeler. Det er mulig å bare plukke ut enkelt bydeler, men det får noen pussige konsekvenser:
