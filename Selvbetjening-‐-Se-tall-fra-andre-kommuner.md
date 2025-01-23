@@ -30,3 +30,20 @@ Her er et eksempel på et utfylt skjema som gir ekstra tilgang til Halden og der
 
 Du trenger ikke å gi deg selv tilgang til den kommunen du kommer fra.
 ![image](https://github.com/user-attachments/assets/56f94a47-e5c6-4f5e-83bf-ce2de4a0f574)
+
+# Litt om kommune-sammenligning
+Vær klar over at mange visualiseringer viser tall som er summen av alle kommuner du har. 
+Det finnes (og man kan [selv lage](Data-visualizer-%E2%80%90-Hvordan-lage-visualiseringer-i-DHIS2)) visualiseringer/dashboards som sammenligninger kommuner - et eksempel er [dashboard for Influensa - Kommunesammenligning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf). 
+
+Et tips er å søke gjennom dashboard-navnene: 
+
+![image](https://github.com/user-attachments/assets/6b1a4920-b7e3-43c4-b8de-c33bcbc90bef)
+
+
+Dashboardene vil alle default vise data for de kommunene der kommunen har gitt deg tilgang. Som regel er det bare en kommune, men noen er kommuneoverlege for flere kommuner. Du må bruke filterknappen for å velge flere kommuner.
+
+![image](https://github.com/user-attachments/assets/0bcb2547-c628-49bc-b77b-217ba80274ce)
+
+
+
+
