@@ -2,7 +2,8 @@
 Du som kommuneoverlege har lov å se data fra andre kommuner dersom du vurderer at det er nødvendig. Mest vanlig er interesse for nabokommuner, men det kan og være sammenligning med kommuner som ligner. Du kan gi deg selv tilgang til andre kommuner midlertidig ved hjelp av en selvbetjenings-app etter at du er logget på.
 
 App'en får du tilgang til ved å klikke på ikonet som består av 9 små prikker, øverst til høyre på skjermen din:
-![image](https://github.com/user-attachments/assets/1b6cf422-2dbf-4cfe-8f04-8b5c0aa9e255)
+![image](https://github.com/user-attachments/assets/7308f22b-6941-4700-b14a-28d56a3ec03b)
+
 
 # Hvordan gi deg selv tilgang til andre kommuner
 ## Velge kommune(r)
@@ -16,6 +17,11 @@ Du må velge en Årsak (nedtrekksmeny). Du kan og skrive en melding i en friteks
 
 ## Lagre/Save
 Tilgangen gis etter at du har trykket `Save`
+
+## Bydeler
+Kortversjonen er: Gi deg selv tilgang til kommuner og ikke bydeler. Det er mulig å bare plukke ut enkelt bydeler, men det får noen pussige konsekvenser:
+- For enkelte datakilder som ikke leverer bydeler får du ingen data
+- Byen (f.eks Oslo/Bergen) vil da ha statistikk/tall på seg som KUN stammer fra bydelene du har valgt
 
 ## Eksempel
 Her er et eksempel på et utfylt skjema som gir ekstra tilgang til Halden og der det er blitt valgt en dato.
