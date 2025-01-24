@@ -17,6 +17,7 @@ Vi har fortløpende dialog med alle pilotdeltakerne og tar imot innspill og erfa
 1. Prosjektet bruker _Fiks autentisering_ hos _KS Digital_ for å sikre at det kun gis tilgang til kommuneoverleger godkjent av kommunen.
 1. Prosjektet bruker en løsning ([Slack](https://slack.com/help/articles/115004071768-What-is-Slack-)) for å kommunisere informasjon/besvare spørsmål. Dette er gratis for deg, men du må selv følge informasjonskanalen. Sensitive tall (inkludert skjermbilder med slike tall) skal ikke deles på Slack.
 1. Du oppfordres til innspill - men vi kan selvsagt ikke love at vi greier å ta hensyn til alt. 
+1. Du (eventuelt kommunen) må si ifra så fort du ikke lenger har tjenstlig behov for tilgang 
 
 ### Praktisk hjelp for å komme igang etter å ha blitt godkjent av FHI
 * Kontakt kommunens FIKS administrator (dersom du ikke vet hvem det er kan du kontakte KS brukerstøtte ([fiks@ks.no](mailto:fiks@ks.no)). 
