@@ -1,12 +1,12 @@
 ### Bakgrunn
-Kortversjon: Bruk søkefunksjonalitet i nettleseren din (ofte Control-F) for å søke etter stikkord på denne siden. 
+_**Kortversjon**: Bruk søkefunksjonalitet i nettleseren din (ofte Control-F) for å søke etter stikkord på denne siden._
 
 KoSy er banebrytende i den forstand at den samler 
 - veldig mye sensitiv informasjon 
 - fra veldig mange kilder
 - til veldig mange formål
 
-Slikt sett er det et umulig prosjekt å realisere og det vil i beste fall ta laaaang tid før alt er intuitivt. Denne siden er en søkeindeks som vi håper vil hjelpe til med mange temaer og hint om hvordan finne informasjon. 
+Slikt sett er det et ambisiøst prosjekt å realisere og det vil i beste fall ta laaaang tid før alt er intuitivt. Denne siden er en søkeindeks som vi håper vil hjelpe til med mange temaer og hint om hvordan finne det du leter etter. 
 
 Lenkene som går til sensitive data (i DHIS2 systemet) vil bare virke dersom du allerede er pålogget - i motsatt fall vil du bli bedt om å logge deg på.
 
@@ -15,7 +15,7 @@ Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://team
 ### Stikkord
 #### Helsepersonell
 Vi har lite informasjon om helsepersonell, men har noe om vaksiner
-- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A)
+- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
 
 
 ### Sykdommer
@@ -31,7 +31,7 @@ Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre
 - [Dashboard Influensa konsultasjoner terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) - se mer dokumentasjon på [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-Influensa-per-aldersgruppe-mot-terskelverdier)
 
 #### Salmonella/Salmonellose
-Denne er tilgjengelig på følgende dashboards
+Salmonella er tilgjengelig på følgende dashboard
 - [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
 
 
