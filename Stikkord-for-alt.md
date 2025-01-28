@@ -1,0 +1,41 @@
+### Bakgrunn
+Kortversjon: Bruk søkefunksjonalitet i nettleseren din (ofte Control-F) for å søke etter stikkord på denne siden. 
+
+KoSy er banebrytende i den forstand at den samler 
+- veldig mye sensitiv informasjon 
+- fra veldig mange kilder
+- til veldig mange formål
+
+Slikt sett er det et umulig prosjekt å realisere og det vil i beste fall ta laaaang tid før alt er intuitivt. Denne siden er en søkeindeks som vi håper vil hjelpe til med mange temaer og hint om hvordan finne informasjon. 
+
+Lenkene som går til sensitive data (i DHIS2 systemet) vil bare virke dersom du allerede er pålogget - i motsatt fall vil du bli bedt om å logge deg på.
+
+Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://teams.microsoft.com/l/team/19%3A7UBqcSQ2FY02ddc6SyepbmQ7XRRPSRSBTDcRkKhUmXw1%40thread.tacv2/conversations?groupId=929bac15-1fd3-4d23-ab01-41e3d30c1a6d&tenantId=54475f80-1baa-4ea9-9185-c0de5cc603fe) som er åpen for alle pilotbrukere! For mer generelle spørsmål se vår [FAQ](FAQ)
+
+### Stikkord
+#### Helsepersonell
+Vi har lite informasjon om helsepersonell, men har noe om vaksiner
+- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A)
+
+
+### Sykdommer
+#### E.Coli
+Pr. 28.1.25 har vi ikke data om E.Coli
+
+#### Influensa
+Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet.
+
+- [Dokumentasjon for Dashboard Influensaoversikt](Dashboard-Influensaoversikt) - Lite egnet for kommunesammenligning, se under
+- [Dashboard Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) - se mer dokumentasjon på [Dokumentasjon for Dashbord Influensa kommunesammenlikning](Dashbord-Influensa-kommunesammenlikning)
+- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Inneholder også underestimerte tall på vaksinerte helsepersonell. Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025)
+- [Dashboard Influensa konsultasjoner terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) - se mer dokumentasjon på [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-Influensa-per-aldersgruppe-mot-terskelverdier)
+
+#### Salmonella/Salmonellose
+Denne er tilgjengelig på følgende dashboards
+- [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
+
+
+
+
+
+
