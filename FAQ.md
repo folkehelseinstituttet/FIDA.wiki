@@ -76,13 +76,9 @@ Her er noen lenker vi håper kan være nyttige:
 KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare.
 
 
-### Hva er dette 'Slack'
-Det er en meldingstjeneste som er tilgjengelig for alle pilotbrukere og der prosjektet kan kommunisere. [Dette er adressen](https://ksfiks.slack.com/archives/C062X15H2R5), men den virker bare dersom du alt har vært invitert og laget en bruker. 
-
-Slack kan kjøres fra en nettleser, eller det kan installeres app på [mobil/pc](https://slack.com/downloads/windows)(mobil-lenker ligger nederst på 'windows'-siden)
-
-<Om det er nødvendig beskriver vi mer her>
-
+### Hva er dette 'Teams'
+Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips.
+Les om hvordan du får tilgang på [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker#Forutsetninger-for-deltagelse). 
 ### Bruk av DHIS2
 #### Jeg finner ikke alle dataelementer
 6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Med dette menyvalget er det ikke alltid alle dataelementer dukker opp. Velg 'Data elements' så finner du alle dataelementer som er tilgjengelig. 
