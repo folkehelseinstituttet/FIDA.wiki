@@ -58,6 +58,15 @@ Kilde for kommuneendringer er [SSB](https://www.ssb.no/klass/klassifikasjoner/13
 ### Hvordan håndteres Svalbard?
 Den generelle regelen er at data for Svalbard skal registreres på kommune 2100 - Svalbard. Det varierer dog hvorvidt registrene har informasjon om hendelser som skjedde på Svalbard. Det vil derfor variere fra kilde til kilde hvorvidt data for Svalbard rapporteres på kommune 2100 - Svalbard eller 9999 - Uoppgitt.
 
+### Jeg ønsker andre aldersinndelinger
+Det er forståelig, intervallene er av forskjellig lengde og varierer også fra statistikk til statistikk. Dessverre er det ingenting du kan gjøre for å endre intervallene. Og sannsynligvis vil ikke vi endre de heller.
+Vi er veldig klar over at det gjør det vanskelig å lage grafer som sammenligner sykdommer med mindre aldersinndelingene er like.
+
+Det er mange grunner til dette:
+- Ulike sykdommer har egenskaper som gjør at f.eks intervallet 'barn' må granuleres forskjellig. Tenk barnesykdommer vs kreft.
+- Det finnes offisiell statistikk fra FHI (og WHO) som bruker bestemte aldersgrupper og som er avhengig av sykdom. Tallene du ser i KoSy bruker ofte de samme aldersgruppene.
+- Det er teoretisk mulig å la deg få bestemme/tilpasse aldersgrupper selv, men det skaper noen tekniske problemer vi ikke kan prioritere. 
+
 ### Hva er et dataprodukt?
 Se egen side om [dataprodukter](Dataprodukt)
 
@@ -73,7 +82,7 @@ Her er noen lenker vi håper kan være nyttige:
    - [Antibiotikarapport](https://www.fhi.no/nyheter/2024/na-kan-leger-fa-en-oversikt-over-egne-forskrivninger-av-antibiotika/) - Dette er beregnet på hva du som lege har skrevet ut, ikke på statistikk i kommunen. Tilgang krever pålogging gjennom [Tjenesteportalen for helseaktører](https://internett-portal.helsedirektoratet.no/)
 
 #### Dødsårsaksregisteret
-KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare.
+KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare - Mye av det vi gjør skjer under hjemmel av smittevernloven mens dødsårsaksregisteret har sin egen hjemmel. 
 
 
 ### Hva er dette 'Teams'
