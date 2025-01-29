@@ -14,13 +14,12 @@ Man kan ha tilgang på flere kommuner (eller gi seg selv det). Muligheter og utf
 | [Koronaoversikt](Dashboard-Koronaoversikt) | [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  |
 | [Luftveisstatus](Dashboard-Luftveisstatus)| [Luftveisstatus Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
 | [MSIS Diverse sykdommer](Dashboard-MSIS)| [MSIS](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t)  |
-| [MSIS Diverse sykdommer](Dashboard-MSIS)| [MSIS](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t)  |
 | [MSIS Labdatabasen - Kommunesammenligning av luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)| [MSIS Labdatabasen - Kommunesammenligning av Luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/hVHkFqd5f7z) |
 
 
 
 # Register-dashboard
-Disse er først og fremst beregnet på dataeier og inneholder oversikt over data fra et register - sett på forskjellige måte. Kommuneleger har og tilgang, men ser da bare data fra de kommunene de har tilgang til 
+Disse er først og fremst beregnet på dataeier og inneholder oversikt over data fra et register - sett på forskjellige måte. Kommuneleger har og tilgang, men ser da bare data fra de kommunene de har tilgang til. 
 
 | Dokumentasjon  | Dashboard (krever at du er pålogget) |
 | ------------- | ------------- |
