@@ -1,3 +1,17 @@
+### Innholdsfortegnelse
+1. [Bakgrunn](#bakgrunn)
+2. [Stikkord](#stikkord)
+   1. [Alder](#alder)
+   2. [Forsinkelser i data](#forsinkelser-i-data)
+   3. [Helsepersonell](#helsepersonell)
+   4. [Individdata](#individdata)
+   5. [Kart](#kart)
+   6. [Logge på](#logge-på)
+3. [Sykdommer](#sykdommer)
+   1. [Etterspurte data vi ikke har enda](#etterspurte-data-v-ikke-har-enda)
+   2. [Influensa](#influensa)
+   3. [Salmonella/Salmonellose](#salmonella-salmonellose)
+
 ### Bakgrunn
 _**Kortversjon**: Bruk søkefunksjonalitet i nettleseren din (ofte Control-F) for å søke etter stikkord på denne siden._
 
