@@ -16,7 +16,18 @@ Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://team
 #### Helsepersonell
 Vi har lite informasjon om helsepersonell, men har noe om vaksiner
 - [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
+#### Individdata
+Relevant for søkeord: Dødsmelding, MSIS melding, kartløsning
+KoSy er en statistikk-løsning og vi har ikke lagret individ-data der - heller ikke dødsmeldinger/klinikermelding/msismelding o.l
+At vi ikke har/får individdata gjør det umulig å plotte f.eks sykdomstilfeller basert på gateadresser. 
 
+Det betyr at du må ta kontakt med de som har individdata (se [kontaktinformasjon MSIS](Dataprodukt-MSIS#Kontaktinformasjon) eller Dødsårsaksregisteret).
+
+Det hadde vært teknisk mulig (etter juridiske avklaringer) og laget en 'søknadsprosess' gjennom KoSy løsningen men det er det ingen planer for enda. 
+
+#### Kart
+Mange ønsker seg kart med oppløsning på sykdomsforekomster innenfor egen kommune. Det vil kunne vise områder med mye smitte.
+Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#Individdata). Beste oppløsningen vi greier er bydeler. 
 
 ### Sykdommer
 #### E.Coli
