@@ -1,7 +1,9 @@
 Denne siden er beregnet på deg, oftest en kommuneoverlege som har fått tilgang til sensitiv statistikk for din kommune!
 Løsningen er bare tilgjengelig for [pilot-kommuner](Hvordan-blir-jeg-pilotbruker) (følg lenken for mer info)
 
-Mange av lenkene på disse wiki-sidene peker inn i systemet og vil virke om du er pålogget. Dersom du ikke er pålogget men har tilgang, vil du en gang om dagen få en påloggingsdialog første gang du prøver å trykke på en lenke. Du får ikke logget på dersom ikke kommunen har gitt deg tilgang - se igjen [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker).
+Mange av lenkene på disse wiki-sidene peker inn i systemet og vil bare virke om du er pålogget. Dersom du ikke er logget inn men har tilgang, vil du en gang om dagen få en påloggingsdialog første gang du prøver å trykke på en lenke. Du får ikke logget på dersom ikke kommunen har gitt deg tilgang - se igjen [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker).
+
+Direkte pålogging kan gjøres via https://fida-kol.fhi.no/ . All pålogging krever, en gang om dagen, vanlig identifisering gjennom IdPorten - f.eks med bankid. 
 
 Dataene er sensitive i henhold til GDPR, og vi minner at du som en del av brukervilkårene er blitt orientert om du svært sannsynligvis kommer til å måtte forholde deg til [anonymitetsvurderinger](Anonymitetsvurderinger). 
 
