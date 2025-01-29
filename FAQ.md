@@ -3,8 +3,8 @@
 
 Løsningen er levert levert av et prosjekt som heter FIDA - og FIDA er blitt brukt som et synonym fram til desember 2024.
 
-### Hvordan får jeg tilgang på dataene for kommunen min
-Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November 2024 tenker vi å utvide med noen flere kommuner, se [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker).
+### Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på
+Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November 2024 tenker vi å utvide med noen flere kommuner, se [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker). Dersom du er en av pilotbrukerne må du logge på - dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker)
 
 #### Formelle avtaler som må være på plass for kommuneoverleger
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
