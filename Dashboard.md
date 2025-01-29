@@ -1,4 +1,5 @@
-Merk at lenken til statistikkene bare virker om man er pålogget og har tilgang. 
+Merk at lenken til dashboardene med statistikk bare virker om man er pålogget og har [tilgang](https://github.com/folkehelseinstituttet/FIDA/wiki/Hvordan-blir-jeg-pilotbruker). 
+Dersom man ikke er logget på enda vil man bli sendt videre til [https://fida-kol.fhi.no/](https://fida-kol.fhi.no/) som krever vanlig identifisering gjennom IdPorten - f.eks med bankid. Se mer informasjon på [Velkommen ny bruker](Velkommen-ny-bruker)
 
 # Kommunelege-dashboard
 Beregnet på kommunelegene og vil typisk inneholde data fra flere kilder - kan f.eks være sykdomsovervåking. 
