@@ -36,8 +36,8 @@ Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#Indiv
 Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker)
 
 ### Sykdommer
-#### E.Coli
-Pr. 28.1.25 har vi ikke data om E.Coli
+#### Etterspurte data vi ikke har enda
+Pr. 28.1.25 har vi ikke data om E.Coli, hepatitt, pneumokokker, streptokokker, syfilis. 
 
 #### Influensa
 Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet.
