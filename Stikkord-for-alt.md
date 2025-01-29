@@ -13,6 +13,9 @@ Lenkene som går til sensitive data (i DHIS2 systemet) vil bare virke dersom du 
 Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://teams.microsoft.com/l/team/19%3A7UBqcSQ2FY02ddc6SyepbmQ7XRRPSRSBTDcRkKhUmXw1%40thread.tacv2/conversations?groupId=929bac15-1fd3-4d23-ab01-41e3d30c1a6d&tenantId=54475f80-1baa-4ea9-9185-c0de5cc603fe) som er åpen for alle pilotbrukere! For mer generelle spørsmål se vår [FAQ](FAQ)
 
 ### Stikkord
+#### Alder
+Aldersinndelingene er låst. Se [FAQ (Aldersinndelinger)](FAQ#jeg-ønsker-andre-aldersinndelinger)
+
 #### Helsepersonell
 Vi har lite informasjon om helsepersonell, men har noe om vaksiner
 - [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
