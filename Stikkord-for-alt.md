@@ -8,7 +8,10 @@
   - [Logge på](#logge-på)
 - [Sykdommer](#sykdommer)
   - [Etterspurte data vi ikke har enda](#etterspurte-data-vi-ikke-har-enda)
-  - [Influensa](#influensa)
+  - [Gastroenterittvirus](#gastroenterittvirus)
+  - [Luftveisinfeksjoner](#luftveisinfeksjoner)
+  - [Korona](#korona)
+    - [Influensa](#influensa)
   - [Salmonella/Salmonellose](#salmonellasalmonellose)
 
 ### Bakgrunn
@@ -55,13 +58,26 @@ Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på 
 #### Etterspurte data vi ikke har enda
 Pr. 28.1.25 har vi ikke data om E.Coli, hepatitt, pneumokokker, streptokokker, syfilis. 
 
-#### Influensa
+#### Gastroenterittvirus
+For labotarioresultater agens Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus finnes et eget dashboardfra MSIS Labdatabasen. [MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenligninger.
+
+#### Luftveisinfeksjoner
+Se underpunkter for sykdommer som er mer spesifikt dokumentert. For labotarioresultater agens Adenovirus,
+Bordetella pertussis (kikhoste), Chlamydia pneumoniae, Influensavirus, Metapneumovirus, Mycoplasma pneumoniae, Parainfluensavirus, Rhinovirus, RS-virus, SARS-CoV-2 finnes et eget dashboard egnet for kommunesammenligning men kun med data fra MSIS Labdatabasen [MSIS Labdatabasen - Kommunesammenligning av luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
+
+#### Korona
+Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  som er dokumentert [her](Dashboard-Koronaoversikt).
+
+Korona vises og sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
+
+##### Influensa
 Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet.
 
-- [Dokumentasjon for Dashboard Influensaoversikt](Dashboard-Influensaoversikt) - Lite egnet for kommunesammenligning, se under
+- [Dokumentasjon for Dashboard Influensaoversikt](Dashboard-Influensaoversikt) - Lite egnet for kommunesammenligning, men se også under
 - [Dashboard Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) - se mer dokumentasjon på [Dokumentasjon for Dashbord Influensa kommunesammenlikning](Dashbord-Influensa-kommunesammenlikning)
 - [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Inneholder også underestimerte tall på vaksinerte helsepersonell. Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025)
 - [Dashboard Influensa konsultasjoner terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) - se mer dokumentasjon på [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-Influensa-per-aldersgruppe-mot-terskelverdier)
+
 
 #### Salmonella/Salmonellose
 Salmonella er tilgjengelig på følgende dashboard
