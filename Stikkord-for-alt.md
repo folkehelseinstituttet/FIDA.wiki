@@ -16,6 +16,9 @@ Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://team
 #### Alder
 Aldersinndelingene er låst. Se [FAQ (Aldersinndelinger)](FAQ#jeg-ønsker-andre-aldersinndelinger)
 
+#### Forsinkelser i data
+Se [FAQ (Når er dataene fra)](FAQ#når-er-dataene-fra).
+
 #### Helsepersonell
 Vi har lite informasjon om helsepersonell, men har noe om vaksiner
 - [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
