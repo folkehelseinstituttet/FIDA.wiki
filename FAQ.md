@@ -1,3 +1,5 @@
+### Innhold
+- [Innhold](#innhold)
 - [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
   - [Formelle avtaler som må være på plass for kommuneoverleger](#formelle-avtaler-som-må-være-på-plass-for-kommuneoverleger)
