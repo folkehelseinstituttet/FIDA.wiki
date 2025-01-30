@@ -20,7 +20,7 @@ Direkte pålogging kan gjøres via https://fida-kol.fhi.no/ . All pålogging kre
 `VIKTIG!!!`
 Første gang du logger på (og med noen måneders mellomrom) MÅ du godkjenne [brukervilkår](Brukervilkår). Dialogen kommer på en egen side om du må taste inn navnet/email og huke av for brukervilkårene. 
 Dersom du ikke gjør det blir du ikke opprettet som bruker og kommer ikke inn i systemet.  
-Se [FAQ](FAQ##jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på) om du ikke har sett/godkjent brukervilkårene. 
+Se [FAQ](FAQ#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på) om du ikke har sett/godkjent brukervilkårene. 
 
 Når du logger på i systemet kommer du rett inn et dashboard - en samling visualisering som er tilpasset et bestemt behov. Systemet husker hvilket dashboard du sist var interessert i - men første gang du logger på får du et tomt dashboard.
 
