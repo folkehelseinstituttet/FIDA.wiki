@@ -4,6 +4,7 @@
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
   - [Formelle avtaler som må være på plass for kommuneoverleger](#formelle-avtaler-som-må-være-på-plass-for-kommuneoverleger)
 - [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
+  - [Slette nettleserdata/cache](#slette-nettleserdatacache)
 - [Hvordan kan jeg se andre kommuner enn min egen](#hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
 - [Hvordan får jeg tilgang på data for landet/fylket](#hvordan-får-jeg-tilgang-på-data-for-landetfylket)
 - [Kan jeg få tilgang til bydeler i min bydel?](#kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
@@ -47,7 +48,7 @@ Dersom du har lukket vinduet med bl.a brukervilkårene i så er det litt ugreit 
 #### Slette nettleserdata/cache
 Klikk [her for et bilde](https://github.com/user-attachments/assets/7ce44ff9-0c32-43f3-8325-eaf81f12fd93) av hvordan man sletter cache for Chrome (siste døgn). 
 
-Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder mange nettlesere - pass gjerne på at du bare tar siste døgn ...)
+Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder mange nettlesere - pass gjerne på at du bare tar siste døgn ...
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til å se andre kommuner. Følg lenken for [dokumentasjon](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
