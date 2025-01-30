@@ -56,13 +56,16 @@ Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til 
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til alle kommuner i hele landet. 
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
-Under [dataprodukter](Dataprodukter) har vi forsøkt å lage noen snarveier til relevante statistikker på FHI Statistikk
+Under [dataprodukter](Dataprodukt) har vi forsøkt å lage noen snarveier til relevante statistikker på FHI Statistikk
 
 <Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
 
 ### Kan jeg få tilgang til bydeler i min bydel?
 Datakildene kommer gradvis til å levere bydelsdata: Disse vil dukke opp i løsningen som en 'organization': 
+
 ![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
+
+
 
 
 
