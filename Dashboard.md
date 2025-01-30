@@ -28,3 +28,4 @@ Disse er først og fremst beregnet på dataeier og inneholder oversikt over data
 | [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)| [MSIS Labdatabasen - Luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)  |
 | [MSIS Labdatabasen - Gastroenterittvirus](Dashbord-‐-MSIS-lab-DB-‐-Gastroenterittvirus)| [MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7)  |
 
+pwd

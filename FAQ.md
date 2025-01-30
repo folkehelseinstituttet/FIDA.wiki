@@ -3,6 +3,7 @@
 - [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
   - [Formelle avtaler som må være på plass for kommuneoverleger](#formelle-avtaler-som-må-være-på-plass-for-kommuneoverleger)
+- [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
 - [Hvordan kan jeg se andre kommuner enn min egen](#hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
 - [Hvordan får jeg tilgang på data for landet/fylket](#hvordan-får-jeg-tilgang-på-data-for-landetfylket)
 - [Kan jeg få tilgang til bydeler i min bydel?](#kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
@@ -35,6 +36,10 @@ Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November
 Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
 1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
 1. Kommune v/ kommunedirektør tegner avtale med FHI om å få tilgang på FHI sine tjenester publisert gjennom KS FIKS. Pr. 1.11.2024 arbeides det med denne, men pilotkommuner kan allikevel få tilgang [etter avtale med prosjektet](Hvordan-blir-jeg-pilotbruker). Merk og at du foreløpig ikke kan logge deg på gjennom FIKS plattformen, men kan bruke lenkene du finner på denne wikien. 
+
+### Jeg har fått tilgang av kommunen men får ikke logget på
+1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen har gjort sin del 
+2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Brukervilkår) vil du ikke kunne logge på. For å tvinge fram brukervikår på nytt må du *her kommer det mer tekst*.
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til å se andre kommuner. Følg lenken for [dokumentasjon](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
