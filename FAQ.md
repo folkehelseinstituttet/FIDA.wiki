@@ -40,7 +40,14 @@ Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommun
 ### Jeg har fått tilgang av kommunen men får ikke logget på
 1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen har gjort sin del 
 2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Brukervilkår) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
-Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging. 
+
+Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging.
+
+Dersom du har lukket vinduet med bl.a brukervilkårene i så er det litt ugreit fordi IdPorten mener at du er logget på alt ;-) . Enten prøver du igjen i morgen eller så kan du slette nettleserdata ('cache'). 
+#### Slette nettleserdata/cache
+Klikk [her for et bilde](https://github.com/user-attachments/assets/7ce44ff9-0c32-43f3-8325-eaf81f12fd93) av hvordan man sletter cache for Chrome (siste døgn). 
+
+Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder mange nettlesere - pass gjerne på at du bare tar siste døgn ...)
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til å se andre kommuner. Følg lenken for [dokumentasjon](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
