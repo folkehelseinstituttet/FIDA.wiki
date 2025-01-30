@@ -39,7 +39,8 @@ Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommun
 
 ### Jeg har fått tilgang av kommunen men får ikke logget på
 1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen har gjort sin del 
-2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Brukervilkår) vil du ikke kunne logge på. For å tvinge fram brukervikår på nytt må du *her kommer det mer tekst*.
+2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Brukervilkår) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
+Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging. 
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til å se andre kommuner. Følg lenken for [dokumentasjon](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
