@@ -6,12 +6,13 @@
   - [Individdata](#individdata)
   - [Kart](#kart)
   - [Logge på](#logge-på)
+  - [Vaksiner](#vaksiner)
 - [Sykdommer](#sykdommer)
   - [Etterspurte data vi ikke har enda](#etterspurte-data-vi-ikke-har-enda)
   - [Gastroenterittvirus](#gastroenterittvirus)
   - [Luftveisinfeksjoner](#luftveisinfeksjoner)
-    - [Korona](#korona)
     - [Influensa](#influensa)
+    - [Korona](#korona)
   - [Mat Vann Dyr](#mat-vann-dyr)
 
 ### Bakgrunn
@@ -54,6 +55,12 @@ Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#Indiv
 #### Logge på
 Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker)
 
+#### Vaksiner
+Vi har noen dashboards som viser hvilke pereparater (vaksiner) som er i bruk. Pr Januar 2025 er det bare tall for Influsensa og Korona som er publisert. Se 
+
+- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025)
+
+
 ### Sykdommer
 #### Etterspurte data vi ikke har enda
 Pr. 28.1.25 har vi ikke data om E.Coli, hepatitt, pneumokokker, streptokokker, syfilis. 
@@ -61,23 +68,24 @@ Pr. 28.1.25 har vi ikke data om E.Coli, hepatitt, pneumokokker, streptokokker, s
 #### Gastroenterittvirus
 For labotarioresultater agens Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus finnes et eget dashboardfra MSIS Labdatabasen. [MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenligninger.
 
-
 #### Luftveisinfeksjoner
 Se underpunkter for sykdommer som er mer spesifikt dokumentert. For labotarioresultater agens Adenovirus,
 Bordetella pertussis (kikhoste), Chlamydia pneumoniae, Influensavirus, Metapneumovirus, Mycoplasma pneumoniae, Parainfluensavirus, Rhinovirus, RS-virus, SARS-CoV-2 finnes et eget dashboard egnet for kommunesammenligning men kun med data fra MSIS Labdatabasen [MSIS Labdatabasen - Kommunesammenligning av luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
-
-##### Korona
-Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  som er dokumentert [her](Dashboard-Koronaoversikt).
-
-Korona vises og sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
-
 ##### Influensa
-Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet.
+Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet. Mange av disse inneholder også data om Korona.
 
 - [Dokumentasjon for Dashboard Influensaoversikt](Dashboard-Influensaoversikt) - Lite egnet for kommunesammenligning, men se også under
 - [Dashboard Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) - se mer dokumentasjon på [Dokumentasjon for Dashbord Influensa kommunesammenlikning](Dashbord-Influensa-kommunesammenlikning)
 - [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Inneholder også underestimerte tall på vaksinerte helsepersonell. Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025)
 - [Dashboard Influensa konsultasjoner terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) - se mer dokumentasjon på [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-Influensa-per-aldersgruppe-mot-terskelverdier)
+- Vaskiner satt finnes på [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025)
+
+
+##### Korona
+Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Koronaoversikt Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  som er dokumentert [her](Dashboard-Koronaoversikt).
+
+Korona vises ofte sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
+
 
 #### Mat Vann Dyr
 Campylobacteriose, Salmonella, Salmonellose er tilgjengelig på følgende dashboard
