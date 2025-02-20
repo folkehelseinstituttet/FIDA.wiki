@@ -22,6 +22,7 @@
   - [Jeg finner ikke alle dataelementer](#jeg-finner-ikke-alle-dataelementer)
   - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
 - [Bugs](#bugs)
+  - [Alt for høye vaksinasjonstall](#alt-for-høye-vaksinasjonstall)
   - [Jeg tror det er feil i tallene](#jeg-tror-det-er-feil-i-tallene)
   - [Når jeg logger på får jeg en fæl feilmelding](#når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
   - [Gamle bydeler i Oslo](#gamle-bydeler-i-oslo)
@@ -156,6 +157,10 @@ Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger alde
 Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _òg_ 10-19.
 
 ### Bugs
+
+#### Alt for høye vaksinasjonstall
+20.2.25 ble det oppdaget at vaksinasjonstallene er helt feil (alt for høye). Vi jobber med å fikse dette.
+
 #### Jeg tror det er feil i tallene
 Se egen side om [Hvordan melde feil](Feil)
 
