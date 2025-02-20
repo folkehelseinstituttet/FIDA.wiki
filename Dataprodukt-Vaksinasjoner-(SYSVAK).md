@@ -4,7 +4,7 @@ Nasjonalt vaksinasjonsregister SYSVAK inneholder opplysninger om vaksinasjoner p
 Statistikk fra [SYSVAK](https://statistikk.fhi.no/sysvak/lVZP7gy37LbTSTh0xgF7rg) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
-Data om influensa- og koronavaksinasjon. 
+Data om influensa- og koronavaksinasjon i sesongen 2024/2025. 
 Vaksinasjoner mot andre sykdommer vil komme etterhvert. 
 
 ## Kontaktinformasjon
@@ -39,7 +39,7 @@ For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med pr
 - Ukjent årsak
 
 ## Oppdateringsfrekvens
-Ukentlig.
+Daglig.
 
 # Se og
 
