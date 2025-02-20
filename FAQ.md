@@ -22,6 +22,7 @@
   - [Jeg finner ikke alle dataelementer](#jeg-finner-ikke-alle-dataelementer)
   - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
 - [Bugs](#bugs)
+  - [Jeg tror det er feil i tallene](#jeg-tror-det-er-feil-i-tallene)
   - [Når jeg logger på får jeg en fæl feilmelding](#når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
   - [Gamle bydeler i Oslo](#gamle-bydeler-i-oslo)
 
@@ -155,6 +156,9 @@ Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger alde
 Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _òg_ 10-19.
 
 ### Bugs
+#### Jeg tror det er feil i tallene
+Se egen side om [Hvordan melde feil](Feil)
+
 #### Når jeg logger på får jeg en fæl feilmelding
 30.9.24: 
 ![image](https://github.com/user-attachments/assets/31c9c6ab-9f41-4415-824d-04f74c03cc04)
@@ -165,9 +169,4 @@ Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessve
 For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS og MSIS-Labdatabasen), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt. 
 
 Dessverre er ikke dette helt enkelt å fikse så det kan ta litt tid før dette er ordnet
-
-
-
-
-
 
