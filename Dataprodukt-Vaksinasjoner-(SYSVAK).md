@@ -39,7 +39,7 @@ For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med pr
 - Ukjent årsak
 
 ## Oppdateringsfrekvens
-Daglig.
+Daglig. Inneværende uke blir ikke korrekt før den er fullført.
 
 # Se og
 
