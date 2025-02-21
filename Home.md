@@ -8,3 +8,5 @@ Viktige sider her er:
 - [Brukervilkår](Brukervilkår)
 - [Dataprodukter](Dataprodukt)
 - [Dashboard](Dashboard)
+
+For deg som alt har tilgang - her er en side med [Stikkord for 'alt'](Stikkord-for-alt)
