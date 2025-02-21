@@ -154,12 +154,12 @@ Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger alde
 
 ![image](https://github.com/user-attachments/assets/7475f68d-1bbe-409b-ac4c-356b23e7121d)
 
-Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _òg_ 10-19.
+Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _og_ 10-19.
 
 ### Bugs
 
 #### Alt for høye vaksinasjonstall
-20.2.25 ble det oppdaget at vaksinasjonstallene er helt feil (alt for høye). Vi jobber med å fikse dette.
+20.2.25 ble det oppdaget at vaksinasjonstallene er helt feil (alt for høye). Vi jobber med å fikse dette - i mellomtiden er alle vaksinasjonsdata borte
 
 #### Jeg tror det er feil i tallene
 Se egen side om [Hvordan melde feil](Feil)
