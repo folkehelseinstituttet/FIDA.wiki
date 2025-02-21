@@ -53,17 +53,18 @@ Alfabetisk rekkefølge
 1. Enebak
 1. Grimstad
 1. Heim 
-1. Lier
-1. Molde
-1. Nordre Follo
-1. Oslo 
-1. Rauma
-1. Rindal
-1. Sunndal
-1. Tingvoll
-1. Ullensaker
-1. Ullstein
-1. Vestnes
-1. Værnesregionen (Meråker, Selbu, Stjørdal, Tydal)
-1. Ås
+1. Herøy
+3. Lier
+4. Molde
+5. Nordre Follo
+6. Oslo 
+7. Rauma
+8. Rindal
+9. Sunndal
+10. Tingvoll
+11. Ullensaker
+12. Ullstein
+13. Vestnes
+14. Værnesregionen (Meråker, Selbu, Stjørdal, Tydal)
+15. Ås
 
