@@ -57,6 +57,46 @@ Fylke/landsoversikter på FHI Statistikk
 - [Campylobacteriose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=301&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Salmonellose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=302&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
+# MSIS Resistente mikrober
+## Dataelements:
+- MSIS-MRSA
+- MSIS-Clostridioides difficile
+
+## Variabler
+- Tid
+- Geografi
+- Alder (Aldersgruppe (resistente mikrober))
+- Kjønn 
+- Infeksjonsstatus (Bærerskap/Infeksjon/Ukjent infeksjonsstatus) (gjelder ikke CDI)
+- Smittet i utlandet (Norge/Utland/Ukjent smittested)
+
+## Tellepunkter:
+- Antall tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [MRSA](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=806&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Clostridioides difficile](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=808&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+
+# MSIS Seksuelt overførbare infeksjoner
+## Dataelements:
+- MSIS-Gonore
+
+## Variable
+- Tid
+- Geografi 
+- Alder (Aldersgruppe (SOI tilfeller))
+- Kjønn 
+- Smittemåte (SOI)
+- Smittet i utlandet (Norge/Utland/Ukjent)
+
+## Tellepunkter:
+- Antall tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,311)
+
 # MSIS Tuberkulose
 ## Dataelements:
 - MSIS-Tuberkulose - aktiv sykdom
@@ -78,45 +118,9 @@ Fylke/landsoversikter på FHI Statistikk
 - [Tuberkulose - forebyggende behandling](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=111&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 
-# MSIS Seksuelt overførbare infeksjoner
-## Dataelements:
-- MSIS-Gonore
 
-## Variable
-- Tid
-- Geografi 
-- Alder (Aldersgruppe (SOI tilfeller))
-- Kjønn 
-- Smittemåte (SOI)
-- Smittet i utlandet (Norge/Utland/Ukjent)
 
-## Tellepunkter:
-- Antall tilfeller
 
-## Se også
-Fylke/landsoversikter på FHI Statistikk
-- [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,311)
-
-# MSIS Resistente mikrober
-## Dataelements:
-- MSIS-MRSA
-- MSIS-Clostridioides difficile
-
-## Variabler
-- Tid
-- Geografi
-- Alder (Aldersgruppe (resistente mikrober))
-- Kjønn 
-- Infeksjonsstatus (Bærerskap/Infeksjon/Ukjent infeksjonsstatus) (gjelder ikke CDI)
-- Smittet i utlandet (Norge/Utland/Ukjent smittested)
-
-## Tellepunkter:
-- Antall tilfeller
-
-## Se også
-Fylke/landsoversikter på FHI Statistikk
-- [MRSA](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=806&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
-- [Clostridioides difficile](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=808&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 # MSIS Systemiske sykdommer
 ## Dataelements:
