@@ -47,6 +47,7 @@ Fylke/landsoversikter på FHI Statistikk
 - Kjønn 
 - Smittemåte (Mat/Vann/Dyr)
 - Smittet i utlandet (Smittet i Norge/Utland/Ukjent)
+- Salmonella serovar - kun for salmonellose
 
 ## Tellepunkter:
 - Antall Tilfeller
@@ -116,3 +117,21 @@ Fylke/landsoversikter på FHI Statistikk
 Fylke/landsoversikter på FHI Statistikk
 - [MRSA](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=806&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Clostridioides difficile](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=808&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+
+# MSIS Systemiske sykdommer
+## Dataelements:
+- MSIS-Systemisk meningokokksykdom
+
+## Variable
+- Tid 
+- Geografi 
+- Alder (Aldersgrupper (systemiske sykdommer))
+- Kjønn 
+- Serogruppe - kun for systemisk meningokokksykdom
+
+## Tellepunkter:
+- Antall Tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Systemisk meningokokksykdom](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=707&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
