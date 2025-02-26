@@ -97,6 +97,27 @@ Fylke/landsoversikter på FHI Statistikk
 Fylke/landsoversikter på FHI Statistikk
 - [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,311)
 
+# MSIS Systemiske sykdommer
+## Dataelements:
+- MSIS-Systemisk gruppe A streptokokksykdom
+- MSIS-Systemisk gruppe B streptokokksykdom
+- MSIS-Systemisk meningokokksykdom
+- MSIS-Systemisk pneumokokksykdom
+
+## Variable
+- Tid 
+- Geografi 
+- Alder (Aldersgrupper (systemiske sykdommer))
+- Kjønn 
+- Serogruppe - kun for systemisk meningokokksykdom
+
+## Tellepunkter:
+- Antall Tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Systemisk meningokokksykdom](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=707&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+
 # MSIS Tuberkulose
 ## Dataelements:
 - MSIS-Tuberkulose - aktiv sykdom
@@ -119,23 +140,3 @@ Fylke/landsoversikter på FHI Statistikk
 
 
 
-
-
-
-# MSIS Systemiske sykdommer
-## Dataelements:
-- MSIS-Systemisk meningokokksykdom
-
-## Variable
-- Tid 
-- Geografi 
-- Alder (Aldersgrupper (systemiske sykdommer))
-- Kjønn 
-- Serogruppe - kun for systemisk meningokokksykdom
-
-## Tellepunkter:
-- Antall Tilfeller
-
-## Se også
-Fylke/landsoversikter på FHI Statistikk
-- [Systemisk meningokokksykdom](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=707&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
