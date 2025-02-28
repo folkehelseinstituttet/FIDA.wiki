@@ -63,7 +63,7 @@ Vi har noen dashboards som viser hvilke pereparater (vaksiner) som er i bruk. Pr
 
 ### Sykdommer
 #### Etterspurte data vi ikke har enda
-Pr. 28.1.25 har vi ikke data om E.Coli, hepatitt, pneumokokker, streptokokker, syfilis. 
+Pr. 28.2.25 har vi ikke data om E.Coli, hepatitt, syfilis. 
 
 #### Gastroenterittvirus
 For labotarioresultater agens Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus finnes et eget dashboardfra MSIS Labdatabasen. [MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenligninger.
@@ -87,11 +87,12 @@ Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Koronaoversikt Dashboard](ht
 Korona vises ofte sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
 
 
-#### Mat Vann Dyr
+##### Mat Vann Dyr
 Campylobacteriose, Salmonella, Salmonellose er tilgjengelig på følgende dashboard
 - [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
 
-
+##### Systemiske sykdommer
+Systemisk meningokokk, pneumokokk, gruppe A streptokokk og gruppe B streptokokk er tilgjengelig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/YnNJXyvM3ci)
 
 
 
