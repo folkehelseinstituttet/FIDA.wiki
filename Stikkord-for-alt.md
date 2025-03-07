@@ -65,8 +65,8 @@ Vi har noen dashboards som viser hvilke pereparater (vaksiner) som er i bruk. Pr
 #### Etterspurte data vi ikke har enda
 Pr. 28.2.25 har vi ikke data om E.Coli, hepatitt, syfilis. 
 
-#### Gastroenterittvirus
-For labotarioresultater agens Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus finnes et eget dashboardfra MSIS Labdatabasen. [MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenligninger.
+#### Gastroenteritt
+For labotarioresultater har vi følgende agens av gastroenterittvirus Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus. Finnes et eget dashboardfra MSIS Labdatabasen. [MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenligninger. For legekonsultasjoner har vi gastroenteritt (ICPC-2 kodene D11, D70 og D73) i følgende [visualisering](https://fida-kol.fhi.no/dhis-web-data-visualizer/#/xGFnWddfDYM).
 
 #### Luftveisinfeksjoner
 Se underpunkter for sykdommer som er mer spesifikt dokumentert. For labotarioresultater agens Adenovirus,
