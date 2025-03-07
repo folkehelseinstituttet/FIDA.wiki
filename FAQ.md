@@ -155,6 +155,29 @@ Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger alde
 
 Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _og_ 10-19.
 
+#### Jeg mistenker at data ikke er oppdatert. Hvordan kan jeg sjekke?
+Når det blir trangt på aksene, kan det hende at DHIS2 vil fjerne akselabel for den siste tidsperioden det presenteres data for. Første steg er derfor å hovre over borterste datapunkt i visualiseringen for å se hvilken uke som er presentert:
+![image](https://github.com/user-attachments/assets/aff7104c-9fcf-40ed-abc8-b59139a8592c)
+
+Denne tilnærmingen fungerer ikke dersom det er null tilfeller i siste uke i visualiseringen. Dersom dette er tilfellet, kan man:
+
+**1**
+
+Gå til data visualizer appen
+![image](https://github.com/user-attachments/assets/f32a0879-5dc9-41c3-b552-d1a648cb30f3)
+
+**2**
+
+Trykke på "Data", sette "Data Type" til "Data elements", søke på datapunktet du er interessert i, flytte det til "Selected Items" og trykke "Update"
+![image](https://github.com/user-attachments/assets/5983a3a3-d809-4b75-a94c-c8d4fc943e21)
+
+**3**
+
+Trykk på "Period", sett "Period type" til "Weeks", flytt "This week" til "Selected Periods" og trykk "Update".
+![image](https://github.com/user-attachments/assets/9358c941-e504-4ee1-927e-ca5e9af33cc2)
+
+Du vil nå få opp en tabell som viser de siste tretten ukene, inkludert inneværende, og den siste av disse ukene med et tall i vil være siste uke det har kommet data for. Merk at det varierer fra dataprodukt til dataprodukt hvorvidt det sendes data for inneværende uke, så det er ikke sikkert det er et avvik dersom data kun er tilgjengelig til og med forrige uke.
+
 ### Bugs
 
 #### Jeg tror det er feil i tallene
