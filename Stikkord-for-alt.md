@@ -71,6 +71,9 @@ For labotarioresultater har vi følgende agens av gastroenterittvirus Adenovirus
 #### Luftveisinfeksjoner
 Se underpunkter for sykdommer som er mer spesifikt dokumentert. For labotarioresultater agens Adenovirus,
 Bordetella pertussis (kikhoste), Chlamydia pneumoniae, Influensavirus, Metapneumovirus, Mycoplasma pneumoniae, Parainfluensavirus, Rhinovirus, RS-virus, SARS-CoV-2 finnes et eget dashboard egnet for kommunesammenligning men kun med data fra MSIS Labdatabasen [MSIS Labdatabasen - Kommunesammenligning av luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
+
+Fra MSIS finnes antall tilfeller av kikhoste og COVID19, mens fra NorSySS får vi andel legekonsultasjoner for influensa, COVID19, streptokokkhals og lungebetennelse (pneumoni).
+
 ##### Influensa
 Det er her mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet. Mange av disse inneholder også data om Korona.
 
@@ -87,11 +90,11 @@ Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Koronaoversikt Dashboard](ht
 Korona vises ofte sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
 
 
-##### Mat Vann Dyr
+#### Mat Vann Dyr
 Campylobacteriose, Salmonella, Salmonellose er tilgjengelig på følgende dashboard
 - [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
 
-##### Systemiske sykdommer
+#### Systemiske sykdommer
 Systemisk meningokokk, pneumokokk, gruppe A streptokokk og gruppe B streptokokk er tilgjengelig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/YnNJXyvM3ci)
 
 
