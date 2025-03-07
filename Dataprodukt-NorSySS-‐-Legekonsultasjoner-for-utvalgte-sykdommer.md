@@ -21,7 +21,7 @@ NorSySS er et overvåkningssystem for smittsomme sykdommer som baserer seg på k
 
 **Responsvariabler:**
 - Totalt antall konsultasjoner
-- Antall konsultasjoner per responskode/sykdom (foreløpig kun influensa, kikhoste og covid19)
+- Antall konsultasjoner per responskode/sykdom (foreløpig kun influensa, kikhoste, streptokokkhals, lungebetennelse, gastroenteritt og covid19)
 
 ## Oppdatering
 Daglig.
