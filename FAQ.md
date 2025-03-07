@@ -164,6 +164,7 @@ Denne tilnærmingen fungerer ikke dersom det er null tilfeller i siste uke i vis
 **1**
 
 Gå til data visualizer appen
+
 ![image](https://github.com/user-attachments/assets/f32a0879-5dc9-41c3-b552-d1a648cb30f3)
 
 **2**
