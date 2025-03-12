@@ -9,11 +9,12 @@
   - [Vaksiner](#vaksiner)
 - [Sykdommer](#sykdommer)
   - [Etterspurte data vi ikke har enda](#etterspurte-data-vi-ikke-har-enda)
-  - [Gastroenterittvirus](#gastroenterittvirus)
+  - [Gastroenteritt](#gastroenteritt)
   - [Luftveisinfeksjoner](#luftveisinfeksjoner)
     - [Influensa](#influensa)
     - [Korona](#korona)
   - [Mat Vann Dyr](#mat-vann-dyr)
+  - [Systemiske sykdommer](#systemiske-sykdommer)
 
 ### Bakgrunn
 _**Kortversjon**: Bruk søkefunksjonalitet i nettleseren din (ofte Control-F) for å søke etter stikkord på denne siden._
