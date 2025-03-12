@@ -96,7 +96,7 @@ Campylobacteriose, Salmonella, Salmonellose er tilgjengelig på følgende dashbo
 - [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
 
 #### Systemiske sykdommer
-Systemisk meningokokk, pneumokokk, gruppe A streptokokk og gruppe B streptokokk er tilgjengelig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/YnNJXyvM3ci)
+Systemisk meningokokk, pneumokokk, gruppe A streptokokk (GAS) og gruppe B streptokokk (GBS) er tilgjengelig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/YnNJXyvM3ci)
 
 
 
