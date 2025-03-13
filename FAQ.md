@@ -187,7 +187,7 @@ Se egen side om [Hvordan melde feil](Feil)
 #### Når jeg logger på får jeg en fæl feilmelding
 30.9.24: 
 ![image](https://github.com/user-attachments/assets/31c9c6ab-9f41-4415-824d-04f74c03cc04)
-DERSOM du får denne, så kan du bare redigere bort service-worker.js fra nettadressen - eller kanskje enklere: Trykke på lenken du brukte om igjen. Du er nemlig pålogget og vil komme rett dit du skal
+Dersom du får denne, er du egentlig logget inn. For å fikse det, kan du redigere bort service-worker.js fra nettadressen, eller trykke på en lenke direkte til et dashbord sånn som [denne](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL).
 #### Gamle bydeler i Oslo
 Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra geografisk bydel og ikke behandlingsbydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
 
