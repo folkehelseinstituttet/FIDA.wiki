@@ -6,6 +6,7 @@
 - [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
   - [Slette nettleserdata/cache](#slette-nettleserdatacache)
 - [Hvordan kan jeg se andre kommuner enn min egen](#hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
+- [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon](#hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
 - [Hvordan får jeg tilgang på data for landet/fylket](#hvordan-får-jeg-tilgang-på-data-for-landetfylket)
 - [Kan jeg få tilgang til bydeler i min bydel?](#kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
 - [Når blir data tilgjengelig for alle?](#når-blir-data-tilgjengelig-for-alle)
@@ -21,6 +22,7 @@
 - [Bruk av DHIS2](#bruk-av-dhis2)
   - [Jeg finner ikke alle dataelementer](#jeg-finner-ikke-alle-dataelementer)
   - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
+  - [Jeg mistenker at data ikke er oppdatert. Hvordan kan jeg sjekke?](#jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke)
 - [Bugs](#bugs)
   - [Jeg tror det er feil i tallene](#jeg-tror-det-er-feil-i-tallene)
   - [Når jeg logger på får jeg en fæl feilmelding](#når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
@@ -53,6 +55,14 @@ Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-cl
 
 ### Hvordan kan jeg se andre kommuner enn min egen
 Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til å se andre kommuner. Følg lenken for [dokumentasjon](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
+
+### Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon
+Det raskeste (men ikke beste, se under) er å gi deg selv tilgang ved hjelp av [selvbetjenings-funksjonaliteten](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Dette vil være midlertidig og du må da begrunne hvorfor du har bedt om denne tilgangen (stedfortreder/venter på tilgang fra kommunen). Egentlig bruker du en kommuneleges lovhjemmel til å se andre kommuner.
+
+Det ryddigst og riktigst er at hver av kommunene gir deg tilgang på samme måte som du fikk tilgang til den første kommunen (altså at du må gjennom flere KS FIKS administratorer). 
+
+Dersom du som stedfortreder blir gitt tilgang av kommunen, er det viktig at du minner kommunen på at de må fjerne tilgangen når stedfortreder-perioden er over. Når den du er stedfortreder for har et lengre fravær, skal kommunen fjerne de tilgangene som ikke lenger trengs. 
+
 
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til alle kommuner i hele landet. 
