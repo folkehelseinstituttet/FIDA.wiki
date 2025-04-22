@@ -1,3 +1,10 @@
+- [Bakgrunn](#bakgrunn)
+- [Om piloten og deltagelse](#om-piloten-og-deltagelse)
+  - [Forutsetninger for deltagelse](#forutsetninger-for-deltagelse)
+    - [Praktisk hjelp for å komme igang etter å ha blitt godkjent av FHI](#praktisk-hjelp-for-å-komme-igang-etter-å-ha-blitt-godkjent-av-fhi)
+    - [Merk](#merk)
+- [Deltagende kommuner](#deltagende-kommuner)
+
 # Bakgrunn
 Vi kjører nå (November 2024 og utover) en pilotperiode med et utvalg av kommuner, men kan dessverre ikke ta inn mer enn 30 til å begynne med. Se [deltagende kommuner](#Deltagende-kommuner) under.
 
