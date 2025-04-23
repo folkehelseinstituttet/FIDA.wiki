@@ -60,6 +60,7 @@ Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til 
 Det raskeste (men ikke beste, se under) er å gi deg selv tilgang ved hjelp av [selvbetjenings-funksjonaliteten](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Dette vil være midlertidig og du må da begrunne hvorfor du har bedt om denne tilgangen (stedfortreder/venter på tilgang fra kommunen). Egentlig bruker du en kommuneleges lovhjemmel til å se andre kommuner.
 
 Det ryddigst og riktigst er at hver av kommunene gir deg tilgang på samme måte som du fikk tilgang til den første kommunen (altså at du må gjennom flere KS FIKS administratorer). 
+En sideefekt du må være klar over da, er at alle dashboards default vil vise deg samtlige kommuner som har gitt deg tilgang: I noen grafer vil du altså se summen av tilfeller i de kommunene du har ansvar for. 
 
 Dersom du som stedfortreder blir gitt tilgang av kommunen, er det viktig at du minner kommunen på at de må fjerne tilgangen når stedfortreder-perioden er over. Når den du er stedfortreder for har et lengre fravær, skal kommunen fjerne de tilgangene som ikke lenger trengs. 
 
