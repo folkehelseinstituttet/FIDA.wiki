@@ -46,32 +46,47 @@ Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsn
 * Det skal IKKE gis tilgang til andre en kommunens egne kommuneleger
 * Appen kommunale helsedata skal IKKE aktiveres
 
-
-
-
 # Deltagende kommuner
+Noen kommuneleger dekker flere kommuner, og noen kommuner har flere kommuneleger.
+
 Alfabetisk rekkefølge
 1. Asker
-1. Aukra
-1. Bergen 
-1. Bærum
-1. Bodø
-1. Drammen 
-1. Enebak
-1. Grimstad
-1. Heim 
-1. Herøy
-3. Lier
-4. Molde
-5. Nordre Follo
-6. Oslo 
-7. Rauma
-8. Rindal
-9. Sunndal
-10. Tingvoll
-11. Ullensaker
-12. Ullstein
-13. Vestnes
-14. Værnesregionen (Meråker, Selbu, Stjørdal, Tydal)
-15. Ås
-
+2. Aukra
+3. Bergen
+4. Bærum
+5. Bodø
+6. Drammen 
+7. Enebak
+8. Gjerstad
+9.  Gratangen
+10. Grimstad
+11. Grong
+12. Heim 
+13. Herøy
+14. Horten
+15. Høylandet
+16. Indre Namdal
+17. Karmøy
+18. Lier
+19. Lierne
+20. Meråker
+21. Molde
+22. Namsos
+23. Namsskogan
+24. Nordre Follo
+25. Nærøysund
+26. Oslo 
+27. Rauma
+28. Rindal
+29. Røyrvik
+30. Selbu
+31. Stjørdal
+32. Sunndal
+33. Tingvoll
+34. Tønsberg
+35. Tydal
+36. Ullensaker
+37. Ullstein
+38. Vestnes
+39. Ørsta
+40. Ås
