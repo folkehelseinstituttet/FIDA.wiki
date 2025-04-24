@@ -65,7 +65,6 @@ Alfabetisk rekkefølge
 13. Herøy
 14. Horten
 15. Høylandet
-16. Indre Namdal
 17. Karmøy
 18. Lier
 19. Lierne
