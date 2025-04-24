@@ -86,7 +86,7 @@ Alfabetisk rekkefølge
 34. Tønsberg
 35. Tydal
 36. Ullensaker
-37. Ullstein
+37. Ulstein
 38. Vestnes
 39. Ørsta
 40. Ås
