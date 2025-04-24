@@ -34,7 +34,7 @@ Vi har fortløpende dialog med alle pilotdeltakerne og tar imot innspill og erfa
 Fiks autentisering (Fiks FHI) er nå tilrettelagt med to nye pilot-apper fra Folkehelseinstituttet.  
 På admin sidene i dag vises disse to appene  
 
-•	Kommunens sykdomsoversikt (KoSy)  
+•	* Kommunens sykdomsoversikt (KoSy)  
 •	Kommunale helsedata (som er et foreløpig arbeidsnavn)
 
 Denne henvendelsen gjelder appen Kommunens sykdomsoversikt (KoSy)
@@ -50,45 +50,45 @@ Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsn
 Noen kommuneleger dekker flere kommuner, og noen kommuner har flere kommuneleger.
 
 Alfabetisk rekkefølge
-1. Asker
-2. Aukra
-3. Bergen
-4. Bærum
-5. Bodø
-6. Drammen 
-7. Enebak
-Flatanger
-8. Gjerstad
-9.  Gratangen
-10. Grimstad
-11. Grong
-12. Heim 
-13. Herøy
-14. Horten
-15. Høylandet
-17. Karmøy
-18. Lier
-19. Lierne
-20. Meråker
-21. Molde
-22. Namsos
-23. Namsskogan
-24. Nordre Follo
-25. Nærøysund
-Osen
-26. Oslo 
-Overhalla
-27. Rauma
-28. Rindal
-29. Røyrvik
-30. Selbu
-31. Stjørdal
-32. Sunndal
-33. Tingvoll
-34. Tønsberg
-35. Tydal
-36. Ullensaker
-37. Ulstein
-38. Vestnes
-39. Ørsta
-40. Ås
+* Asker
+* Aukra
+* Bergen
+* Bærum
+* Bodø
+* Drammen 
+* Enebak
+* Flatanger
+* Gjerstad
+* Gratangen
+* Grimstad
+* Grong
+* Heim 
+* Herøy
+* Horten
+* Høylandet
+* Karmøy
+* Lier
+* Lierne
+* Meråker
+* Molde
+* Namsos
+* Namsskogan
+* Nordre Follo
+* Nærøysund
+* Osen
+* Oslo 
+* Overhalla
+* Rauma
+* Rindal
+* Røyrvik
+* Selbu
+* Stjørdal
+* Sunndal
+* Tingvoll
+* Tønsberg
+* Tydal
+* Ullensaker
+* Ulstein
+* Vestnes
+* Ørsta
+* Ås
