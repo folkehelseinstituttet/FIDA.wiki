@@ -57,6 +57,7 @@ Alfabetisk rekkefølge
 5. Bodø
 6. Drammen 
 7. Enebak
+Flatanger
 8. Gjerstad
 9.  Gratangen
 10. Grimstad
@@ -74,7 +75,9 @@ Alfabetisk rekkefølge
 23. Namsskogan
 24. Nordre Follo
 25. Nærøysund
+Osen
 26. Oslo 
+Overhalla
 27. Rauma
 28. Rindal
 29. Røyrvik
