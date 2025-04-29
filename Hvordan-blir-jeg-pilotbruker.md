@@ -90,5 +90,6 @@ Alfabetisk rekkefølge
 * Ullensaker
 * Ulstein
 * Vestnes
+* Ørland
 * Ørsta
 * Ås
