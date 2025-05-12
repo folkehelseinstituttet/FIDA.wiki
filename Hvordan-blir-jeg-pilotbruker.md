@@ -87,8 +87,10 @@ Alfabetisk rekkefølge
 * Tingvoll
 * Tønsberg
 * Tydal
+* Tromsø
 * Ullensaker
 * Ulstein
+* Verdal
 * Vestnes
 * Ørland
 * Ørsta
