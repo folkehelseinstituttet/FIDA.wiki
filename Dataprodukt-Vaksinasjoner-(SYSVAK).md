@@ -40,6 +40,7 @@ For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med pr
 
 ## Oppdateringsfrekvens
 Daglig. Inneværende uke blir ikke korrekt før den er fullført.
+Dataoverføring for 2024/2025-sesongen for influensa- og koronavaksinasjoner ble stoppet i uke 24. Dvs. at dataene for influensa og koronavaksinasjon som ligger i KoSY nå ikke er oppdatert siden uke 24. Dataene er fortsatt tilgjengelige som normalt. Det er ytterst få vaksinasjoner i månedene juni-september. I tillegg, siden vi kun leverer data for personer som er registrert som "bosatt" i folkeregisteret, ser vi at dekningen for influensa- og koronavaksinasjon daler da det er de eldste i befolkningen som får vaksine, og et visst frafall er å forvente i de eldste aldersgruppene.
 
 # Se og
 
