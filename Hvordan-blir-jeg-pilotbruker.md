@@ -40,7 +40,7 @@ På admin sidene i dag vises disse to appene
 Denne henvendelsen gjelder appen Kommunens sykdomsoversikt (KoSy)
 
 For å gi tilgang må administrator legge til deg som bruker i appen som heter Kommunens sykdomsoversikt (KoSy)
-Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsningen: [Veileder Fiks autentisering (FHI) - KS Digital](https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fksdigital.no%2Fveileder-fiks-autentisering-fhi%2F&data=05%7C02%7CAlexanderJosefTheo.Wetzel%40fhi.no%7C77b8836c97b84110621c08dd19b72c4d%7C54475f801baa4ea99185c0de5cc603fe%7C0%7C0%7C638694996685033902%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=a6DYIZVVeLnlXRygOfz4n7KTwFq5T7ANjd5n0MZYixE%3D&reserved=0)
+Her en brukerveiledning som forklarer hvordan administrator må gå frem i løsningen: [Veileder Fiks autentisering (FHI) - KS Digital](https://ksdigital.no/veileder-fiks-autorisering-fhi/)
 
 ### Merk
 * Det skal IKKE gis tilgang til andre en kommunens egne kommuneleger
