@@ -19,7 +19,7 @@ I pilotfasen er det begrenset med data fra de ulike kildene, og vi kan ikke gara
 
 Vi har fortløpende dialog med alle pilotdeltakerne og tar imot innspill og erfaringer i den videre utviklingen. Deltakelse i piloten gir derfor store muligheter til å være med å påvirke hva og hvordan kommuneoverlegene får de nødvendige data for sitt arbeide.
 ## Forutsetninger for deltagelse
-1. Kommuneoverlegen må, etter å ha forstått premissene for piloten, kontakte asa.karen.otterstedt @ fhi.no og be om tilgang til piloten - og medlemskap i Teams-kanalen beskrevet under. 
+1. Kommuneoverlegen må, etter å ha forstått premissene for piloten, kontakte kosy @ fhi.no og be om tilgang til piloten - og medlemskap i Teams-kanalen beskrevet under. 
 1. Du får en introduksjon til selve løsningen, samt gjennomgang av [Brukervilkår](Brukervilkår) og spesielle forhold rundt [Anonymitetsvurderinger](Anonymitetsvurderinger) før kommunen kan godkjennes og settes på listen over [pilotkommuner](#Deltagende-kommuner) under.
 1. Prosjektet bruker _Fiks autentisering_ hos _KS Digital_ for å sikre at det kun gis tilgang til kommuneoverleger godkjent av kommunen.
 1. Prosjektet bruker en egen ([MS Teams kanal](https://teams.microsoft.com/l/team/19%3A7UBqcSQ2FY02ddc6SyepbmQ7XRRPSRSBTDcRkKhUmXw1%40thread.tacv2/conversations?groupId=929bac15-1fd3-4d23-ab01-41e3d30c1a6d&tenantId=54475f80-1baa-4ea9-9185-c0de5cc603fe)) for å kommunisere informasjon/besvare spørsmål. Du trenger en invitasjon - Dette er gratis for deg, men du må selv følge informasjonskanalen. Sensitive tall (inkludert skjermbilder med slike tall) skal ikke deles på Teams.
