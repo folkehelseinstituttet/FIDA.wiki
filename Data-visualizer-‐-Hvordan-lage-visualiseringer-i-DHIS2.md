@@ -21,7 +21,7 @@ Trykk på nedtrekksmenyen ved siden av "Category" og velg tidsoppløsning og tid
 
 ![image](https://github.com/user-attachments/assets/66f828d1-906a-4d92-9da4-a69c885ad686)
 
-Trykk på "data" og dobbeltklikk på den tidsserien du vil se på.
+Trykk på "data" og dobbeltklikk på den tidsserien du vil se på. Det kan hende du må filtrere på "Data Type" for at rett tidsserie skal dukke opp. For tellinger må man i så fall filtrere på "Data elements", eller "Indicators" for andelstall.
 
 ![image](https://github.com/user-attachments/assets/47fac2b7-e640-4f56-8d8c-5520706d8615)
 
