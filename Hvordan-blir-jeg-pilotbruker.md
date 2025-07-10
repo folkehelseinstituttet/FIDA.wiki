@@ -67,6 +67,7 @@ Alfabetisk rekkefølge
 * Horten
 * Høylandet
 * Karmøy
+* Kvam
 * Lier
 * Lierne
 * Meråker
@@ -82,6 +83,7 @@ Alfabetisk rekkefølge
 * Rindal
 * Røyrvik
 * Selbu
+* Steinkjer
 * Stjørdal
 * Sunndal
 * Tingvoll
