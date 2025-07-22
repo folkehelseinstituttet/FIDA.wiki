@@ -6,6 +6,7 @@
   - [Individdata](#individdata)
   - [Kart](#kart)
   - [Logge på](#logge-på)
+  - [Resistente mikrober](#resistente-mikrober)
   - [Vaksiner](#vaksiner)
 - [Sykdommer](#sykdommer)
   - [Etterspurte data vi ikke har enda](#etterspurte-data-vi-ikke-har-enda)
@@ -56,8 +57,10 @@ Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#Indiv
 #### Logge på
 Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker)
 
+#### Resistente mikrober
+MSIS lever noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-MSIS#MSIS-Resistente-mikrober))
 #### Vaksiner
-Vi har noen dashboards som viser hvilke pereparater (vaksiner) som er i bruk. Pr Januar 2025 er det bare tall for Influsensa og Korona som er publisert. Se 
+Vi har noen dashboards som viser hvilke preparater (vaksiner) som er i bruk. Pr Januar 2025 er det bare tall for Influsensa og Korona som er publisert. Se 
 
 - [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se og Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025)
 
