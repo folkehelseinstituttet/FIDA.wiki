@@ -58,7 +58,7 @@ Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#Indiv
 Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker)
 
 #### Resistente mikrober
-MSIS lever noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-MSIS#MSIS-Resistente-mikrober))
+MSIS lever noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-MSIS#MSIS-Resistente-mikrober)
 #### Vaksiner
 Vi har noen dashboards som viser hvilke preparater (vaksiner) som er i bruk. Pr Januar 2025 er det bare tall for Influsensa og Korona som er publisert. Se 
 
