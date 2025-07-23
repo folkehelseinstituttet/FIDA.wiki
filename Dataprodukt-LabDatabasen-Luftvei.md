@@ -20,9 +20,14 @@ Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdata
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. 
 
 # Datagrunnlag
+Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert, både tilfeller, antall tester og antall positive.
+
+Talte tilfeller = sykdomstilfelle. En pasient kan ha tatt flere tester, men dette vil ikke vises i «antall tilfeller». Covid-19-tilfeller er altså f.eks ikke antall positive prøver.
+'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
+
 ## Variabler
 Testaktivitet for luftveisagens
-- Geografi: Kommunenummer (og bydelsnummer for Oslo, Bergen, Trondheim og Stavanger). Se detaljer om [Gamle bydeler i Oslo](FAQ#Gamle-bydeler-i-Oslo)
+- Geografi: Kommunenummer (og bydelsnummer for Oslo, Bergen, Trondheim og Stavanger). Se detaljer om [Gamle bydeler i Oslo](FAQ#Gamle-bydeler-i-Oslo). 
 - Alderskategorier
 - Totalt tester
 - Antall positive tester 
