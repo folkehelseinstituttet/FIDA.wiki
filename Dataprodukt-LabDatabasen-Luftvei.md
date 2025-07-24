@@ -20,10 +20,9 @@ Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdata
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. 
 
 # Datagrunnlag
-Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert, både tilfeller, antall tester og antall positive.
+Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert.
 
-Talte tilfeller = sykdomstilfelle. En pasient kan ha tatt flere tester, men dette vil ikke vises i «antall tilfeller». Covid-19-tilfeller er altså f.eks ikke antall positive prøver.
-'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
+Testaktivitet viser antall tester utført, og en pasient kan ha tatt flere tester. Testaktivitet vil derfor ikke sammenfalle med «antall tilfeller» fra [MSIS-register](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS). For eksempel vil Covid-19-tilfeller ikke være antall positive prøver. 'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
 
 ## Variabler
 Testaktivitet for luftveisagens
