@@ -202,7 +202,8 @@ Dersom du får denne, er du egentlig logget inn. For å fikse det, kan du redige
 #### Gamle bydeler i Oslo
 Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra geografisk bydel og ikke behandlingsbydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
 
-For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS og MSIS-Labdatabasen), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt. 
+For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt.
+MSIS-labdatabase har tatt i bruk behandlende bydeler fra mars 2025. Data fra sommeren 2024 skal være oppdatert.
 
 Dessverre er ikke dette helt enkelt å fikse så det kan ta litt tid før dette er ordnet
 
