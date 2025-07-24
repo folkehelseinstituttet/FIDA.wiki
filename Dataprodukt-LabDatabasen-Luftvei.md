@@ -20,7 +20,7 @@ Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdata
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. 
 
 # Datagrunnlag
-Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert.
+Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert. For Oslo kommune vil de fleste være knyttet til behandlende bydel, og ikke geografisk bydel.
 
 Testaktivitet viser antall tester utført, og en pasient kan ha tatt flere tester. Testaktivitet vil derfor ikke sammenfalle med «antall tilfeller» fra [MSIS-register](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS). For eksempel vil Covid-19-tilfeller ikke være antall positive prøver. 'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
 
@@ -53,7 +53,7 @@ Resultatene stammer fra prøver tatt i luftveiene
 - SARS-CoV-2
 
 ### Kjente feil og manlger
-- Per 2024-11-04 blir bydel som regel satt til "Uoppgitt" for barn i MSIS Lab Databasen. Dette gjør at de yngste vil være underrepresentert for når man ser på data per bydel.
+
 
 # Se også
 <Her kommer det lenker til andre statistikker, f.eks anonyme på kommune & landsbasis>
