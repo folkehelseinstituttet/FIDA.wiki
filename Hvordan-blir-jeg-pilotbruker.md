@@ -87,7 +87,6 @@ Alfabetisk rekkefølge
 * Stjørdal
 * Sunndal
 * Tingvoll
-* Tønsberg
 * Tydal
 * Tromsø
 * Ullensaker
