@@ -2,7 +2,7 @@
 - [Hva bør du huske](#hva-bør-du-huske)
 
 # Hvordan melder du fra?
-I pilotfasen har vi basert oss på å bruke [Teams (se beskrivelse over)](#hva-er-dette-teams) der det lar seg gjøre. De ulike dataproduktene har og kontakt-adresser, men ved å bruke Teams vil du samtidig varsle andre brukere om feil.
+I pilotfasen har vi basert oss på å bruke [Teams (se beskrivelse over)](#hva-er-dette-teams) der det lar seg gjøre. De ulike dataproduktene har og kontakt-adresser, men ved å bruke Teams vil du samtidig varsle andre brukere om feil. Du kan også melde feil til kosy@fhi.no
 
 # Hva bør du huske
 Når du melder feil så hjelper du oss veldig om du sier hvilket dashboard/statistikk du fant feil i. 'Tallene fra Granka er feil' vil helt sikkert føre til at du får masse spørsmål tilbake. F.eks:
