@@ -9,7 +9,7 @@ Når du har tilgang på data i løsningen, er du behandlingsansvarlig. Det betyr
 
 # Generelle vurderinger som alltid bør inngå i en anonymitetsvurdering 
 
-Avsnittet er flyttet til tilsvarende side på  [fhi.no](https://fhi.no/hd/kommunens-sykdomsoversikt--kosy/brukerveiledning-for-kosy/#anonymitetsvurderinger)
+Avsnittet er flyttet til tilsvarende side på  [fhi.no](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/brukerveiledning-for-kosy/#anonymitetsvurderinger)
 
 Se også ting som er verdt å merke seg for de individuelle [dataproduktene](Dataprodukt).
 

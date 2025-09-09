@@ -1,5 +1,5 @@
 # Kommunens sykdomsoversikt (KoSy)
-KoSy er en tjeneste som gir alle landets kommuneoverleger dagsaktuell statistikk for sykdom, smitte og vaksinasjon i egen kommune. Se fhi.no sine [offisielle KoSy sider](https://fhi.no/hd/kommunens-sykdomsoversikt--kosy/)
+KoSy er en tjeneste som gir alle landets kommuneoverleger dagsaktuell statistikk for sykdom, smitte og vaksinasjon i egen kommune. Se fhi.no sine [offisielle KoSy sider](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy)
 
 Denne wikien inneholder en del detaljer for brukerne - ting som er mye hurtigere å oppdatere her enn på FHI sine nettsider. 
 
