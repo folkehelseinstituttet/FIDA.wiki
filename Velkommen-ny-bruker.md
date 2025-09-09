@@ -1,24 +1,22 @@
 - [Bakgrunn](#bakgrunn)
-- [Sensitivitet](#sensitivitet)
 - [Pålogging](#pålogging)
 - [Mer informasjon](#mer-informasjon)
 
 ### Bakgrunn
 Velkommen til KoSy!!
 Denne siden er beregnet på deg, oftest en kommuneoverlege som har fått tilgang til sensitiv statistikk for din kommune!
-Løsningen er bare tilgjengelig for [pilot-kommuner](Hvordan-blir-jeg-pilotbruker) (følg lenken for mer info)
 
-### Sensitivitet
-Dataene er sensitive i henhold til GDPR, og vi minner at du som en del av brukervilkårene er blitt orientert om du svært sannsynligvis kommer til å måtte forholde deg til [anonymitetsvurderinger](Anonymitetsvurderinger). 
+Se mer overordnet informasjon om [KoSy på FHI sine nettsider](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy).
+
 
 ### Pålogging
-Mange av lenkene på disse wiki-sidene peker inn i systemet og vil bare virke om du er pålogget. Dersom du ikke er logget inn men har tilgang, vil du en gang om dagen få en påloggingsdialog første gang du prøver å trykke på en lenke. Du får ikke logget på dersom ikke kommunen har gitt deg tilgang - se igjen [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker).
+Mange av lenkene på disse wiki-sidene peker inn i systemet og vil bare virke om du har logget på på forhånd.  Dersom du ikke er logget inn men har tilgang, vil du en gang om dagen få en påloggingsdialog første gang du prøver å trykke på en lenke. Du får ikke logget på dersom ikke kommunen har gitt deg tilgang. Se [Slik får du tilgang til KoSy på FHI sine nettsider](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/)
 
 Direkte pålogging kan gjøres via https://fida-kol.fhi.no/ . All pålogging krever, en gang om dagen, vanlig identifisering gjennom IdPorten - f.eks med bankid. 
 
 
 `VIKTIG!!!`
-Første gang du logger på (og med noen måneders mellomrom) MÅ du godkjenne [brukervilkår](Brukervilkår). Dialogen kommer på en egen side om du må taste inn navnet/email og huke av for brukervilkårene. 
+Første gang du logger på (og med noen måneders mellomrom) MÅ du godkjenne brukervilkår. Dialogen kommer på en egen side/pop-up. Du må taste inn navnet/email og huke av for godtatte brukervilkårene. 
 Dersom du ikke gjør det blir du ikke opprettet som bruker og kommer ikke inn i systemet.  
 Se [FAQ](FAQ#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på) om du ikke har sett/godkjent brukervilkårene. 
 

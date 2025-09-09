@@ -2,14 +2,12 @@
 - [Innhold](#innhold)
 - [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
-  - [Formelle avtaler som må være på plass for kommuneoverleger](#formelle-avtaler-som-må-være-på-plass-for-kommuneoverleger)
 - [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
   - [Slette nettleserdata/cache](#slette-nettleserdatacache)
 - [Hvordan kan jeg se andre kommuner enn min egen](#hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
 - [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon](#hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
 - [Hvordan får jeg tilgang på data for landet/fylket](#hvordan-får-jeg-tilgang-på-data-for-landetfylket)
 - [Kan jeg få tilgang til bydeler i min bydel?](#kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
-- [Når blir data tilgjengelig for alle?](#når-blir-data-tilgjengelig-for-alle)
 - [Når er dataene fra?](#når-er-dataene-fra)
 - [Hvordan håndteres kommunesammenslåinger og -oppsplittinger?](#hvordan-håndteres-kommunesammenslåinger-og--oppsplittinger)
 - [Hvordan håndteres Svalbard?](#hvordan-håndteres-svalbard)
@@ -29,32 +27,28 @@
   - [Gamle bydeler i Oslo](#gamle-bydeler-i-oslo)
 
 ### Hva er Kommunens sykdomsoversikt (KoSy)
-... er et prosjekt på FHI, som i første omgang (2024-2026) skal levere ikke-offentlige statistikker til kommuneoverlegene sammen med KS. Statistikkene er ikke offentlig tilgjengelig av personvernhensyn: De kan inneholder informasjon som for sjeldne sykdommer/små kommuner kan brukes til å identifisere mennesker. 
-
-Løsningen er levert levert av et prosjekt som heter FIDA - og FIDA er blitt brukt som et synonym fram til desember 2024.
+Se [FHIs offisielle sider om KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/). Dette nettstedet og FAQ har informasjon for 'eksperter'.
 
 ### Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på
-Beklager men dette er et pilotprosjekt veldig få får tilgang på. Fra November 2024 tenker vi å utvide med noen flere kommuner, se [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker). Dersom du er en av pilotbrukerne må du logge på - dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker)
-
-#### Formelle avtaler som må være på plass for kommuneoverleger
-Foreløpig beskrivelse av prosessen for å få tilgang til statistikk for kommuneoverlege:
-1. Kommune v/ kommunedirektør bekrefter at de vil ta i bruk tjenester i KS FIKS (avtale mellom KS og kommunen). De fleste har denne på plass
-1. Kommune v/ kommunedirektør tegner avtale med FHI om å få tilgang på FHI sine tjenester publisert gjennom KS FIKS. Pr. 1.11.2024 arbeides det med denne, men pilotkommuner kan allikevel få tilgang [etter avtale med prosjektet](Hvordan-blir-jeg-pilotbruker). Merk og at du foreløpig ikke kan logge deg på gjennom FIKS plattformen, men kan bruke lenkene du finner på denne wikien. 
+Se beskrivelse på https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/
 
 ### Jeg har fått tilgang av kommunen men får ikke logget på
-1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen har gjort sin del 
+1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen ikke har gjort sin del 
 2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Brukervilkår) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
 
-Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging.
+_Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging!_
 
-Dersom du har lukket vinduet med bl.a brukervilkårene i så er det litt ugreit fordi IdPorten mener at du er logget på alt ;-) . Enten prøver du igjen i morgen eller så kan du slette nettleserdata ('cache'). 
+Dersom du har lukket vinduet med bl.a brukervilkårene i så er det litt ugreit fordi IdPorten mener at du er logget på alt ;-) . Enten prøver du igjen i morgen eller så kan du slette nettleserdata ('cache').  (Se under)
+
 #### Slette nettleserdata/cache
 Klikk [her for et bilde](https://github.com/user-attachments/assets/7ce44ff9-0c32-43f3-8325-eaf81f12fd93) av hvordan man sletter cache for Chrome (siste døgn). 
 
 Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder mange nettlesere - pass gjerne på at du bare tar siste døgn ...
 
 ### Hvordan kan jeg se andre kommuner enn min egen
-Det er laget ett eget menyvalg/app som gir deg som kommuneoverlege mulighet til å se andre kommuner. Følg lenken for [dokumentasjon](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
+Se avsnittet "Hvordan kan jeg gi meg selv tilgang til andre kommuner" på [FHI sin KoSy nettside](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/). 
+
+Om ikke det holder er det enda mer informasjon/eksempler på [denne siden](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
 
 ### Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon
 Det raskeste (men ikke beste, se under) er å gi deg selv tilgang ved hjelp av [selvbetjenings-funksjonaliteten](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Dette vil være midlertidig og du må da begrunne hvorfor du har bedt om denne tilgangen (stedfortreder/venter på tilgang fra kommunen). Egentlig bruker du en kommuneleges lovhjemmel til å se andre kommuner.
@@ -68,29 +62,15 @@ Dersom du som stedfortreder blir gitt tilgang av kommunen, er det viktig at du m
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det kan du dessverre ikke få, uten å ha gitt deg selv tilgang til alle kommuner i hele landet. 
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
-Under [dataprodukter](Dataprodukt) har vi forsøkt å lage noen snarveier til relevante statistikker på FHI Statistikk
-
-<Her vil vi beskrive noen statistikker ukesrapporter etterhvert>
+Under [dataprodukter](Dataprodukt) har vi forsøkt å lage noen snarveier til relevante statistikker på [FHI Statistikk](https://www.fhi.no/hd/statistikkbanker/)
 
 ### Kan jeg få tilgang til bydeler i min bydel?
-Datakildene kommer gradvis til å levere bydelsdata: Disse vil dukke opp i løsningen som en 'organization': 
+Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i løsningen som en 'organization'. Noen dataprodukter er alt brudt opp på bydeler, mens andre kun er det for de største byene. 
 
 ![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
 
 
-
-
-
-
-
-
-
-
-
 Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#Gamle-bydeler-i-Oslo) under
-
-### Når blir data tilgjengelig for alle?
-Statistikken er regnet som sensitiv og blir ikke tilgjengelig for alle. Alle landets kommuneleger skal få tilgang. Vi har ett håp om at løsningen blir tilgjengelig for alle i løpet av 2025.
 
 ### Når er dataene fra?
 Enkleste måte er å se når data er fra er å se på nyeste tidsperiode. Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
@@ -199,6 +179,7 @@ Se egen side om [Hvordan melde feil](Feil)
 30.9.24: 
 ![image](https://github.com/user-attachments/assets/31c9c6ab-9f41-4415-824d-04f74c03cc04)
 Dersom du får denne, er du egentlig logget inn. For å fikse det, kan du redigere bort service-worker.js fra nettadressen, eller trykke på en lenke direkte til et dashbord sånn som [denne](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL).
+
 #### Gamle bydeler i Oslo
 Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra geografisk bydel og ikke behandlingsbydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
 

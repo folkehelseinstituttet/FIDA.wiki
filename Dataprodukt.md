@@ -1,4 +1,4 @@
-I den tidlige fasen av prosjektet vi er, er dataprodukter rett og slett utvalgte statistikker som det og følger med en eller flere  visualisering til. Brukere vil se dette gjennom [dahboards](Dashboard) som er tilpasset deres behov og rettigheter. 
+Et data produkt i KoSy er utvalgte statistikker som det og følger med en eller flere  visualisering til. Brukere vil se dette gjennom [dahboards](Dashboard) som er tilpasset deres behov og rettigheter. 
 
 Se menyen til høyre for liste over dataprodukter (det kan lønnes seg å taste _Dataprodukt_ der det står 'Find a Page'). Under de forskjellige dataproduktene vil du og finne tekniske detaljer om kvalitet og kontaktinformasjon til de som har levert data (som regel et helseregister). 
 
