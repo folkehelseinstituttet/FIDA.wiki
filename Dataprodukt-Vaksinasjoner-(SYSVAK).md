@@ -4,12 +4,16 @@ Nasjonalt vaksinasjonsregister SYSVAK inneholder opplysninger om vaksinasjoner p
 Statistikk fra [SYSVAK](https://statistikk.fhi.no/sysvak/lVZP7gy37LbTSTh0xgF7rg) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
-Data om influensa- og koronavaksinasjon i sesongen 2024/2025. 
-Vaksinasjoner mot andre sykdommer vil komme etterhvert. 
+Data om influensa- og koronavaksinasjon.
+sesonger:
+2024/2025
+2025/2026 kommer
+ 
+Vaksinasjoner mot andre sykdommer vil også komme etterhvert. 
 
 ## Kontaktinformasjon
 
-Henvendelser om Nasjonalt vakisnasjonsregister SYSVAK kan sendes på e-post til: sysvak@fhi.no
+Henvendelser om Nasjonalt vaksisnasjonsregister SYSVAK kan sendes på e-post til: sysvak@fhi.no
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
@@ -40,7 +44,7 @@ For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med pr
 
 ## Oppdateringsfrekvens
 Daglig. Inneværende uke blir ikke korrekt før den er fullført.
-Dataoverføring for 2024/2025-sesongen for influensa- og koronavaksinasjoner ble stoppet i uke 24. Dvs. at dataene for influensa og koronavaksinasjon som ligger i KoSY nå ikke er oppdatert siden uke 24. Dataene er fortsatt tilgjengelige som normalt. Det er ytterst få vaksinasjoner i månedene juni-september. I tillegg, siden vi kun leverer data for personer som er registrert som "bosatt" i folkeregisteret, ser vi at dekningen for influensa- og koronavaksinasjon daler da det er de eldste i befolkningen som får vaksine, og et visst frafall er å forvente i de eldste aldersgruppene.
+Dataoverføring for 2024/2025-sesongen for influensa- og koronavaksinasjoner ble stoppet i uke 24. Dvs. at dataene for influensa og koronavaksinasjon som ligger i KoSY for 2024/2025 ikke er oppdatert siden 2025 - uke 24. Dataene er fortsatt tilgjengelige som normalt. Det er ytterst få vaksinasjoner i månedene juni-september. I tillegg, siden vi kun leverer data for personer som er registrert som "bosatt" i folkeregisteret, ser vi at dekningen for influensa- og koronavaksinasjon daler da det er de eldste i befolkningen som får vaksine, og et visst frafall er å forvente i de eldste aldersgruppene.
 
 # Se og
 
