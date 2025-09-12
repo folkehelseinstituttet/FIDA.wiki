@@ -8,6 +8,7 @@ Data om influensa- og koronavaksinasjon.
 sesonger:
 2024/2025
 2025/2026 kommer
+
  
 Vaksinasjoner mot andre sykdommer vil også komme etterhvert. 
 
