@@ -1,11 +1,15 @@
-Det finnes to ulike dashbord for SYSVAK influensa- og koronavaksinasjoner i sesongen 2024/2025.
+Dette er et dashbord for influensa- og koronavaksinasjoner for sesongen 2024/2025.
 
 Normalt går sesongen fra uke 40 til uke 20 påfølgende år. De fleste vaksinasjonene settes første halvdel av sesongen.
 
-
-[SYSVAK ‐ Influensa‐ og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/index.html#/CGmA2uvOF8A) gir en oversikt over influensa- og koronavaksinasjoner registrert i Nasjonalt vaksinasjonsregister SYSVAK for sesongen 2024/2025. 
-
-
-[SYSVAK - antall influensa- og koronavaksinasjoner sesongen 2024/2025 - kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/index.html#/q7LoUYrayE1) er opprettet med formål om å kunne sammenlikne kommuner.
+[SYSVAK - antall influensa- og koronavaksinasjoner sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A) 
 
 *Obs!* I dashbordet vises kun antall, og ikke andeler. Ta høyde for befolkningsstørrelse ved sammenlikning av kommuner.
+Ønsker du å se andelstall (i %), se følgende dashbord:
+[Influensavaksinasjonsdekning](https://fida-kol.fhi.no/dhis-web-dashboard/#/sGaFqkBedhd) 
+[Koronavaksinasjonsdekning](https://fida-kol.fhi.no/dhis-web-dashboard/#/stTHZOirjw2)
+
+Andre dashbord med SYSVAK_data:
+[SYSVAK - antall koronavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/L62wUbouIvl) 
+[Influensaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/wyjh2e1MKMH) (sesongen 2025/2026)
+[Koronaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba)  (sesongen 2025/2026)
