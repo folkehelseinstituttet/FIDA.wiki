@@ -9,7 +9,7 @@ Disse viser andel vaksinerte i prosent og kan filtreres på kommune, kjønn og a
 
 ## Datagrunnlag
 - SYSVAK (se [dokumentasjon](/folkehelseinstituttet/FIDA/wiki/Dataprodukt-Vaksinasjoner-(SYSVAK)))
-- Folkeregisteret
+- Folkeregisteret (se [dokumentasjon](/folkehelseinstituttet/FIDA/wiki/Dataprodukt-Befolkningsgrunnlag-(Folkeregisteret)))
 
 **OBS!** Siden deltagelse i vaksinasjonsprogram styres av fødselsår, ikke fødselsdato, beregnes aldersgruppen til referansepopulasjonen også basert på fødselsår slik at dekningsgraden skal reflektere den reelle andelen personer i _vaksinasjonsprogrammet_ som har blitt vaksinert, ikke i den faktiske _aldersgruppen_. Dette betyr i praksis at aldersgruppe baseres på alder per 31.12. i sesongen som prosesseres.
 
