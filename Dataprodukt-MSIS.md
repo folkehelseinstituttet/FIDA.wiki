@@ -16,7 +16,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Tren
 ## Oppdateringsfrekvens
 Daglig.
 
-# MSIS Luftvei
+# MSIS - Luftvei
 ## Dataelements
 - MSIS-Covid-19
 - MSIS-Kikhoste
@@ -35,7 +35,7 @@ Fylke/landsoversikter på FHI Statistikk
 - [Covid-19](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=713&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Kikhoste](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=101&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
-# MSIS Mat/Vann/Dyr
+# MSIS - Mat/Vann/Dyr
 ## Dataelements:
 - MSIS-Botulisme
 - MSIS-Brucellose
@@ -96,7 +96,34 @@ Fylke/landsoversikter på FHI Statistikk
 - [Vibrioinfeksjon](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=603&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Yersiniose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=303&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
-# MSIS Resistente mikrober
+# MSIS - Mat/Vann/Dyr - vektorbårne sykdommer
+## Dataelements:
+- MSIS-Denguefeber
+- MSIS-Lyme borreliose
+- MSIS-Malaria
+- MSIS-Skogflåttencefalitt
+- MSIS-Zikafeber-infeksjon
+
+## Variable
+- Tid 
+- Geografi 
+- Alder (Aldersgrupper (MSIS))
+- Kjønn 
+- Smittemåte (Mat/Vann/Dyr)
+- Smittet i utlandet (Smittet i Norge/Utland/Ukjent)
+
+## Tellepunkter:
+- Antall Tilfeller
+
+## Se også
+Fylke/landsoversikter på FHI Statistikk
+- [Denguefeber](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=510&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Lyme borreliose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=401&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Malaria](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=501&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Virale infeksjoner i sentralnervesystemet](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=703&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Zikafeber-infeksjon](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=513&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+
+# MSIS - Resistente mikrober
 ## Dataelements:
 - MSIS-MRSA
 - MSIS-Clostridioides difficile
@@ -117,7 +144,7 @@ Fylke/landsoversikter på FHI Statistikk
 - [MRSA](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=806&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Clostridioides difficile](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=808&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
-# MSIS Seksuelt overførbare infeksjoner
+# MSIS - Seksuelt overførbare infeksjoner
 ## Dataelements:
 - MSIS-Gonore
 
@@ -136,7 +163,7 @@ Fylke/landsoversikter på FHI Statistikk
 Fylke/landsoversikter på FHI Statistikk
 - [Gonore](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=901&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,311)
 
-# MSIS Systemiske sykdommer
+# MSIS - Systemiske sykdommer
 ## Dataelements:
 - MSIS-Systemisk gruppe A streptokokksykdom
 - MSIS-Systemisk gruppe B streptokokksykdom
