@@ -120,7 +120,7 @@ Fylke/landsoversikter på FHI Statistikk
 - [Denguefeber](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=510&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Lyme borreliose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=401&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Malaria](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=501&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
-- [Virale infeksjoner i sentralnervesystemet](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=703&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Virale infeksjoner i sentralnervesystemet (inkl. skogflåttencefalitt)](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=703&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Zikafeber-infeksjon](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=513&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 # MSIS - Resistente mikrober
