@@ -37,8 +37,27 @@ Fylke/landsoversikter på FHI Statistikk
 
 # MSIS Mat/Vann/Dyr
 ## Dataelements:
+- MSIS-Botulisme
+- MSIS-Brucellose
 - MSIS-Campylobacteriose
+- MSIS-Cryptosporidiose
+- MSIS-E. coli-enteritt
+- MSIS-Ekinokokkose
+- MSIS-Giardiasis
+- MSIS-Hepatitt A
+- MSIS-Kolera
+- MSIS-Legionellose
+- MSIS-Listeriose
+- MSIS-Nephropathia epidemica
+- MSIS-Paratyfoidfeber
+- MSIS-Q-feber
 - MSIS-Salmonellose
+- MSIS-Shewanellainfeksjon
+- MSIS-Shigellose
+- MSIS-Tularemi
+- MSIS-Tyfoidfeber
+- MSIS-Vibrioinfeksjon
+- MSIS-Yersiniose
 
 ## Variable
 - Tid 
@@ -48,14 +67,34 @@ Fylke/landsoversikter på FHI Statistikk
 - Smittemåte (Mat/Vann/Dyr)
 - Smittet i utlandet (Smittet i Norge/Utland/Ukjent)
 - Salmonella serovar - kun for salmonellose
+- E. coli-enteritt undertype - kun for E. coli-enteritter
 
 ## Tellepunkter:
 - Antall Tilfeller
 
 ## Se også
 Fylke/landsoversikter på FHI Statistikk
+- [Botulisme](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=307&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Brucellose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=404&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Campylobacteriose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=301&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Cryptosporidiose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=309&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [E. coli-enteritt](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=304&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Ekinokokkose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=405&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Giardiasis](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=305&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Hepatitt A](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=201&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Kolera](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=505&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Legionellose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=602&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Listeriose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=306&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Nephropathia epidemica](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=402&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Paratyfoidfeber](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=705&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Q-feber](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=511&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 - [Salmonellose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=302&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Shewanellainfeksjon](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=604&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Shigellose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=502&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Tularemi](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=403&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Tyfoidfeber](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=711&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Vibrioinfeksjon](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=603&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
+- [Yersiniose](https://allvis.fhi.no/msis/sykdomshendelser?etter=diagnose&fordeltPaa=geografi&diagnose=303&fylke=42,32,33,56,34,15,18,03,11,40,55,50,39,46,31)
 
 # MSIS Resistente mikrober
 ## Dataelements:
