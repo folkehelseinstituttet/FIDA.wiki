@@ -8,6 +8,19 @@ For å komme i gang, logg den inn i DHIS2 og gå til "Data visualizer":
 
 ![image](https://github.com/user-attachments/assets/2b98c823-ad8e-4cf3-ae33-9c236ec5f8d3)
 
+# Se data kun for din kommune
+Før 19. november hadde DHIS2 støtte for at man kunne ha egen kommune som default i visualiseringer, men ha mulighet til å velge andre kommuner når det var aktuelt. Denne funksjonaliteten er borte etter en oppgradering, så nå får man alltid aggregerte data på tvers av alle kommuner man har tilgang på i standard dashbordvisninger. Det er ingen enkel fiks for dette nå annet enn å opprette kopier av hver visualisering man er interessert i, som er eksplisitt filtrert på egen kommune. Her er en guide for hvordan man gjør dette:
+1. Gå til dashbordet du bruker og finn aktuell visualisering. Trykk på "..." og deretter "Open in data visualizer app"
+<img width="1200" height="697" alt="image" src="https://github.com/user-attachments/assets/0ff629e0-fa47-4e66-85c2-e3e05bfe2be6" />
+1. Klikk på "Organisation unit". Merk at dette kan stå både under "Series" og "Filter" (markert i gult). Fjern flagget for "User organisation unit", trykk på egen kommune og til slutt "Update". 
+<img width="1345" height="821" alt="image" src="https://github.com/user-attachments/assets/b2a5662e-c29d-4099-bc37-916e3ef01b1f" />
+1. Klikk på "File" og "Save as..." 
+<img width="1389" height="661" alt="image" src="https://github.com/user-attachments/assets/7205588e-d758-4d80-bc97-ed46d902379b" />
+1. Sett navn og beskrivelse som gir mening for deg og trykk "Save" 
+<img width="1299" height="609" alt="image" src="https://github.com/user-attachments/assets/0d7b48e4-4026-4acc-bf3a-f8cafac197bd" />
+
+Du kan nå bokmerke URLen du står på. Ved å gå tilbake til den ved en senere anledning får du opp data kun for din kommune.
+
 # År for år sammenlikning
 
 Gå til visualiseringstype og bytt til "Year over year (line)":
