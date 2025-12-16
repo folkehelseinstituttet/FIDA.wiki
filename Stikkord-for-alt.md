@@ -26,15 +26,15 @@ KoSy er banebrytende i den forstand at den samler
 - fra veldig mange kilder
 - til veldig mange formål
 
-Slikt sett er det et ambisiøst prosjekt å realisere og det vil i beste fall ta laaaang tid før alt er intuitivt. Denne siden er en søkeindeks som vi håper vil hjelpe til med mange temaer og hint om hvordan finne det du leter etter. 
+Denne siden er en søkeindeks som vi håper vil hjelpe til med mange temaer og hint om hvordan finne det du leter etter. 
 
-Lenkene som går til sensitive data (i DHIS2 systemet) vil bare virke dersom du allerede er pålogget - i motsatt fall vil du bli bedt om å logge deg på.
+Lenkene som går til sensitive data (i DHIS2 systemet) vil kun virke dersom du allerede er pålogget - i motsatt fall vil du bli bedt om å logge deg på.
 
-Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://teams.microsoft.com/l/team/19%3A7UBqcSQ2FY02ddc6SyepbmQ7XRRPSRSBTDcRkKhUmXw1%40thread.tacv2/conversations?groupId=929bac15-1fd3-4d23-ab01-41e3d30c1a6d&tenantId=54475f80-1baa-4ea9-9185-c0de5cc603fe) som er åpen for alle brukere! For mer generelle spørsmål se vår [FAQ](FAQ)
+Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://teams.microsoft.com/l/team/19%3A7UBqcSQ2FY02ddc6SyepbmQ7XRRPSRSBTDcRkKhUmXw1%40thread.tacv2/conversations?groupId=929bac15-1fd3-4d23-ab01-41e3d30c1a6d&tenantId=54475f80-1baa-4ea9-9185-c0de5cc603fe) som er åpen for alle brukere! For mer generelle spørsmål se vår [FAQ](FAQ).
 
 ## Stikkord
 ### Alder
-Aldersinndelingene er låst. Se [FAQ (Aldersinndelinger)](FAQ#jeg-ænsker-andre-aldersinndelinger)
+Aldersinndelingene er låst. Se [FAQ (Aldersinndelinger)](FAQ#jeg-ænsker-andre-aldersinndelinger).
 
 ### Forsinkelser i data
 Se [FAQ (Når er dataene fra)](FAQ#når-er-dataene-fra).
@@ -82,7 +82,7 @@ For labotarieresultater har vi følgende agens av gastroenterittvirus: Adenoviru
 - [Dashboard MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenlikninger. 
 
 For legekonsultasjoner har vi gastroenteritt (ICPC-2 kodene D11, D70 og D73) i følgende visualisering:
-- [Dashboard](https://fida-kol.fhi.no/dhis-web-data-visualizer/#/xGFnWddfDYM).
+- [Dashboard NorSySS](https://fida-kol.fhi.no/dhis-web-data-visualizer/#/kdo19xiNgEL).
 
 ### Luftveisinfeksjoner
 Se underpunkter for sykdommer som er mer spesifikt dokumentert. For labotarieresultater agens Adenovirus,
