@@ -15,6 +15,7 @@
     - [Influensa](#influensa)
     - [Korona](#korona)
   - [Mat Vann Dyr](#mat-vann-dyr)
+    - [Mat Vann Dyr - vektorbårne sykdommer](#mat-vann-dyr---vektorbårne-sykdommer)
   - [Systemiske sykdommer](#systemiske-sykdommer)
 
 ### Bakgrunn
@@ -95,8 +96,17 @@ Korona vises ofte sammen med  [Influensa beskrevet over](#Influensa) og på over
 
 
 #### Mat Vann Dyr
-Campylobacteriose, Salmonella, Salmonellose er tilgjengelig på følgende dashboard
+Botulisme, Brucellose, Campylobacteriose, Cryptosporidiose, E. coli-enteritter (EHEC og øvrige), Ekinokokkose, Giardiasis, Hepatitt A, Kolera, Legionellose, Listeriose, Nephropathia epidemica, Paratyfoidfeber, Q-feber, Salmonellose, Shewanellainfeksjon, Shigellose, Tularemi, Tyfoidfeber, Vibrioinfeksjon og Yersiniose er tilgjengelig i følgende dashboard:
+- [MSIS - Mat/Vann/Dyr](https://fida-kol.fhi.no/dhis-web-dashboard/#/RbqOxo87y3j)
+
+Campylobacteriose, Salmonella og Salmonellose er også tilgjengelig på følgende dashboard:
 - [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
+
+##### Mat Vann Dyr - Vektorbårne sykdommer
+Denguefeber, Lyme borreliose, Malaria, Skogflåttencefalitt (TBE) og Zikafeber-infeksjon er tilgjengelig i følgende dashboard:
+- [MSIS - Mat/Vann/Dyr - vektorbårne sykdommer](https://fida-kol.fhi.no/dhis-web-dashboard/#/VsjSkpsSUeM)
+
+
 
 #### Systemiske sykdommer
 Systemisk meningokokk, pneumokokk, gruppe A streptokokk (GAS) og gruppe B streptokokk (GBS) er tilgjengelig i [dette dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/YnNJXyvM3ci)
