@@ -15,7 +15,7 @@ Man kan ha tilgang på flere kommuner (eller gi seg selv det). Muligheter og utf
 | [Luftveisstatus](Dashboard-Luftveisstatus)| [Luftveisstatus Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q)  |
 | [MSIS Diverse sykdommer](Dashboard-MSIS)| [MSIS](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t)  |
 | [MSIS Labdatabasen - Kommunesammenligning av luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)| [MSIS Labdatabasen - Kommunesammenligning av Luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/hVHkFqd5f7z) |
-
+| [Vaksinasjoner (influensa og korona)](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon)| Finn lenker på dokumentasjonsiden|
 
 
 # Register-dashboard
