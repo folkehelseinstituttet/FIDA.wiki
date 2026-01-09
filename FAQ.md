@@ -73,12 +73,10 @@ Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i l�
 Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#Gamle-bydeler-i-Oslo) under
 
 ### Når er dataene fra?
-Enkleste måte er å se når data er fra er å se på nyeste tidsperiode. Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
+Enkleste måte er å se når data er fra er å se på nyeste tidsperiode (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
 
 DHIS2-tjeneren du bruker laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg 
 grunnet sen rapportering pasientjournal-system/Helfo/laboratoriesystemer.  Se dokumentasjon på dataprodukter for diskusjon om forsinkelser for noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
-
-Bruker med riktige privilegier kan (om logget på DHIS2) se laste-tidspunktene i [denne rapporten](https://fida-kol.fhi.no/dhis-web-maintenance/index.html#/sqlViews/ZetUz5k1X3g). 
 
 Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk finnes i statistikkene.
 
