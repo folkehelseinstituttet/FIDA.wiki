@@ -144,6 +144,32 @@ Her dukker alle filtermuligheter for dashbordet opp. Om man deretter velger alde
 
 Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de valgte gruppene, i dette tilfellet personer i aldersgruppene 0-4 _og_ 10-19.
 
+#### Hvordan sammenlikne aldersgrupper?
+
+For å sammenlikne aldersgrupper i et dashboard (her: _SYSVAK - influensavaksinasjonsdekning_), må man åpne dashboardet i Data Visualizer.
+
+**1**
+
+Trykk på de tre prikkene øverst til høyre i det spesifikke dashboardet. Trykk deretter "Open in Data Visualizer app".
+
+![image](https://github.com/user-attachments/assets/2b5ac2c1-5750-4193-a958-22848904f4f5)
+
+**2**
+
+Dra tilhørende aldersgruppe (her: _Aldersgruppe (influensavaksinasjon)_) til "Series"-feltet.
+
+![image](https://github.com/user-attachments/assets/46dab023-75c9-48fc-b7c4-e60083fe2b04)
+
+**3**
+
+Da vil du få opp en boks der du kan velge hvilke aldersgrupper du vil sammenlikne (her: _65-74_ og _75+_). Flytt disse over til "Selected Items" ved å markere de og bruke pilene. Trykk deretter "Update" nederst i høyre hjørnet.
+
+![image](https://github.com/user-attachments/assets/06bd0817-235a-479d-86b2-b01a8c7496a2)
+
+Da vil du få et dashboard med to grafer - en for hver av aldersgruppene.
+
+
+
 #### Jeg mistenker at data ikke er oppdatert. Hvordan kan jeg sjekke?
 Når det blir trangt på aksene, kan det hende at DHIS2 vil fjerne akselabel for den siste tidsperioden det presenteres data for. Første steg er derfor å hovre over borterste datapunkt i visualiseringen for å se hvilken uke som er presentert:
 ![image](https://github.com/user-attachments/assets/aff7104c-9fcf-40ed-abc8-b59139a8592c)
