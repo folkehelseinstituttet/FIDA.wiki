@@ -34,7 +34,9 @@ Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://team
 
 ## Stikkord
 ### Alder
-Aldersinndelingene er låst. Se [FAQ (Aldersinndelinger)](FAQ#jeg-ænsker-andre-aldersinndelinger).
+- Aldersinndelingene er låst. Se [FAQ (Aldersinndelinger)](FAQ#jeg-ønsker-andre-aldersinndelinger).
+- Sammenligninger av aldersgrupper/filtrering av aldersgrupper Se [FAQ (Aldersinndelinger)](FAQ#hvordan-filtrerer-jeg-et-dashbord-p%C3%A5-feks-aldersgruppe)
+- [Generelt om aldersinndelinger](Befolkningstall) (som er ulike i ulike grafer)
 
 ### Forsinkelser i data
 Se [FAQ (Når er dataene fra)](FAQ#når-er-dataene-fra).
