@@ -147,7 +147,7 @@ Etter å ha trykket på "Confirm" vil hele dashbordet representere data for de v
 
 #### Hvordan sammenlikne aldersgrupper?
 
-For å sammenlikne aldersgrupper i et dashboard (her: _SYSVAK - influensavaksinasjonsdekning_), må man åpne dashboardet i Data Visualizer.
+For å sammenlikne aldersgrupper i en visualisering i et dashboard (her: _SYSVAK - influensavaksinasjonsdekning_), må man åpne visualiseringen i Data Visualizer.
 
 **1**
 
