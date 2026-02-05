@@ -10,11 +10,11 @@ sesonger:
 2025/2026 kommer
 
  
-Vaksinasjoner mot andre sykdommer vil også komme etterhvert. 
+Vaksinasjoner mot andre sykdommer vil også komme etter hvert. 
 
 ## Kontaktinformasjon
 
-Henvendelser om Nasjonalt vaksisnasjonsregister SYSVAK kan sendes på e-post til: sysvak@fhi.no
+Henvendelser om Nasjonalt vaksinasjonsregister SYSVAK kan sendes på e-post til: sysvak@fhi.no
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
