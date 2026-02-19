@@ -1,0 +1,1 @@
+Denne siden er flyttet til [[Selvbetjening ‐ Se tall fra andre kommuner]]
