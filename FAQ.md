@@ -206,10 +206,6 @@ Se egen side om [Hvordan melde feil](Feil)
 Dersom du får denne, er du egentlig logget inn. For å fikse det, kan du redigere bort service-worker.js fra nettadressen, eller trykke på en lenke direkte til et dashbord sånn som [denne](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL).
 
 #### Gamle bydeler i Oslo
-Det har skjedd endringer i bydelene til Oslo og noen av våre data hentes dessverre fra geografisk bydel og ikke behandlingsbydel. Du vil f.eks se data fra _Marka_ og _Sentrum_. 
+Vi har noen sporadiske tilfeller (feil) på tellinger på data fra _Marka_ og _Sentrum_. Det er svært få, men det betyr og at de kommer opp som forslag der man kan navigere i geografi. 
 
-For å gjøre vondt verre er bydelsbruken ikke konsekvent - i noen dataprodukter brukes disse gamle bydelene (MSIS), andre steder brukes de ikke ([SYSVAK](Dataprodukt-Vaksinasjoner-(SYSVAK))) og  [NorSySS](Dataprodukt-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) har ikke bydeler i det hele tatt.
-MSIS-labdatabase har tatt i bruk behandlende bydeler fra mars 2025. Data fra sommeren 2024 skal være oppdatert.
-
-Dessverre er ikke dette helt enkelt å fikse så det kan ta litt tid før dette er ordnet
-
+Dette kan det hende vi rydder opp i i framtiden, men vi er ikke så glad i å slette data - og dataene må slettes før vi kan fjerne 'spøkelsesbydelene'. 
