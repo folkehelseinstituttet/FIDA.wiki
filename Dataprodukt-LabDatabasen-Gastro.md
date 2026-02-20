@@ -22,7 +22,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter.
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens
-- Geografi: Kommunenummer (og bydelsnummer for Oslo, Bergen, Trondheim og Stavanger). Se detaljer om [Gamle bydeler i Oslo](FAQ#Gamle-bydeler-i-Oslo)
+- Geografi: Kommunenummer (og bydelsnummer for Oslo, Bergen, Trondheim og Stavanger)
 - Alderskategorier
 - Totalt tester
 - Antall positive tester 
