@@ -63,7 +63,7 @@ Dersom du som stedfortreder blir gitt tilgang av kommunen, er det viktig at du m
 ### Hvordan får jeg tilgang på data for landet/fylket
 Det er mulig å sammenlikne data fra egen kommune med data for landet ved å i et dashbord trykke på filter -> organisation unit, og deretter fjerne avhukingen på "User organisation unit" og huke av på "Nasjonalt sammenlikningsgrunnlag". Dersom man ser på et dashbord for kommunesammenlikning kan man la være å fjerne avhukingen for "User organisation unit", og vil da få se egen kommune opp mot nasjonale tall.
 
-Man dessverre ikke få tilgang på eget fylke uten å ha gitt deg selv tilgang til alle kommuner i hele fylket. 
+Man kan dessverre ikke få tilgang på eget fylke uten å ha gitt deg selv tilgang til alle kommuner i hele fylket. 
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
 Under [dataprodukter](Dataprodukt) har vi forsøkt å lage noen snarveier til relevante statistikker på [FHI Statistikk](https://www.fhi.no/hd/statistikkbanker/) for de som ønsker å se fylkesdata.
 
