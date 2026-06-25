@@ -1,12 +1,14 @@
 - [Bakgrunn](#bakgrunn)
 - [Stikkord](#stikkord)
   - [Alder](#alder)
+  - [Antibiotika](#antibiotika)
   - [Forsinkelser i data](#forsinkelser-i-data)
   - [Helsepersonell](#helsepersonell)
   - [Individdata](#individdata)
   - [Kart](#kart)
   - [Logge på](#logge-på)
   - [Resistente mikrober](#resistente-mikrober)
+  - [Sykehjem](#sykehjem)
   - [Vaksiner](#vaksiner)
 - [Sykdommer](#sykdommer)
   - [Etterspurte data vi ikke har enda](#etterspurte-data-vi-ikke-har-enda)
@@ -38,6 +40,10 @@ Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://team
 - Sammenligninger av aldersgrupper/filtrering av aldersgrupper Se [FAQ (Aldersinndelinger)](FAQ#hvordan-filtrerer-jeg-et-dashbord-p%C3%A5-feks-aldersgruppe)
 - [Generelt om aldersinndelinger](Befolkningstall) (som er ulike i ulike grafer)
 
+### Antibiotika
+Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](NOIS).
+
+
 ### Forsinkelser i data
 Se [FAQ (Når er dataene fra)](FAQ#når-er-dataene-fra).
 
@@ -66,6 +72,10 @@ Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på 
 
 ### Resistente mikrober
 MSIS leverer noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-MSIS#MSIS-Resistente-mikrober).
+
+### Sykehjem
+Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](NOIS).
+
 
 ### Vaksiner
 Vi har noen dashboards som viser hvilke preparater (vaksiner) som er i bruk. Pr Januar 2025 er det bare tall for Influensa og Korona som er publisert. Se 
