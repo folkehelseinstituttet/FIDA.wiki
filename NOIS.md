@@ -1,35 +1,16 @@
-(NB! Denne siden er pr 25.6 i ferd med å lages - ingenting her er endelig)
 # Kilde
-Data kommer fra [NOIS](https://www.fhi.no/sm/overvaking/nois/), _Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner_. 
+Data kommer fra de obligatoriske punktprevalensundersøkelsene i sykehjem i [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS) - FHI](https://www.fhi.no/sm/overvaking/nois/). 
 
 ## Dashboards
-Det finnes to dashboard som er dokumentert ved lenkene under (og som har videre lenke til Dashboard i KoSy som vil virke om du allerede er pålogget)
-- [NOIS kommune – oppsummerte resultater per kommune](Dashboard-NOIS--kommune-–-oppsummerte-resultater-per-kommune)
+Det finnes to dashbord, ett per kommune og ett per institusjon
 - [NOIS institusjon – resultater per institusjon](Dashboard-NOIS-institusjon-–-resultater-per-institusjon)
-
-## Generelle kommentarer til data fra NOIS:
-- Institusjon (organisation unit) er basert på navnet til institusjonen og plassering via google maps - meld fra om du oppdager feil
-- Det finnes to dashboards, en pr. kommune og en pr. institusjon
+- [NOIS kommune – oppsummerte resultater per kommune](Dashboard-NOIS--kommune-–-oppsummerte-resultater-per-kommune)
 
 ## Kontaktinformasjon
-Henvendelser om data fra NOIS sendes til ...
+Spørsmål om punktprevalensundersøkelsene i NOIS sendes til [prevalens@fhi.no](mailto:prevalens@fhi.no). Søknader om data og aggregert statistikk sendes til [Helsedataservice](https://helsedata.no/).
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
 
 ## Oppdateringsfrekvens
-Ca. hver 6. måned.
-
-# Deltakelse, forekomst av HAI og AB-bruk per institusjon i kommunen
-## Dataelements
-- zzz
-- xxx
-
-## Variabler
-- 
--
-.
-
-## Tellepunkter:
-- Antall beboere (HAI)
-
+Data oppdateres to ganger årlig (september og januar).
