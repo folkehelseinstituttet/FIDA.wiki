@@ -1,4 +1,4 @@
-Dokumentasjon av dashboardet [NOIS  kommune – oppsummerte resultater per kommune](https://fida-kol.fhi.no/dhis-web-dashboard/#/Do19heX4nTb) 
+Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/Do19heX4nTb) viser informasjon om helsetjenesteassosierte infeksjoner og antibiotikabruk oppsummert for kommunen.
 
-<ikke ferdig enda>
+
 
