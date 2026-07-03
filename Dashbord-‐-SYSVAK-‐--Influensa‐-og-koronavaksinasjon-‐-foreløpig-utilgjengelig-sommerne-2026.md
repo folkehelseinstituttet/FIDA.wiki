@@ -1,3 +1,5 @@
+*03.07.2026: Manglende data i dashbordet pga mangler influensadata for 2024. Velger derfor å stenge dashbordet for eksterne brukere inntil videre.*
+
 Normalt går sesongen fra uke 40 til uke 20 påfølgende år. De fleste vaksinasjonene settes første halvdel av sesongen. 
 Aldersanbefalingen for koronavaksinasjon for 2025/2026 er nå 75+, for influensavaksinasjon er aldersanbefalingen 65+.
 
