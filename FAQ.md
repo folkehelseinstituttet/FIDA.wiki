@@ -1,7 +1,7 @@
 ### Innhold
 - [Innhold](#innhold)
 - [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
-- [Kan andre enn kommunelegen få tilgang til KoSy](Kan-andre-enn-kommunelegen-få-tilgang-til-KoSy)
+- [Kan andre enn kommunelegen få tilgang til KoSy](#Kan-andre-enn-kommunelegen-få-tilgang-til-KoSy)
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
 - [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
   - [Slette nettleserdata/cache](#slette-nettleserdatacache)
