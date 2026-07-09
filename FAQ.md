@@ -1,6 +1,7 @@
 ### Innhold
 - [Innhold](#innhold)
 - [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
+- [Kan andre enn kommunelegen få tilgang til KoSy](Kan-andre-enn-kommunelegen-få-tilgang-til-KoSy)
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
 - [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
   - [Slette nettleserdata/cache](#slette-nettleserdatacache)
@@ -32,6 +33,17 @@ Se [FHIs offisielle sider om KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversi
 
 ### Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på
 Se beskrivelse på https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/
+
+### Kan andre enn kommunelegen få tilgang til KoSy
+Vi blir ofte spurt om f.eks helsesykepleiere som følger opp vaksinering kan få tilgang. Det korte svaret (pr 9.7.26) er Nei. Det lange svaret: 
+
+Det er to hovedutfordringer med å gi helsesykepleiere tilgang (selv om det diskuteres)
+1. Juridisk: KoSy er primært basert på de pliktene og hjemlene som akkurat kommunelegene har. Vaksinasjon er bare et av bruksområdene til KoSy og vi må da gjøre noe med rettighetene/rollene til helsesykepleiere, samt endre DPIA (personvernskonsekvensene)
+1. Logistisk: Vi har basert KoSy løsningen på at kommunen tar på seg ansvaret for å sørge for at riktige kommuneleger får tilgang – det har kommunen god oversikt over. Helsesykepleiere er det mange fler av og de bytter rolle mye oftere.
+
+Juridisk og teknisk behandler vi KoSy som at den inneholder sensitive, indirekte identifiserbare personopplysninger. Derfor er vi ekstra forsiktige og går varsomt fram. På sikt håper vi at informasjonen i KoSy kommer til å bli tilgjengelig for fler.
+
+
 
 ### Jeg har fått tilgang av kommunen men får ikke logget på
 1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen ikke har gjort sin del 
