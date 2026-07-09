@@ -48,6 +48,9 @@ Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteas
 Se [FAQ (Når er dataene fra)](FAQ#når-er-dataene-fra).
 
 ### Helsepersonell
+Dersom du lurer på om f.eks helsesykepleiere kan få tilgang, se [FAQ](FAQ#kan-andre-enn-kommunelegen-f%C3%A5-tilgang-til-kosy).
+Dersom du lurer på data OM helsepersonell:
+
 Vi har lite informasjon om helsepersonell, men har noe om vaksiner
 - [Dashboard SYSVAK - Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se også [dokumentasjonssiden](Dataprodukt-Vaksinasjoner-(SYSVAK)). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
 - [Dashboard SYSVAK - antall influensavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/q7LoUYrayE1)
