@@ -1,1 +1,3 @@
+**IKKE FERDIG**
+
 Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/DuZsgopNhTt) viser informasjon om antall dødsfall per dødsårsak gruppert etter ...
