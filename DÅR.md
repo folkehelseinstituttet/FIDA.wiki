@@ -6,7 +6,7 @@ Data kommer fra [Dødsårsaksregisteret](https://www.fhi.no/op/dodsarsaksregiste
 ## Dashboards
 Det finnes to dashbord,
 - [DÅR](Dashboard-DÅR)
-- [DÅR - År for år](Dashboard-DÅR---År-for-år)
+- [DÅR - År for år](Dashboard-DÅR-–-År-for-år)
 
 ## Kontaktinformasjon
 Spørsmål sendes til.
