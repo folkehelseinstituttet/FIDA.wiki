@@ -1,0 +1,3 @@
+**IKKE FERDIG**
+
+Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/lpzK99ZlSfC) viser informasjon om ...
