@@ -9,4 +9,3 @@ Denne wikien inneholder en del detaljer for brukerne - ting som er mye hurtigere
 - [Stikkord for 'alt'](Stikkord-for-alt) - en side som skal gjøre det lettere å søke på f.eks sykdommer
 
 # Driftsmeldinger og store midlertidige feil
-2025-10-27: På grunn av minneproblemer var KoSy nede i to timer. Systemet er nå oppe igjen.
