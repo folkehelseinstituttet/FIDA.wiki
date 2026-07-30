@@ -9,14 +9,16 @@ Det finnes to dashbord,
 - [DÅR - År for år](Dashboard-DÅR-–-År-for-år)
 
 ## Slik får du tilgang til data i dashboardene
+Data vil ikke vises i DÅR dashboard før du har valgt riktig organisation unit. For å få tilgang til data må følgende gjøres:
+
 1. Åpne et DÅR dashboard i KoSy (nedtrekksmeny til venstre > Velg ‘DÅR’).
 1. Trykk på Filter-nedtrekksmenyen øverst til høyre, og velg ‘Organisation unit’.
-1. I pop-up boksen må du huke av for DÅR-versjonen av din kommune (eks: ‘Oslo (DÅR)’), og velge ‘Confirm’.
+1. I pop-up boksen må du huke av for DÅR-versjonen av din kommune (eks: ‘Drammen (DÅR)’), og velge ‘Confirm’.
 
 Nå skal du få opp data i dashboardet.
 
 ## Viktige ting å huske på
-- Du kan kun ha DÅR-versjonen av din kommune huket av som Organisation unit (eks: ikke både ‘Oslo’ og ‘Oslo (DÅR)’).
+- Du kan kun ha DÅR-versjonen av din kommune huket av som Organisation unit (eks: ikke både ‘Drammen’ og ‘Drammen (DÅR)’).
 - Du kan ikke se DÅR-data fra andre kommuner, og derfor kan ikke Kommuneplukkeren brukes til dette.
     - Dersom du er kommuneoverlege i flere kommuner, har du lov til å se DÅR-data for disse. Da er det viktig at alle disse kommunene har signert avtale om bruk av KoSy. Se brukerveileding [her](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/). Du kan ikke få tilgang til disse gjennom Kommuneplukkeren på samme måte som for andre datakilder.
 - Data for inneværende måned vil bli tilgjengelig fra 1. den påfølgende måneden.
