@@ -23,7 +23,7 @@
   - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
   - [Hvordan sammenlikne aldersgrupper?](#hvordan-sammenlikne-aldersgrupper)
   - [Jeg mistenker at data ikke er oppdatert. Hvordan kan jeg sjekke?](#jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke)
-- [Bugs](#bugs)
+- [Bugs](#user-content-bugs)
   - [Jeg tror det er feil i tallene](#jeg-tror-det-er-feil-i-tallene)
   - [Når jeg logger på får jeg en fæl feilmelding](#når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
   - [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo)
