@@ -26,7 +26,7 @@
 - [Bugs](#bugs)
   - [Jeg tror det er feil i tallene](#jeg-tror-det-er-feil-i-tallene)
   - [Når jeg logger på får jeg en fæl feilmelding](#når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
-  - [Gamle bydeler i Oslo](#gamle-bydeler-i-oslo)
+  - [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo)
 
 ### Hva er Kommunens sykdomsoversikt (KoSy)
 Se [FHIs offisielle sider om KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/). Dette nettstedet og FAQ har informasjon for 'eksperter'.
