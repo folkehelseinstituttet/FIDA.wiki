@@ -1,5 +1,5 @@
 ### Innhold
-- [Innhold](#innhold)
+- [Innhold](#user-content-innhold)
 - [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
 - [Kan andre enn kommunelegen få tilgang til KoSy](#kan-andre-enn-kommunelegen-få-tilgang-til-kosy)
 - [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
