@@ -24,7 +24,7 @@ Nå skal du få opp data i dashboardet.
 - Data for inneværende måned vil bli tilgjengelig fra 1. den påfølgende måneden.
 
 ## Kontaktinformasjon
-Spørsmål sendes til.
+Spørsmål om Dødsårsaksregisteret sendes til datatilgang@fhi.no.
 
 ## Anonymitetsvurderinger
  
