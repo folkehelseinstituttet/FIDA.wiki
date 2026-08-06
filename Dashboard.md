@@ -8,7 +8,7 @@ Man kan ha tilgang på flere kommuner (eller [gi seg selv det](Selvbetjening-‐
 
 | Dokumentasjon | Dashboard (krever at du er pålogget) |
 |-------------|-------------|
-| [Influensa Kommunesammenlikning](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-Influensa-kommunesammenlikning) | [Influensa - Kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) |
+| [Influensa Kommunesammenlikning](Dashbord---Influensa-kommunesammenlikning) | [Influensa - Kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) |
 | [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-Influensa-per-aldersgruppe-mot-terskelverdier) | [Influensa per aldersgruppe mot terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) |
 | [Influensaoversikt](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-Influensaoversikt)| [Influensaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC) |
 | [Koronaoversikt](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-Koronaoversikt) | [Koronaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba) |
