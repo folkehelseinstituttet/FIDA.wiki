@@ -1,18 +1,19 @@
-- [Hvordan melder du fra?](#hvordan-melder-du-fra)
-- [Hva bør du huske](#hva-bør-du-huske)
+- [Hvordan melder du fra?](#user-content-hvordan-melder-du-fra)
+- [Hva bør du huske](#user-content-hva-bør-du-huske)
 
 # Hvordan melder du fra?
-I pilotfasen har vi basert oss på å bruke [Teams (se beskrivelse over)](#hva-er-dette-teams) der det lar seg gjøre. De ulike dataproduktene har og kontakt-adresser, men ved å bruke Teams vil du samtidig varsle andre brukere om feil. Du kan også melde feil til kosy@fhi.no
+Du kan melde feil i KoSy på flere måter:
+- Alle brukere kan melde feil via FHIs Teams-kanal for KoSy (da varsler du samtidig andre brukere om feil).
+- Feil kan også meldes via [kosy@fhi.no](mailto:kosy@fhi.no).
+- De ulike dataproduktene har også egne kontaktadresser.
 
 # Hva bør du huske
-Når du melder feil så hjelper du oss veldig om du sier hvilket dashboard/statistikk du fant feil i. 'Tallene fra Granka er feil' vil helt sikkert føre til at du får masse spørsmål tilbake. F.eks:
-- Hvilket dashboard/statistikk ser du på
-- Har du satt på filtere 
-- Hvorfor ser tallene feil ut (Granka kan umulig ha fått så mange influensa-vaksinasjoner i forrige uke)
-- Hvilke kommuner du ser på (om det er relevant)
+Når du melder feil så ønsker vi at du forteller oss hvilket dashbord/hvilken statistikk du fant feilen i. Da unngår du å få mange ekstra avklaringsspørsmål tilbake fra oss. 
 
-Det er forvørig mulig å sende lenke til dashboardene om du vil - du gir ingen tilgang til data ved å gjøre det. 
-F.eks kan du (ved å klippe lime netadressen) si ting som
-
-Jeg ser på  dashboardet 'Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025'  eller enda bedre bare https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A
+Når du melder inn feil til oss bør du inkludere følgende informasjon:
+- Hvilket dashboard/statistikk du melder inn feil om
+- Hvor vidt du har satt på filtre
+- Hvorfor tallene ser uriktige ut (for eksempel "Kommune X kan umulig ha gjennomført så mange influensavaksinasjoner i forrige uke")
+- Hvilke(n) kommune(r) ser du på (om det er relevant)
+- Inkluder gjerne også lenke til dashbordene feilen gjelder (du gir ingen tilgang til data ved å gjøre det).
 
