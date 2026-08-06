@@ -14,10 +14,10 @@ Avsnittet er flyttet til tilsvarende side på  [fhi.no](https://www.fhi.no/hd/ko
 Se også ting som er verdt å merke seg for de individuelle [dataproduktene](Dataprodukt).
 
 ## Eksempler
-### Atributtavsløring
-(Til å begynne med viser ikke løsningen data for kjønn, men eksemplet demonstrer 'attributtavsløring' som viser hvordan noen variable kan avsløre andre (f.eks utdanningsnivå). 
+### Attributtavsløring
+Til å begynne med viser ikke løsningen data for kjønn, men eksemplet demonstrerer 'attributtavsløring' som viser hvordan noen variable kan avsløre andre (f.eks utdanningsnivå). 
 
-Anta at befolkningen i en kommune krysstabuleres på f.eks kjønn  aldersgruppe, sivilstatus. Hvis alle ugifte kvinner i aldersgruppen 50+ har lav utdanning, vil det være snakk om en attributtavsløring av utdanningsnivå: Du trenger nemlig bare å vite alder, kjønn og sivilstatus for med sikkerhet å kunne utlede utdanningsnivå. 
+Anta at befolkningen i en kommune krysstabuleres på f.eks kjønn, aldersgruppe og sivilstatus. Hvis alle ugifte kvinner i aldersgruppen 50+ har lav utdanning, vil det være snakk om en attributtavsløring av utdanningsnivå: Du trenger nemlig bare å vite alder, kjønn og sivilstatus for med sikkerhet å kunne utlede utdanningsnivå. 
 
 Det må også vurderes om sykdommen/sykdomshendelsen/vaksinasjonshendelsen/testaktiviteten sammen med geografisk plassering eller tidsperiode kan være så iøynefallende at opplysningene som utleveres/publiseres kan bidra til å rette søkelys på enkeltpersoner. 
 
