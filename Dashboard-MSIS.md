@@ -19,24 +19,24 @@ Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/X5Pr8yVyaOp) innehol
 
 ## MSIS - Mat/Vann/Dyr
 
-Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/RbqOxo87y3j) inneholder data om mat/vann/dyr sykdommer
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/RbqOxo87y3j) inneholder data om mat/vann/dyr sykdommer. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
 
 ### MSIS - Mat/Vann/Dyr - vektorbårne sykdommer
 
-Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/VsjSkpsSUeM) inneholder data om vektorbårne sykdommer innen mat/vann/dyr.
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/VsjSkpsSUeM) inneholder data om vektorbårne sykdommer innen mat/vann/dyr. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
 
 ## MSIS - Resistente mikrober
 
-Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/nrv5KyMZra4) inneholder data om resistente mikrober.
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/nrv5KyMZra4) inneholder data om resistente mikrober. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
 
 ## MSIS - Seksuelt overførbare infeksjoner
 
-Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/SAzAsvQ4a2d) inneholder data om seksuelt overførbare infeksjoner.
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/SAzAsvQ4a2d) inneholder data om seksuelt overførbare infeksjoner. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
 
 ## MSIS - Systemiske sykdommer
 
-Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/YnNJXyvM3ci) inneholder data om systemiske sykdommer.
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/YnNJXyvM3ci) inneholder data om systemiske sykdommer. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
 
 ## MSIS - Tuberkulose
 
-Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/xNmwbNQUhFU) inneholder data om tuberkulose.
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/xNmwbNQUhFU) inneholder data om tuberkulose. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
