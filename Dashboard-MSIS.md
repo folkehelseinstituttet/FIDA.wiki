@@ -1,44 +1,42 @@
-[Dashboardet](https://internal-fida.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t) inneholder data fra [MSIS](Dataprodukt-MSIS). Følg lenken til dataproduktet for å se de ulike sykdommene.
+MSIS har flere dashboard gruppert etter ulike sykdommer. Under finner du linker til alle dashboardene.
 
-| Dokumentasjon | Dashboard (krever at du er pålogget) |
-|-------------|-------------|
-| [MSIS - Kommunesammenlikning](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-MSIS-%E2%80%90-Kommunesammenlikning) |  |
-| [MSIS - Luftveisinfeksjoner](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
-| [MSIS - Mat/Vann/Dyr](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
-| [MSIS - Mat/Vann/Dyr - vektorbårne sykdommer](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
-| [MSIS - Resistente mikrober](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
-| [MSIS - Seksuelt overførbare infeksjoner](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
-| [MSIS - Systemiske sykdommer](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
-| [MSIS - Tuberkulose](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS) |  |
+## Befolkningstall
+
+Se [Befolkningstall](Befolkningstall) for beskrivelse.
 
 ## MSIS - Kommunesammenlikning
 
-[MSIS - Kommunesammenlikning](https://fida-kol.fhi.no/apps/dashboard#/KiAOjHQIWs5)
+Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/KiAOjHQIWs5), er utviklet for å gi en oversikt over antall tilfeller per 100 000 innbyggere for forskjellige sykdommer fra MSIS. Dashbordet muliggjør sammenligning på kommunenivå ved hjelp av visuelle fremstillinger.
+
+#### Bruk
+Ved å gå til Filter -> Organisation unit, kan man velge et sett med kommuner å sammenlikne. Disse vil da dukke opp som hver sin linje i hver av visualiseringene. Man kan i tillegg filtrere på kjønn og en eller flere aldersgrupper.
+
+**OBS!** Visualiseringen kan krasje om man utvider tidsseriene til å vare lenger enn 12 uker. Vær derfor varsomme med å utvide til "Last 52 weeks" e.l. Det samme kan skje om man velger for mange kommuner samtidig.
 
 ## MSIS - Luftveisinfeksjoner
 
-[MSIS - Luftveisinfeksjoner](https://fida-kol.fhi.no/apps/dashboard#/X5Pr8yVyaOp)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/X5Pr8yVyaOp) inneholder data om luftveisinfeksjoner. Se [Dataprodukt MSIS](Dataprodukt-MSIS) for mer info.
 
 ## MSIS - Mat/Vann/Dyr
 
-[MSIS - Mat/Vann/Dyr](https://fida-kol.fhi.no/apps/dashboard#/RbqOxo87y3j)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/RbqOxo87y3j) inneholder data om mat/vann/dyr sykdommer
 
 ### MSIS - Mat/Vann/Dyr - vektorbårne sykdommer
 
-[MSIS - Mat/Vann/Dyr - vektorbårne sykdommer](https://fida-kol.fhi.no/apps/dashboard#/VsjSkpsSUeM)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/VsjSkpsSUeM) inneholder data om vektorbårne sykdommer innen mat/vann/dyr.
 
 ## MSIS - Resistente mikrober
 
-[MSIS - Resistente mikrober](https://fida-kol.fhi.no/apps/dashboard#/nrv5KyMZra4)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/nrv5KyMZra4) inneholder data om resistente mikrober.
 
 ## MSIS - Seksuelt overførbare infeksjoner
 
-[MSIS - Seksuelt overførbare infeksjoner](https://fida-kol.fhi.no/apps/dashboard#/SAzAsvQ4a2d)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/SAzAsvQ4a2d) inneholder data om seksuelt overførbare infeksjoner.
 
 ## MSIS - Systemiske sykdommer
 
-[MSIS - Systemiske sykdommer](https://fida-kol.fhi.no/apps/dashboard#/YnNJXyvM3ci)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/YnNJXyvM3ci) inneholder data om systemiske sykdommer.
 
 ## MSIS - Tuberkulose
 
-[MSIS - Tuberkulose](https://fida-kol.fhi.no/apps/dashboard#/xNmwbNQUhFU)
+Dette [dashboardet](https://fida-kol.fhi.no/apps/dashboard#/xNmwbNQUhFU) inneholder data om tuberkulose.
