@@ -16,8 +16,19 @@ Befolkningsdatasettene som finnes er:
 | Befolkning (resistente mikrober)  | Aldersgruppe (resistente mikrober)  |      d.d.        |
 | Befolkning (SOI)  | Aldersgruppe (SOI)  |      d.d.        |
 
+### Variable
+- Antall personer
+- Geografi - basert på folkeregistrert adresse (bydel der relevant, ellers kommune)
+- Aldersgruppe
+- Kjønn (der relevant)
+- Tid (uke)
+
 ## Oppdateringsfrekvens
 FHI mottar oppdateringer av befolkningstall ukentlig fra Skatteetaten. Data oppdateres likevel daglig i KoSy for å oppdatere aldersgruppe for de som har bursdag i løpet av uka.
+
+### Tilgjengelighet
+
+Oppdatert befolkningsgrunnlag er tilgjengelig fra og med uke 20 i 2025. Frem til da brukes befolkningen per uke 20 i 2025.
 
 ## Ansvarlig
 Ved spørsmål, ta kontakt i KoSy sin Teams-kanal eller på kosy@fhi.no, så blir du henvist til rett person.
