@@ -23,6 +23,11 @@ Nå skal du få opp data i dashboardet.
     - Dersom du er kommuneoverlege i flere kommuner, har du lov til å se DÅR-data for disse. Da er det viktig at alle disse kommunene har signert avtale om bruk av KoSy. Se brukerveileding [her](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/). Du kan ikke få tilgang til disse gjennom Kommuneplukkeren på samme måte som for andre datakilder.
 - Data for inneværende måned vil bli tilgjengelig fra 1. den påfølgende måneden.
 
+## Upubliserte data
+Den offisielle statistikken til Dødsårsaksregisteret publiseres i april (foreløpige tall) og oktober (endelige tall). I [retningslinjene for europeisk statistikk](https://www.ssb.no/omssb/kvalitet-i-offisiell-statistikk/retningslinjer-for-europeisk-statistikk) blir det stilt krav til at alle får tilgang til data samtidig. Data i KoSy er unntatt dette, men du skal ikke videreformidle data fra upubliserte årganger.
+Statistikk fra Dødsårsaksregisteret publiseres ikke fortløpende, fordi vi er avhengig at vi har fått inn og kodet dødsmeldinger, obduksjonsrapporter og svar på tilleggsmeldinger for å få god nok kvalitet på dødsårsakene. Særlig for dødsfall av ytre årsaker er det viktig med informasjon fra obduksjonsrapporter. Det tar tid fra dødsfallet skjer til obduksjonsrapporten er ferdig. Obduksjonsrapportene må manuelt håndteres i FHI når dødsårsakene skal registreres. Det vil derfor være flere måneders forsinkelse før dødsårsaksdata er komplette.
+Du kan lese om foreløpige tall i Dødsårsaksregisteret [her](https://www.fhi.no/op/dodsarsaksregisteret/om-forelopige-tall-i-dodsarsaksregisteret/).
+
 ## Kontaktinformasjon
 Spørsmål om Dødsårsaksregisteret eller om mer detaljerte data sendes til datatilgang@fhi.no. Som kommunelege kan du få indirekte og direkte identifiserbare opplysninger om dødsårsak i kommunen din ved behov (Dødsårsaksregisterforskriften § 3-3).
 
