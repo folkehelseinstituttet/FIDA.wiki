@@ -1,3 +1,5 @@
+**SKAL SLETTES**
+
 Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/KiAOjHQIWs5), er utviklet for å gi en oversikt over antall tilfeller per 100 000 innbyggere for forskjellige sykdommer fra MSIS. Dashbordet muliggjør sammenligning på kommunenivå ved hjelp av visuelle fremstillinger.
 
 ## Datakilder
