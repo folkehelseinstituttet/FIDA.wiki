@@ -5,8 +5,8 @@ Data kommer fra [Dødsårsaksregisteret](https://www.fhi.no/op/dodsarsaksregiste
 
 ## Dashboards
 Det finnes to dashbord,
-- [DÅR](Dashboard-DÅR)
-- [DÅR - År for år](Dashboard-DÅR-–-År-for-år)
+- [DÅR](Dashboard---DÅR)
+- [DÅR - År for år](Dashboard---DÅR---År-for-år)
 
 ## Slik får du tilgang til data i dashboardene
 Data vil ikke vises i DÅR dashboard før du har valgt riktig organisation unit. For å få tilgang til data må følgende gjøres:
