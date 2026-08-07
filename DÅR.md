@@ -24,7 +24,7 @@ Nå skal du få opp data i dashboardet.
 - Data for inneværende måned vil bli tilgjengelig fra 1. den påfølgende måneden.
 
 ## Kontaktinformasjon
-Spørsmål om Dødsårsaksregisteret sendes til datatilgang@fhi.no.
+Spørsmål om Dødsårsaksregisteret eller om mer detaljerte data sendes til datatilgang@fhi.no. Som kommunelege kan du få indirekte og direkte identifiserbare opplysninger om dødsårsak i kommunen din ved behov (Dødsårsaksregisterforskriften § 3-3).
 
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](https://github.com/folkehelseinstituttet/FIDA/wiki/Anonymitetsvurderinger) for generelle momenter. For de største kommunene finnes det anonym statistikk i [Dødsårsaksregisterets statistikkbank](https://statistikk.fhi.no/daar/RP3pq8EE-Oc_pNhlckGdhg9eRguqL2IycCX1iBRIymM).
