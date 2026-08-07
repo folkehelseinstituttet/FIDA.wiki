@@ -1,7 +1,7 @@
 **IKKE FERDIG**
 
 # Kilde
-Data kommer fra [Dødsårsaksregisteret](https://www.fhi.no/op/dodsarsaksregisteret/). 
+Data kommer fra [Dødsårsaksregisteret](https://www.fhi.no/op/dodsarsaksregisteret/). Bare dødsfall blant bosatte i Norge er inkludert.
 
 ## Dashboards
 Det finnes to dashbord,
@@ -27,7 +27,9 @@ Nå skal du få opp data i dashboardet.
 Spørsmål om Dødsårsaksregisteret sendes til datatilgang@fhi.no.
 
 ## Anonymitetsvurderinger
- 
+Se [anonymitetsvurderinger](https://github.com/folkehelseinstituttet/FIDA/wiki/Anonymitetsvurderinger) for generelle momenter. For de største kommunene finnes det anonym statistikk i [Dødsårsaksregisterets statistikkbank](https://statistikk.fhi.no/daar/RP3pq8EE-Oc_pNhlckGdhg9eRguqL2IycCX1iBRIymM).
+Det bør være minst 50 dødsfall totalt i en gruppe (per år/kommune/aldersgruppe/kjønn) for at man kan utlevere anonym statistikk over dødsårsakene i gruppen.
+Trenger du hjelp med anonymitetsvurderinger, ta gjerne kontakt med Dødsårsaksregisteret på datatilgang@fhi.no.
 
 ## Oppdateringsfrekvens
 Data oppdateres daglig, men data for inneværende måned vil først bli tilgjengelig fra 1. den påfølgende måneden.
