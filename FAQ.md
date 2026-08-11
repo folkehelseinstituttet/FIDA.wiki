@@ -136,7 +136,7 @@ KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver he
 
 ### Hva er dette 'Teams'
 Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips.
-Les om hvordan du får tilgang på [Forutsetning for bruk](Forutsetning-for-bruk#user-content-forutsetninger-for-deltagelse). 
+Les om hvordan du får tilgang på [Forutsetning for bruk](Forutsetning-for-bruk). 
 ### Bruk av DHIS2
 #### Jeg finner ikke alle dataelementer
 6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Med dette menyvalget er det ikke alltid alle dataelementer dukker opp. Velg 'Data elements' så finner du alle dataelementer som er tilgjengelig. 
