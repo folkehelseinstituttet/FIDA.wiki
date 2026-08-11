@@ -87,7 +87,7 @@ Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i l�
 ![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
 
 
-Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#user-content-Gamle-bydeler-i-Oslo) under
+Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo) under
 
 ### Når er dataene fra?
 Enkleste måte er å se når data er fra er å se på nyeste tidsperiode (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
@@ -136,7 +136,7 @@ KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver he
 
 ### Hva er dette 'Teams'
 Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips.
-Les om hvordan du får tilgang på [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker#user-content-Forutsetninger-for-deltagelse). 
+Les om hvordan du får tilgang på [Forutsetning for bruk](Forutsetning-for-bruk#user-content-forutsetninger-for-deltagelse). 
 ### Bruk av DHIS2
 #### Jeg finner ikke alle dataelementer
 6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Med dette menyvalget er det ikke alltid alle dataelementer dukker opp. Velg 'Data elements' så finner du alle dataelementer som er tilgjengelig. 

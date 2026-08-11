@@ -62,19 +62,19 @@ Relevant for søkeord: Dødsmelding, MSIS-melding, kartløsning
 KoSy er en statistikk-løsning og vi har ikke lagret individ-data der - heller ikke dødsmeldinger/klinikermelding/MSIS-melding o.l.
 At vi ikke har/får individdata gjør det umulig å plotte f.eks sykdomstilfeller basert på gateadresser. 
 
-Det betyr at du må ta kontakt med de som har individdata (se [kontaktinformasjon MSIS](Dataprodukt-MSIS#user-content-Kontaktinformasjon) eller Dødsårsaksregisteret).
+Det betyr at du må ta kontakt med de som har individdata (se [kontaktinformasjon MSIS](Dataprodukt-‐-MSIS#user-content-Kontaktinformasjon) eller Dødsårsaksregisteret).
 
 Det hadde vært teknisk mulig (etter juridiske avklaringer) og laget en 'søknadsprosess' gjennom KoSy-løsningen men det er det ingen planer for enda. 
 
 ### Kart
 Mange ønsker seg kart med oppløsning på sykdomsforekomster innenfor egen kommune. Det vil kunne vise områder med mye smitte.
-Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#user-content-Individdata). Den beste oppløsningen vi greier er bydeler. 
+Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#user-content-individdata). Den beste oppløsningen vi greier er bydeler. 
 
 ### Logge på
 Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker).
 
 ### Resistente mikrober
-MSIS leverer noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-MSIS#user-content-MSIS-Resistente-mikrober).
+MSIS leverer noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-‐-MSIS#user-content-MSIS-Resistente-mikrober).
 
 ### Sykehjem
 Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](Dataprodukt-‐-NOIS).
@@ -118,7 +118,7 @@ Det finnes mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre
 #### Korona
 Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Dashboard Koronaoversikt ](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba) som er dokumentert [her](Dashboard-‐-Koronaoversikt).
 
-Korona vises ofte sammen med  [Influensa beskrevet over](#user-content-Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashboard-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
+Korona vises ofte sammen med  [Influensa beskrevet over](#user-content-influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashboard-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
 
 - [Dashboard SYSVAK - antall koronavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/L62wUbouIvl)
 
@@ -128,7 +128,7 @@ Botulisme, Brucellose, Campylobacteriose, Cryptosporidiose, E. coli-enteritter (
 - [MSIS - Mat/Vann/Dyr](https://fida-kol.fhi.no/dhis-web-dashboard/#/RbqOxo87y3j)
 
 Campylobacteriose, Salmonella og Salmonellose er også tilgjengelig på følgende dashboard:
-- [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#user-content-msis-matvanndyr)). 
+- [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-‐-MSIS](Dataprodukt-‐-MSIS#user-content-msis-matvanndyr)). 
 
 #### Mat Vann Dyr - Vektorbårne sykdommer
 Denguefeber, Lyme borreliose, Malaria, Skogflåttencefalitt (TBE) og Zikafeber-infeksjon er tilgjengelig i følgende dashboard:
