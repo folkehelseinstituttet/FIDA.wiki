@@ -27,7 +27,7 @@ Når du logger på i systemet kommer du rett inn et dashboard - en samling visua
 Mange nye kommuneoverleger ønsker å se nabo-kommunene sine. Ved førstegangspålogging får du bare den kommunen som har gitt deg tilgang, her er en liten beskrivelse av [hvordan gi seg selv tilgang til andre kommuner](Selvbetjening-‐-Se-tall-fra-andre-kommuner).
 
 Vi anbefaler
-- Bli invitert og still spørsmål i [Teams-kanalen](FAQ#hva-er-dette-teams) vår
+- Bli invitert og still spørsmål i [Teams-kanalen](FAQ#user-content-hva-er-dette-teams) vår
 - Søk på sidene [stikkord](Stikkord-for-alt) og [Ofte stilte spørsmål (FAQ)](FAQ)
 
 

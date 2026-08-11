@@ -1,31 +1,31 @@
 ### Innhold
 - [Innhold](#user-content-innhold)
-- [Hva er Kommunens sykdomsoversikt (KoSy)](#hva-er-kommunens-sykdomsoversikt-kosy)
-- [Kan andre enn kommunelegen få tilgang til KoSy](#kan-andre-enn-kommunelegen-få-tilgang-til-kosy)
-- [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
-- [Jeg har fått tilgang av kommunen men får ikke logget på](#jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
-  - [Slette nettleserdata/cache](#slette-nettleserdatacache)
-- [Hvordan kan jeg se andre kommuner enn min egen](#hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
-- [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon](#hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
-- [Hvordan får jeg tilgang på data for landet/fylket](#hvordan-får-jeg-tilgang-på-data-for-landetfylket)
-- [Kan jeg få tilgang til bydeler i min bydel?](#kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
-- [Når er dataene fra?](#når-er-dataene-fra)
-- [Hvordan håndteres kommunesammenslåinger og -oppsplittinger?](#hvordan-håndteres-kommunesammenslåinger-og--oppsplittinger)
-- [Hvordan håndteres Svalbard?](#hvordan-håndteres-svalbard)
-- [Jeg ønsker andre aldersinndelinger](#jeg-ønsker-andre-aldersinndelinger)
-- [Hva er et dataprodukt?](#hva-er-et-dataprodukt)
-- [Andre datakilder](#andre-datakilder)
-  - [Jeg ønsker data om legemiddel-bruk i min kommune (antibiotika, antidepressiva etc)](#jeg-ønsker-data-om-legemiddel-bruk-i-min-kommune-antibiotika-antidepressiva-etc)
-  - [Dødsårsaksregisteret](#dødsårsaksregisteret)
-- [Hva er dette 'Teams'](#hva-er-dette-teams)
-- [Bruk av DHIS2](#bruk-av-dhis2)
-  - [Jeg finner ikke alle dataelementer](#jeg-finner-ikke-alle-dataelementer)
-  - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
-  - [Hvordan sammenlikne aldersgrupper?](#hvordan-sammenlikne-aldersgrupper)
-  - [Jeg mistenker at data ikke er oppdatert. Hvordan kan jeg sjekke?](#jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke)
+- [Hva er Kommunens sykdomsoversikt (KoSy)](#user-content-hva-er-kommunens-sykdomsoversikt-kosy)
+- [Kan andre enn kommunelegen få tilgang til KoSy](#user-content-kan-andre-enn-kommunelegen-få-tilgang-til-kosy)
+- [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#user-content-hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
+- [Jeg har fått tilgang av kommunen men får ikke logget på](#user-content-jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
+  - [Slette nettleserdata/cache](#user-content-slette-nettleserdatacache)
+- [Hvordan kan jeg se andre kommuner enn min egen](#user-content-hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
+- [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon](#user-content-hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
+- [Hvordan får jeg tilgang på data for landet/fylket](#user-content-hvordan-får-jeg-tilgang-på-data-for-landetfylket)
+- [Kan jeg få tilgang til bydeler i min bydel?](#user-content-kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
+- [Når er dataene fra?](#user-content-når-er-dataene-fra)
+- [Hvordan håndteres kommunesammenslåinger og -oppsplittinger?](#user-content-hvordan-håndteres-kommunesammenslåinger-og--oppsplittinger)
+- [Hvordan håndteres Svalbard?](#user-content-hvordan-håndteres-svalbard)
+- [Jeg ønsker andre aldersinndelinger](#user-content-jeg-ønsker-andre-aldersinndelinger)
+- [Hva er et dataprodukt?](#user-content-hva-er-et-dataprodukt)
+- [Andre datakilder](#user-content-andre-datakilder)
+  - [Jeg ønsker data om legemiddel-bruk i min kommune (antibiotika, antidepressiva etc)](#user-content-jeg-ønsker-data-om-legemiddel-bruk-i-min-kommune-antibiotika-antidepressiva-etc)
+  - [Dødsårsaksregisteret](#user-content-dødsårsaksregisteret)
+- [Hva er dette 'Teams'](#user-content-hva-er-dette-teams)
+- [Bruk av DHIS2](#user-content-bruk-av-dhis2)
+  - [Jeg finner ikke alle dataelementer](#user-content-jeg-finner-ikke-alle-dataelementer)
+  - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#user-content-hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
+  - [Hvordan sammenlikne aldersgrupper?](#user-content-hvordan-sammenlikne-aldersgrupper)
+  - [Jeg mistenker at data ikke er oppdatert. Hvordan kan jeg sjekke?](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke)
 - [Bugs](#user-content-bugs)
-  - [Jeg tror det er feil i tallene](#jeg-tror-det-er-feil-i-tallene)
-  - [Når jeg logger på får jeg en fæl feilmelding](#når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
+  - [Jeg tror det er feil i tallene](#user-content-jeg-tror-det-er-feil-i-tallene)
+  - [Når jeg logger på får jeg en fæl feilmelding](#user-content-når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
   - [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo)
 
 ### Hva er Kommunens sykdomsoversikt (KoSy)
@@ -87,10 +87,10 @@ Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i l�
 ![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
 
 
-Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#Gamle-bydeler-i-Oslo) under
+Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#user-content-Gamle-bydeler-i-Oslo) under
 
 ### Når er dataene fra?
-Enkleste måte er å se når data er fra er å se på nyeste tidsperiode (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
+Enkleste måte er å se når data er fra er å se på nyeste tidsperiode (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
 
 DHIS2-tjeneren du bruker laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg 
 grunnet sen rapportering pasientjournal-system/Helfo/laboratoriesystemer.  Se dokumentasjon på dataprodukter for diskusjon om forsinkelser for noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
@@ -136,7 +136,7 @@ KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver he
 
 ### Hva er dette 'Teams'
 Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips.
-Les om hvordan du får tilgang på [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker#Forutsetninger-for-deltagelse). 
+Les om hvordan du får tilgang på [Hvordan blir jeg pilotbruker](Hvordan-blir-jeg-pilotbruker#user-content-Forutsetninger-for-deltagelse). 
 ### Bruk av DHIS2
 #### Jeg finner ikke alle dataelementer
 6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Med dette menyvalget er det ikke alltid alle dataelementer dukker opp. Velg 'Data elements' så finner du alle dataelementer som er tilgjengelig. 
