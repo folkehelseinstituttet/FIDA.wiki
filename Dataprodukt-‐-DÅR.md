@@ -6,7 +6,7 @@ Data kommer fra [Dødsårsaksregisteret](https://www.fhi.no/op/dodsarsaksregiste
 ## Dashboards
 Det finnes to dashbord,
 - [DÅR](Dashboard---DÅR) - Antall dødsfall siste 12 måneder fordelt etter dødsårsaksgrupper og årlige rusdødsfall siste 10 år.
-- [DÅR - År for år](Dashboard---DÅR---År-for-år) - Antall dødsfall per måned for ti siste år fordelt for ulike dødsårsaksgrupper.
+- [DÅR - År for år](Dashboard---DÅR---År-for-år) - Antall dødsfall per måned for ti siste år for ulike dødsårsaksgrupper.
 
 ## Slik får du tilgang til data i dashboardene
 Data vil ikke vises i DÅR dashboard før du har valgt riktig organisation unit. For å få tilgang til data må følgende gjøres:
