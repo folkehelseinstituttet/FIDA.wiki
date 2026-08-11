@@ -41,7 +41,7 @@ Hjelp oss å vedlikeholde både lenker og stikkord i [Teamskanalen](https://team
 - [Generelt om aldersinndelinger](Befolkningstall) (som er ulike i ulike grafer)
 
 ### Antibiotika
-Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](NOIS).
+Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](Dataprodukt-‐-NOIS).
 
 
 ### Forsinkelser i data
@@ -52,7 +52,7 @@ Dersom du lurer på om f.eks helsesykepleiere kan få tilgang, se [FAQ](FAQ#kan-
 Dersom du lurer på data OM helsepersonell:
 
 Vi har lite informasjon om helsepersonell, men har noe om vaksiner
-- [Dashboard SYSVAK - Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se også [dokumentasjonssiden](Dataprodukt-Vaksinasjoner-(SYSVAK)). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
+- [Dashboard SYSVAK - Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se også [dokumentasjonssiden](Dataprodukt-‐-Vaksinasjoner-(SYSVAK)). Vær klar over at de som vaksinerer ikke alltid setter årsak-variabelen som trengs for å si om det er helsepersonell som vaksineres og at tallene derfor er underestimert. 
 - [Dashboard SYSVAK - antall influensavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/q7LoUYrayE1)
 - [Dashboard SYSVAK - antall koronavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/L62wUbouIvl)
 
@@ -62,7 +62,7 @@ Relevant for søkeord: Dødsmelding, MSIS-melding, kartløsning
 KoSy er en statistikk-løsning og vi har ikke lagret individ-data der - heller ikke dødsmeldinger/klinikermelding/MSIS-melding o.l.
 At vi ikke har/får individdata gjør det umulig å plotte f.eks sykdomstilfeller basert på gateadresser. 
 
-Det betyr at du må ta kontakt med de som har individdata (se [kontaktinformasjon MSIS](Dataprodukt-MSIS#Kontaktinformasjon) eller Dødsårsaksregisteret).
+Det betyr at du må ta kontakt med de som har individdata (se [kontaktinformasjon MSIS](Dataprodukt-‐-MSIS#Kontaktinformasjon) eller Dødsårsaksregisteret).
 
 Det hadde vært teknisk mulig (etter juridiske avklaringer) og laget en 'søknadsprosess' gjennom KoSy-løsningen men det er det ingen planer for enda. 
 
@@ -74,16 +74,16 @@ Dette er ikke KoSy i stand til å levere fordi vi ikke har [individ-data](#Indiv
 Du må identifisere deg ved pålogging en gang om dagen. Dette er beskrevet på siden [Velkommen ny bruker](Velkommen-ny-bruker).
 
 ### Resistente mikrober
-MSIS leverer noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-MSIS#MSIS-Resistente-mikrober).
+MSIS leverer noen slike. Se [MRSA og MSIS-Clostridioides difficile](Dataprodukt-‐-MSIS#MSIS-Resistente-mikrober).
 
 ### Sykehjem
-Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](NOIS).
+Vi har data fra [Norsk overvåkingssystem for antibiotikabruk og helsetjenesteassosierte infeksjoner (NOIS)](Dataprodukt-‐-NOIS).
 
 
 ### Vaksiner
 Vi har noen dashboards som viser hvilke preparater (vaksiner) som er i bruk. Pr Januar 2025 er det bare tall for Influensa og Korona som er publisert. Se 
 
-- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se også [dokumentasjonssiden](Dataprodukt-Vaksinasjoner-(SYSVAK)).
+- [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Se også [dokumentasjonssiden](Dataprodukt-‐-Vaksinasjoner-(SYSVAK)).
 - [Dashboard SYSVAK - antall influensavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/q7LoUYrayE1)
 - [Dashboard SYSVAK - antall koronavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/L62wUbouIvl)
 
@@ -97,28 +97,28 @@ For labotarieresultater har vi følgende agens av gastroenterittvirus: Adenoviru
 - [Dashboard MSIS Labdatabasen - Gastroenterittvirus](https://fida-kol.fhi.no/dhis-web-dashboard/#/h4vduBp8Cq7) er lite egnet for kommunesammenlikninger. 
 
 For legekonsultasjoner har vi gastroenteritt (ICPC-2 kodene D11, D70 og D73) i følgende visualisering:
-- [Dashboard NorSySS](https://fida-kol.fhi.no/dhis-web-data-visualizer/#/kdo19xiNgEL).
+- [Dashboard NorSySS](https://fida-kol.fhi.no/dhis-web-dashboard/#/kdo19xiNgEL).
 
 ### Luftveisinfeksjoner
 Se underpunkter for sykdommer som er mer spesifikt dokumentert. For labotarieresultater agens Adenovirus,
 Bordetella pertussis (kikhoste), Chlamydia pneumoniae, Influensavirus, Metapneumovirus, Mycoplasma pneumoniae, Parainfluensavirus, Rhinovirus, RS-virus, SARS-CoV-2 finnes et eget dashboard egnet for kommunesammenlikning men kun med data fra MSIS Labdatabasen.
-- [Dashboard MSIS Labdatabasen - Kommunesammenlikning av luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-data-visualizer/#/hVHkFqd5f7z)
+- [Dashboard MSIS Labdatabasen - Kommunesammenlikning av luftveisinfeksjoner](https://fida-kol.fhi.no/dhis-web-dashboard/#/hVHkFqd5f7z)
 
 Fra MSIS finnes antall tilfeller av kikhoste og COVID19, mens fra NorSySS får vi andel legekonsultasjoner for influensa, COVID19, streptokokkhals og lungebetennelse (pneumoni).
 
 #### Influensa
 Det finnes mange dashboard som er tilpasset ulikt bruk. Her er lenker til videre dokumentasjon og i noen tilfeller selve dashboardet. Mange av disse inneholder også data om Korona.
 
-- [Dokumentasjon for Dashboard Influensaoversikt](Dashboard-Influensaoversikt) - Lite egnet for kommunesammenlikning, men se også under.
-- [Dashboard Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) - se mer dokumentasjon på [Dokumentasjon for Dashbord Influensa kommunesammenlikning](Dashbord-Influensa-kommunesammenlikning).
-- Vaksiner satt finnes i [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Inneholder også underestimerte tall på vaksinerte helsepersonell. Se også [dokumentasjonssiden](Dashbord-‐-SYSVAK-‐--Influensa‐-og-koronavaksinasjon-sesongen-2024-2025).
-- [Dashboard Influensa konsultasjoner terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) - se mer dokumentasjon på [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-Influensa-per-aldersgruppe-mot-terskelverdier).
+- [Dokumentasjon for Dashboard Influensaoversikt](Dashboard-‐-Influensaoversikt) - Lite egnet for kommunesammenlikning, men se også under.
+- [Dashboard Influensa kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) - se mer dokumentasjon på [Dokumentasjon for Dashbord Influensa kommunesammenlikning](Dashboard-‐-Influensa-kommunesammenlikning).
+- Vaksiner satt finnes i [Dashboard Influensa- og koronavaksinasjon sesongen 2024/2025](https://fida-kol.fhi.no/dhis-web-dashboard/#/CGmA2uvOF8A). Inneholder også underestimerte tall på vaksinerte helsepersonell. Se også [dokumentasjonssiden](Dashboard-‐-SYSVAK-‐-Influensa‐-og-koronavaksinasjon).
+- [Dashboard Influensa konsultasjoner terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) - se mer dokumentasjon på [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Influensa-per-aldersgruppe-mot-terskelverdier).
 - [Dashboard SYSVAK - antall influensavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/q7LoUYrayE1)
 
 #### Korona
-Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Dashboard Koronaoversikt ](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba) som er dokumentert [her](Dashboard-Koronaoversikt).
+Korona/Covid/SARS-CoV-2 finnes i et eget dashboard [Dashboard Koronaoversikt ](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba) som er dokumentert [her](Dashboard-‐-Koronaoversikt).
 
-Korona vises ofte sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashbord-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
+Korona vises ofte sammen med  [Influensa beskrevet over](#Influensa) og på oversikt over [MSIS Labdatabasen - Luftveisinfeksjoner](Dashboard-‐-MSIS-lab-DB-‐-Luftveisinfeksjoner)
 
 - [Dashboard SYSVAK - antall koronavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/dhis-web-dashboard/#/L62wUbouIvl)
 
@@ -128,7 +128,7 @@ Botulisme, Brucellose, Campylobacteriose, Cryptosporidiose, E. coli-enteritter (
 - [MSIS - Mat/Vann/Dyr](https://fida-kol.fhi.no/dhis-web-dashboard/#/RbqOxo87y3j)
 
 Campylobacteriose, Salmonella og Salmonellose er også tilgjengelig på følgende dashboard:
-- [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-MSIS#msis-matvanndyr)). 
+- [MSIS Dashboard](https://fida-kol.fhi.no/dhis-web-dashboard/#/zb09BxGXn7t). Du må bla ned til avsnittet Mat/Vann/Dyr (Stammer fra [Dataprodukt-MSIS](Dataprodukt-‐-MSIS#msis-matvanndyr)). 
 
 #### Mat Vann Dyr - Vektorbårne sykdommer
 Denguefeber, Lyme borreliose, Malaria, Skogflåttencefalitt (TBE) og Zikafeber-infeksjon er tilgjengelig i følgende dashboard:

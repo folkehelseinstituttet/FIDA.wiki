@@ -22,7 +22,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter.
 # Datagrunnlag
 Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert. For Oslo kommune vil de fleste være knyttet til behandlende bydel, og ikke geografisk bydel.
 
-Testaktivitet viser antall tester utført, og en pasient kan ha tatt flere tester. Testaktivitet vil derfor ikke sammenfalle med «antall tilfeller» fra [MSIS-register](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS). For eksempel vil Covid-19-tilfeller ikke være antall positive prøver. 'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
+Testaktivitet viser antall tester utført, og en pasient kan ha tatt flere tester. Testaktivitet vil derfor ikke sammenfalle med «antall tilfeller» fra [MSIS-register](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-‐-MSIS). For eksempel vil Covid-19-tilfeller ikke være antall positive prøver. 'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
 
 ## Variabler
 Testaktivitet for luftveisagens

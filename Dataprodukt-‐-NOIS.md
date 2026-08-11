@@ -3,8 +3,8 @@ Data kommer fra de obligatoriske punktprevalensundersøkelsene i sykehjem i [Nor
 
 ## Dashboards
 Det finnes to dashbord, ett per kommune og ett per institusjon
-- [NOIS institusjon – resultater per institusjon](Dashboard-NOIS-institusjon-–-resultater-per-institusjon)
-- [NOIS kommune – oppsummerte resultater per kommune](Dashboard-NOIS--kommune-–-oppsummerte-resultater-per-kommune)
+- [NOIS institusjon – resultater per institusjon](Dashboard-‐-NOIS-institusjon-‐-resultater-per-institusjon)
+- [NOIS kommune – oppsummerte resultater per kommune](Dashboard-‐-NOIS-kommune-‐-oppsummerte-resultater-per-kommune)
 
 ## Kontaktinformasjon
 Spørsmål om punktprevalensundersøkelsene i NOIS sendes til [prevalens@fhi.no](mailto:prevalens@fhi.no). Søknader om data og aggregert statistikk sendes til [Helsedataservice](https://helsedata.no/).

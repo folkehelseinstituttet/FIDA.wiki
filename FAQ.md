@@ -47,7 +47,7 @@ Juridisk og teknisk behandler vi KoSy som at den inneholder sensitive, indirekte
 
 ### Jeg har fått tilgang av kommunen men får ikke logget på
 1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen ikke har gjort sin del 
-2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Brukervilkår) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
+2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Forutsetning-for-bruk) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
 
 _Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging!_
 
