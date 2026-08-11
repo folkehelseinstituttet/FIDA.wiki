@@ -2,7 +2,7 @@
 [MSIS-Labdatabasen](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) inneholder prøvesvar fra landets mikrobiologiske laboratorier.
 Statistikk fra databasen viser testaktivitet i form av antall positive og negative prøvesvar, samt positivitetsrate som en trend, fordelt på geografi og prøveuke og -år. 
 
-Data i statistikkene oppdateres daglig, men det kan være litt forsinkelse fra laboratoriene som utfører testene til de blir rapportert til MSIS Labdatabasen. Se avsnittet [Oppdatering](#Oppdatering) under.
+Data i statistikkene oppdateres daglig, men det kan være litt forsinkelse fra laboratoriene som utfører testene til de blir rapportert til MSIS Labdatabasen. Se avsnittet [Oppdatering](#user-content-oppdatering) under.
 
 Merk at det i MSIS labdatabasen telles prøver og ikke personer - i motsetning til f.eks på data fra MSIS der det er personer som telles. (En person kan ha tatt mange prøver)
 
@@ -22,7 +22,7 @@ Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter.
 # Datagrunnlag
 Generelt: All geografisk informasjon baserer seg på bosted registrert i folkeregistrert. For Oslo kommune vil de fleste være knyttet til behandlende bydel, og ikke geografisk bydel.
 
-Testaktivitet viser antall tester utført, og en pasient kan ha tatt flere tester. Testaktivitet vil derfor ikke sammenfalle med «antall tilfeller» fra [MSIS-register](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-MSIS). For eksempel vil Covid-19-tilfeller ikke være antall positive prøver. 'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
+Testaktivitet viser antall tester utført, og en pasient kan ha tatt flere tester. Testaktivitet vil derfor ikke sammenfalle med «antall tilfeller» fra [MSIS-register](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-‐-MSIS). For eksempel vil Covid-19-tilfeller ikke være antall positive prøver. 'Tilfellet' registreres ved første positive prøvesvar. Dersom pasienten får flere positive prøver innenfor 60 dager vil disse ikke bli registrert som nye tilfeller.
 
 ## Variabler
 Testaktivitet for luftveisagens

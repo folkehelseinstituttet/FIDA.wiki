@@ -1,1 +1,1 @@
-Dashboardet inneholder data fra [laboratorietester](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-LabDatabasen-Gastro) for agens Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus.
+Dashboardet inneholder data fra [laboratorietester](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-‐-LabDatabasen-Gastro) for agens Adenovirus, Astrovirus, Norovirus, Rotavirus, Sapovirus.
