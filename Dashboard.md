@@ -10,7 +10,7 @@ Man kan ha tilgang på flere kommuner (eller [gi seg selv det](Selvbetjening-‐
 |-------------|-------------|
 | [Influensa Kommunesammenlikning](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Influensa-kommunesammenlikning) | [Influensa - Kommunesammenlikning](https://fida-kol.fhi.no/dhis-web-dashboard/#/CZYMYskQggf) |
 | [Influensa per aldersgruppe mot terskelverdier](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Influensa-per-aldersgruppe-mot-terskelverdier) | [Influensa per aldersgruppe mot terskelverdier](https://fida-kol.fhi.no/dhis-web-dashboard/#/h8w2zUYh0pq) |
-| [Influensaoversikt](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Influensaoversikt)| [Influensaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC) |
+| [Influensaoversikt](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Influensaoversikt)| [Influensaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/wyjh2e1MKMH) |
 | [Koronaoversikt](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Koronaoversikt) | [Koronaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba) |
 | [Luftveisstatus](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashboard-‐-Luftveisstatus) | [Luftveisstatus](https://fida-kol.fhi.no/dhis-web-dashboard/#/xsulFt7ZV4Q) |
 | [MSIS - Kommunesammenlikning](https://github.com/folkehelseinstituttet/FIDA/wiki/Dashbord-%E2%80%90-MSIS-%E2%80%90-Kommunesammenlikning) | [MSIS - Kommunesammenlikning](https://fida-kol.fhi.no/apps/dashboard#/KiAOjHQIWs5) |

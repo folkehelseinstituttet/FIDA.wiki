@@ -1,4 +1,4 @@
-Dokumentasjon av dashboardet [Influensaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/wtivPXtmnqC)
+Dokumentasjon av dashboardet [Influensaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/wyjh2e1MKMH)
 
 Dersom man fører musepeker over grafer/stolper vil det komme fram informasjon om hvor data stammer fra.
 Dashboardet inneholder data fra [laboratorietester](Dataprodukt-‐-LabDatabasen-Luftvei), [legekonsultasjoner](Dataprodukt-‐-NorSySS-‐-Legekonsultasjoner-for-utvalgte-sykdommer) og [vaksinasjoner](Dataprodukt-‐-Vaksinasjoner-(SYSVAK)). 
