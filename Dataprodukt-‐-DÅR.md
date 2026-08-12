@@ -25,7 +25,7 @@ Nå skal du få opp data i dashboardet.
 
 ## Upubliserte data
 Den offisielle statistikken til Dødsårsaksregisteret publiseres i april (foreløpige tall) og oktober (endelige tall). I [retningslinjene for europeisk statistikk](https://www.ssb.no/omssb/kvalitet-i-offisiell-statistikk/retningslinjer-for-europeisk-statistikk) blir det stilt krav til at alle får tilgang til data samtidig. Data i KoSy er unntatt dette, men du skal ikke videreformidle data fra upubliserte årganger.
-Statistikk fra Dødsårsaksregisteret publiseres ikke fortløpende, fordi vi er avhengig at vi har fått inn og kodet dødsmeldinger, obduksjonsrapporter og svar på tilleggsmeldinger for å få god nok kvalitet på dødsårsakene. Særlig for dødsfall av ytre årsaker er det viktig med informasjon fra obduksjonsrapporter. Det kan ta veldig lang tid fra dødsfallet til obduksjonsrapporten er ferdig utarbeidet, innsendt og tolket. I noen tilfeller kan dette ta over 12 måneder.
+Statistikk fra Dødsårsaksregisteret publiseres ikke offentlig fortløpende, fordi vi er avhengig at vi har fått inn og kodet dødsmeldinger, obduksjonsrapporter og svar på tilleggsmeldinger for å få god nok kvalitet på dødsårsakene. Særlig for dødsfall av ytre årsaker er det viktig med informasjon fra obduksjonsrapporter. Det kan ta veldig lang tid fra dødsfallet til obduksjonsrapporten er ferdig utarbeidet, innsendt og tolket. I noen tilfeller kan dette ta over 12 måneder.
 Du kan lese om foreløpige tall i Dødsårsaksregisteret [her](https://www.fhi.no/op/dodsarsaksregisteret/om-forelopige-tall-i-dodsarsaksregisteret/).
 
 ## Kontaktinformasjon
