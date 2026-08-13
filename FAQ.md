@@ -127,7 +127,9 @@ Her er noen lenker vi håper kan være nyttige:
    - [Antibiotikarapport](https://www.fhi.no/nyheter/2024/na-kan-leger-fa-en-oversikt-over-egne-forskrivninger-av-antibiotika/) - Dette er beregnet på hva du som lege har skrevet ut, ikke på statistikk i kommunen. Tilgang krever pålogging gjennom [Tjenesteportalen for helseaktører](https://internett-portal.helsedirektoratet.no/)
 
 ### Hvordan kan vi kontakte dere?
-Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips. Etter at kommuneoverlege har logget inn i KoSy for første gang, vil den få en invitasjon til dette Teams-rommet på mail.
+Dersom du har spørsmål eller andre henvendelser til oss, kan du ta kontakt på [kosy@fhi.no](mailto:kosy@fhi.no).
+
+I tillegg bruker vi Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips. Etter at en kommuneoverlege har logget inn i KoSy for første gang, vil den få en invitasjon til dette Teams-rommet på mail.
 Dersom du ikke har fått dette, ta kontakt med oss på [kosy@fhi.no](mailto:kosy@fhi.no).
 
 ### Bruk av DHIS2
