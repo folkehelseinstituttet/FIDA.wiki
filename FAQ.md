@@ -16,8 +16,7 @@
 - [Hva er et dataprodukt?](#user-content-hva-er-et-dataprodukt)
 - [Andre datakilder](#user-content-andre-datakilder)
   - [Jeg ønsker data om legemiddel-bruk i min kommune (antibiotika, antidepressiva etc)](#user-content-jeg-ønsker-data-om-legemiddel-bruk-i-min-kommune-antibiotika-antidepressiva-etc)
-  - [Dødsårsaksregisteret](#user-content-dødsårsaksregisteret)
-- [Hva er dette 'Teams'?](#user-content-hva-er-dette-teams)
+- [Hvordan kan vi kontakte dere?](#user-content-hvordan-kan-vi-kontakte-dere)
 - [Bruk av DHIS2](#user-content-bruk-av-dhis2)
   - [Jeg finner ikke alle dataelementer](#user-content-jeg-finner-ikke-alle-dataelementer)
   - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#user-content-hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
@@ -88,16 +87,16 @@ Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i l�
 Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo) under.
 
 ### Når er dataene fra?
-Den enkleste måten å se når data er fra, er å se på nyeste tidsperiode i visualiseringen (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
+Den enkleste måten å se når data er fra, er å se på nyeste tidsperiode i visualiseringen. Denne kan noen ganger bli komprimert bort av DHIS2, se hva du bør gjøre da [her](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under).
 
-DHIS2-tjenesten du bruker, laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg grunnet sen rapportering av pasientjournal-system/Helfo/laboratoriesystemer. Se dokumentasjon på dataprodukter for diskusjon om forsinkelser. For noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
+DHIS2-tjenesten du bruker, laster data til de ulike [dataproduktene](Dataprodukt) på ulike tidspunkter. Dataproduktene har selv forsinkelser hos seg grunnet sen rapportering av pasientjournal-system/Helfo/laboratoriesystemer. Se dokumentasjon på dataprodukter for diskusjon om forsinkelser. For noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
 
 Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk finnes i statistikkene.
 
 ### Hvordan håndteres kommunesammenslåinger og -oppsplittinger?
-I utgangspunkter skal kommunene i Kommunens Sykdomsoversikt reflektere nåværende kommuneinndeling, også for historiske år. I tilfeller der kommuner har blitt sammenslått, vil de historiske dataene være den aggregerte verdien for de daværende kommunene. For eksempel, vil antallet tilfeller av influensa som blir oppgitt for Stavanger i 2019, være summen av influensatilfeller som ble registrert i de historiske kommunene Stavanger, Finnøy og Rennesøy. 
+I utgangspunktet skal kommunene i Kommunens Sykdomsoversikt reflektere nåværende kommuneinndeling, også for historiske år. I tilfeller der kommuner har blitt sammenslått, vil de historiske dataene være den aggregerte verdien for de daværende kommunene. For eksempel, vil antallet tilfeller av influensa som blir oppgitt for Stavanger i 2019, være summen av influensatilfeller som ble registrert i de historiske kommunene Stavanger, Finnøy og Rennesøy. 
 
-Kommuneoppsplitting kan ikke håndteres på samme måte siden det ikke er klart hvilken av dagens kommuner de historiske dataen skulle blitt assosiert med. Dette vil som regel håndteres ved at de historiske kommunene vil være tilgjengelige i Kommunens Sykdomsoversikt, og at tallene som ble registrert i perioden kommuenen eksisterte blir assosiert med den kommunen. For eksempel, vil Ålesund (1507) fortsatt ha alle data som ble registrert i perioden 2020 til og med 2023, mens data for 2024 til dags dato vil være assosiert med Ålesund (1508) og Haram (1580). **OBS! Noen kilder vil ha annen logikk for dette.** Se dataproduktsidene om du er i tvil.
+Kommuneoppsplitting kan ikke håndteres på samme måte siden det ikke er klart hvilken av dagens kommuner de historiske dataene skulle blitt assosiert med. Dette vil som regel håndteres ved at de historiske kommunene vil være tilgjengelige i Kommunens Sykdomsoversikt, og at tallene som ble registrert i perioden kommunene eksisterte blir assosiert med den kommunen. For eksempel, vil Ålesund (1507) fortsatt ha alle data som ble registrert i perioden 2020 til og med 2023, mens data for 2024 til dags dato vil være assosiert med Ålesund (1508) og Haram (1580). **OBS! Noen kilder vil ha annen logikk for dette.** Se dataproduktsidene om du er i tvil.
 
 Kilde for kommuneendringer er [SSB](https://www.ssb.no/klass/klassifikasjoner/131/koder).
 
@@ -105,8 +104,8 @@ Kilde for kommuneendringer er [SSB](https://www.ssb.no/klass/klassifikasjoner/13
 Den generelle regelen er at data for Svalbard skal registreres på kommune 2100 - Svalbard. Det varierer dog hvorvidt registrene har informasjon om hendelser som skjedde på Svalbard. Det vil derfor variere fra kilde til kilde hvorvidt data for Svalbard rapporteres på kommune 2100 - Svalbard eller 9999 - Uoppgitt.
 
 ### Jeg ønsker andre aldersinndelinger
-Det er forståelig, intervallene er av forskjellig lengde og varierer også fra statistikk til statistikk. Dessverre er det ingenting du kan gjøre for å endre intervallene. Og sannsynligvis vil ikke vi endre de heller.
-Vi er veldig klar over at det gjør det vanskelig å lage grafer som sammenligner sykdommer med mindre aldersinndelingene er like.
+Det er forståelig, intervallene er av forskjellig lengde og varierer også fra statistikk til statistikk. Dessverre er det ingenting du kan gjøre for å endre intervallene.
+Vi er veldig klar over at det gjør det vanskelig å lage grafer som sammenlikner sykdommer med mindre aldersinndelingene er like.
 
 Det er mange grunner til dette:
 - Ulike sykdommer har egenskaper som gjør at f.eks intervallet 'barn' må granuleres forskjellig. Tenk barnesykdommer vs kreft.
@@ -114,11 +113,11 @@ Det er mange grunner til dette:
 - Det er teoretisk mulig å la deg få bestemme/tilpasse aldersgrupper selv, men det skaper noen tekniske problemer vi ikke kan prioritere. 
 
 ### Hva er et dataprodukt?
-Se egen side om [dataprodukter](Dataprodukt)
+Se egen side om [dataprodukter](Dataprodukt).
 
 ### Andre datakilder
 
-#### Jeg ønsker data om legemiddel-bruk i min kommune (antibiotika, antidepressiva etc)
+#### Jeg ønsker data om legemiddelbruk i min kommune (antibiotika, antidepressiva etc)
 Det kan vi dessverre ikke tilby enda, her er det både utfordringer både i det juridiske, det logistiske og det datatekniske.
 Her er noen lenker vi håper kan være nyttige:
 - [Portal for legemiddelstatistikk](https://www.fhi.no/he/legemiddelbruk/)
@@ -127,13 +126,10 @@ Her er noen lenker vi håper kan være nyttige:
    - Statistikk [Antibiotika-bruk](https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/legemidler)
    - [Antibiotikarapport](https://www.fhi.no/nyheter/2024/na-kan-leger-fa-en-oversikt-over-egne-forskrivninger-av-antibiotika/) - Dette er beregnet på hva du som lege har skrevet ut, ikke på statistikk i kommunen. Tilgang krever pålogging gjennom [Tjenesteportalen for helseaktører](https://internett-portal.helsedirektoratet.no/)
 
-#### Dødsårsaksregisteret
-KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare - Mye av det vi gjør skjer under hjemmel av smittevernloven mens dødsårsaksregisteret har sin egen hjemmel. 
+### Hvordan kan vi kontakte dere?
+Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips. Etter at kommuneoverlege har logget inn i KoSy for første gang, vil den få en invitasjon til dette Teams-rommet på mail.
+Dersom du ikke har fått dette, ta kontakt med oss på [kosy@fhi.no](mailto:kosy@fhi.no).
 
-
-### Hva er dette 'Teams'?
-Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips.
-Les om hvordan du får tilgang på [Forutsetning for bruk](Forutsetning-for-bruk). 
 ### Bruk av DHIS2
 #### Jeg finner ikke alle dataelementer
 6.11.24 Når man skal plukke dataelementer står Datatypes dropdownen på 'All types'. Med dette menyvalget er det ikke alltid alle dataelementer dukker opp. Velg 'Data elements' så finner du alle dataelementer som er tilgjengelig. 
