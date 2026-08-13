@@ -1,13 +1,13 @@
 ### Innhold
-- [Innhold](#user-content-innhold)
-- [Hva er Kommunens sykdomsoversikt (KoSy)](#user-content-hva-er-kommunens-sykdomsoversikt-kosy)
-- [Kan andre enn kommunelegen få tilgang til KoSy](#user-content-kan-andre-enn-kommunelegen-få-tilgang-til-kosy)
-- [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på](#user-content-hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
+*`NB!` Du må dobbeltrykke på linkene for at du skal komme til riktig sted på siden.*
+- [Hva er Kommunens sykdomsoversikt (KoSy)?](#user-content-hva-er-kommunens-sykdomsoversikt-kosy)
+- [Kan andre enn kommunelegen få tilgang til KoSy?](#user-content-kan-andre-enn-kommunelegen-få-tilgang-til-kosy)
+- [Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på?](#user-content-hvordan-får-jeg-tilgang-på-dataene-for-kommunen-min-og-hvordan-logger-jeg-på)
 - [Jeg har fått tilgang av kommunen men får ikke logget på](#user-content-jeg-har-fått-tilgang-av-kommunen-men-får-ikke-logget-på)
   - [Slette nettleserdata/cache](#user-content-slette-nettleserdatacache)
-- [Hvordan kan jeg se andre kommuner enn min egen](#user-content-hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
-- [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon](#user-content-hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
-- [Hvordan får jeg tilgang på data for landet/fylket](#user-content-hvordan-får-jeg-tilgang-på-data-for-landetfylket)
+- [Hvordan kan jeg se andre kommuner enn min egen?](#user-content-hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
+- [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon?](#user-content-hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
+- [Hvordan får jeg tilgang på data for landet/fylket?](#user-content-hvordan-får-jeg-tilgang-på-data-for-landetfylket)
 - [Kan jeg få tilgang til bydeler i min bydel?](#user-content-kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
 - [Når er dataene fra?](#user-content-når-er-dataene-fra)
 - [Hvordan håndteres kommunesammenslåinger og -oppsplittinger?](#user-content-hvordan-håndteres-kommunesammenslåinger-og--oppsplittinger)
@@ -17,7 +17,7 @@
 - [Andre datakilder](#user-content-andre-datakilder)
   - [Jeg ønsker data om legemiddel-bruk i min kommune (antibiotika, antidepressiva etc)](#user-content-jeg-ønsker-data-om-legemiddel-bruk-i-min-kommune-antibiotika-antidepressiva-etc)
   - [Dødsårsaksregisteret](#user-content-dødsårsaksregisteret)
-- [Hva er dette 'Teams'](#user-content-hva-er-dette-teams)
+- [Hva er dette 'Teams'?](#user-content-hva-er-dette-teams)
 - [Bruk av DHIS2](#user-content-bruk-av-dhis2)
   - [Jeg finner ikke alle dataelementer](#user-content-jeg-finner-ikke-alle-dataelementer)
   - [Hvordan filtrerer jeg et dashbord på f.eks. aldersgruppe?](#user-content-hvordan-filtrerer-jeg-et-dashbord-på-feks-aldersgruppe)
@@ -28,25 +28,24 @@
   - [Når jeg logger på får jeg en fæl feilmelding](#user-content-når-jeg-logger-på-får-jeg-en-fæl-feilmelding)
   - [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo)
 
-### Hva er Kommunens sykdomsoversikt (KoSy)
-Se [FHIs offisielle sider om KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/). Dette nettstedet og FAQ har informasjon for 'eksperter'.
+### Hva er Kommunens sykdomsoversikt (KoSy)?
+Se [FHIs offisielle sider om KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/). Denne dokumentasjonssiden (wiki) og FAQ har noe mer avansert informasjon.
 
-### Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på
+### Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på?
 Se beskrivelse på https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/
 
-### Kan andre enn kommunelegen få tilgang til KoSy
-Vi blir ofte spurt om f.eks helsesykepleiere som følger opp vaksinering kan få tilgang. Det korte svaret (pr 9.7.26) er Nei. Det lange svaret: 
+### Kan andre enn kommunelegen få tilgang til KoSy?
+Vi blir ofte spurt om f.eks helsesykepleiere som følger opp vaksinering kan få tilgang. Det korte svaret (pr 09.07.26) er nei. Det lange svaret: 
 
-Det er to hovedutfordringer med å gi helsesykepleiere tilgang (selv om det diskuteres)
-1. Juridisk: KoSy er primært basert på de pliktene og hjemlene som akkurat kommunelegene har. Vaksinasjon er bare et av bruksområdene til KoSy og vi må da gjøre noe med rettighetene/rollene til helsesykepleiere, samt endre DPIA (personvernskonsekvensene)
-1. Logistisk: Vi har basert KoSy løsningen på at kommunen tar på seg ansvaret for å sørge for at riktige kommuneleger får tilgang – det har kommunen god oversikt over. Helsesykepleiere er det mange fler av og de bytter rolle mye oftere.
+Det er to hovedutfordringer med å gi helsesykepleiere tilgang (selv om det diskuteres):
+1. Juridisk: KoSy er primært basert på de pliktene og hjemlene som akkurat kommunelegene har. Vaksinasjon er bare et av bruksområdene til KoSy og vi må da gjøre noe med rettighetene/rollene til helsesykepleiere, samt endre DPIA (personvernskonsekvensene).
+1. Logistisk: Vi har basert KoSy-løsningen på at kommunen tar på seg ansvaret for å sørge for at riktige kommuneleger får tilgang – det har kommunen god oversikt over. Helsesykepleiere er det mange fler av og de bytter rolle mye oftere.
 
 Juridisk og teknisk behandler vi KoSy som at den inneholder sensitive, indirekte identifiserbare personopplysninger. Derfor er vi ekstra forsiktige og går varsomt fram. På sikt håper vi at informasjonen i KoSy kommer til å bli tilgjengelig for fler.
 
 
-
 ### Jeg har fått tilgang av kommunen men får ikke logget på
-1. Dersom du ikke får opp brukervilkår, så tyder det på at kommunen ikke har gjort sin del 
+1. Dersom du ikke får opp brukervilkår ved innlogging, så tyder det på at kommunen ikke har gjort sin del. Se trinn 1 og trinn 2 [her](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/).
 2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Forutsetning-for-bruk) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
 
 _Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging!_
