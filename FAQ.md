@@ -57,12 +57,12 @@ Klikk [her for et bilde](https://github.com/user-attachments/assets/7ce44ff9-0c3
 
 Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder mange nettlesere - pass gjerne på at du bare tar siste døgn ...
 
-### Hvordan kan jeg se andre kommuner enn min egen
+### Hvordan kan jeg se andre kommuner enn min egen?
 Se avsnittet "Hvordan kan jeg gi meg selv tilgang til andre kommuner" på [FHI sin KoSy nettside](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/). 
 
 Om ikke det holder er det enda mer informasjon/eksempler på [denne siden](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
 
-### Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon
+### Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon?
 Det raskeste (men ikke beste, se under) er å gi deg selv tilgang ved hjelp av [selvbetjenings-funksjonaliteten](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Dette vil være midlertidig og du må da begrunne hvorfor du har bedt om denne tilgangen (stedfortreder/venter på tilgang fra kommunen). Egentlig bruker du en kommuneleges lovhjemmel til å se andre kommuner.
 
 Det ryddigst og riktigst er at hver av kommunene gir deg tilgang på samme måte som du fikk tilgang til den første kommunen (altså at du må gjennom flere KS FIKS administratorer). 
@@ -71,7 +71,7 @@ En sideefekt du må være klar over da, er at alle dashboards default vil vise d
 Dersom du som stedfortreder blir gitt tilgang av kommunen, er det viktig at du minner kommunen på at de må fjerne tilgangen når stedfortreder-perioden er over. Når den du er stedfortreder for har et lengre fravær, skal kommunen fjerne de tilgangene som ikke lenger trengs. 
 
 
-### Hvordan får jeg tilgang på data for landet/fylket
+### Hvordan får jeg tilgang på data for landet/fylket?
 Det er mulig å se data for landet i et dashbord ved å trykke på filter -> organisation unit, og deretter fjerne avhukingen på __User organisation unit__ og huke av på __Nasjonalt sammenlikningsgrunnlag__. Du får da se landet (og kanskje i en fremtidig versjon fylker) ****i stedet**** for kommunen. Dersom du ikke fjerner __User organisation unit__ vil du feilaktig få tall for landet summert med kommunene du har valgt. 
 
 Dersom man er i et __dashbord for kommunesammenlikning__ trenger/bør man ikke å fjerne avhukingen for "User organisation unit", og vil da få se egen kommune opp mot nasjonale tall. Noen ganger vil sammenligning med nasjonale tall være bygd inn i dashboardet.
@@ -133,7 +133,7 @@ Her er noen lenker vi håper kan være nyttige:
 KoSy er i dialog med dødsårsaksregisteret. Det er noen juridiske fallgruver her som vi prøver å avklare - Mye av det vi gjør skjer under hjemmel av smittevernloven mens dødsårsaksregisteret har sin egen hjemmel. 
 
 
-### Hva er dette 'Teams'
+### Hva er dette 'Teams'?
 Vi bruker Microsoft Teams for å gi informasjon, svare på spørsmål og gi kommuneoverleger en mulighet til å dele erfaringer og tips.
 Les om hvordan du får tilgang på [Forutsetning for bruk](Forutsetning-for-bruk). 
 ### Bruk av DHIS2
