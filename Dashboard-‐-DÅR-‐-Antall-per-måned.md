@@ -1,3 +1,1 @@
-**IKKE FERDIG**
-
-Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/lpzK99ZlSfC) viser informasjon om ...
+Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/lpzK99ZlSfC) viser informasjon om antall dødsfall per måned for ti siste år for ulike dødsårsaksgrupper. Se [Dataprodukt- DÅR](https://github.com/folkehelseinstituttet/FIDA/wiki/Dataprodukt-%E2%80%90-D%C3%85R) for mer informasjon.
