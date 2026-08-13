@@ -1,5 +1,3 @@
-**IKKE FERDIG**
-
 # Kilde
 Data kommer fra [Dødsårsaksregisteret](https://www.fhi.no/op/dodsarsaksregisteret/). Kun dødsfall blant bosatte i Norge er inkludert.
 
