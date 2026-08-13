@@ -1,1 +1,1 @@
-Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/DuZsgopNhTt) viser informasjon om antall dødsfall siste 12 måneder fordelt etter dødsårsaksgrupper og årlige rusdødsfall siste 10 år. Se [Dataprodukt - DÅR](Dataprodukt---DÅR) for mer informasjon.
+Dette [dashbordet](https://fida-kol.fhi.no/dhis-web-dashboard/#/DuZsgopNhTt) viser informasjon om antall dødsfall siste 12 måneder fordelt etter dødsårsaksgrupper og årlige rusdødsfall siste 10 år. Se [Dataprodukt - DÅR](Dataprodukt-‐-DÅR) for mer informasjon.
