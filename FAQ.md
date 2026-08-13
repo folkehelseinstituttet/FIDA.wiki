@@ -8,7 +8,7 @@
 - [Hvordan kan jeg se andre kommuner enn min egen?](#user-content-hvordan-kan-jeg-se-andre-kommuner-enn-min-egen)
 - [Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon?](#user-content-hva-om-jeg-er-kommunelege-for-flere-kommuner-er-stedfortreder-eller-skal-i-permisjon)
 - [Hvordan får jeg tilgang på data for landet/fylket?](#user-content-hvordan-får-jeg-tilgang-på-data-for-landetfylket)
-- [Kan jeg få tilgang til bydeler i min bydel?](#user-content-kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
+- [Kan jeg få tilgang til bydeler i min kommune?](#user-content-kan-jeg-få-tilgang-til-bydeler-i-min-bydel)
 - [Når er dataene fra?](#user-content-når-er-dataene-fra)
 - [Hvordan håndteres kommunesammenslåinger og -oppsplittinger?](#user-content-hvordan-håndteres-kommunesammenslåinger-og--oppsplittinger)
 - [Hvordan håndteres Svalbard?](#user-content-hvordan-håndteres-svalbard)
@@ -32,7 +32,7 @@
 Se [FHIs offisielle sider om KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/). Denne dokumentasjonssiden (wiki) og FAQ har noe mer avansert informasjon.
 
 ### Hvordan får jeg tilgang på dataene for kommunen min og hvordan logger jeg på?
-Se beskrivelse på https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/
+Se beskrivelse på [Slik får du tilgang til KoSy](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/).
 
 ### Kan andre enn kommunelegen få tilgang til KoSy?
 Vi blir ofte spurt om f.eks helsesykepleiere som følger opp vaksinering kan få tilgang. Det korte svaret (pr 09.07.26) er nei. Det lange svaret: 
@@ -45,54 +45,52 @@ Juridisk og teknisk behandler vi KoSy som at den inneholder sensitive, indirekte
 
 
 ### Jeg har fått tilgang av kommunen men får ikke logget på
-1. Dersom du ikke får opp brukervilkår ved innlogging, så tyder det på at kommunen ikke har gjort sin del. Se trinn 1 og trinn 2 [her](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/).
-2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Forutsetning-for-bruk) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og email)
+1. Dersom du ikke får opp brukervilkår ved innlogging, så tyder det på at kommunen ikke har gjort sin del. Sjekk at trinn 1 og trinn 2 [her](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/) er gjennomført.
+2. Dersom du har ignorert/ikke sett/godkjent [brukervilkår](Forutsetning-for-bruk) vil du ikke kunne logge på. Sjekk om du har en fane med brukervilkår (der du også oppgir navn og din offisielle e-postadresse).
 
 _Er ikke brukervilkår blitt godkjent vil det ikke hjelpe å trykke på snarveier/lenker til dashboards eller pålogging!_
 
-Dersom du har lukket vinduet med bl.a brukervilkårene i så er det litt ugreit fordi IdPorten mener at du er logget på alt ;-) . Enten prøver du igjen i morgen eller så kan du slette nettleserdata ('cache').  (Se under)
+Dersom du har lukket vinduet med bl.a brukervilkårene, så er det litt ugreit fordi ID-Porten mener at du alt er logget på. Enten prøver du igjen i morgen eller så kan du slette nettleserdata ('cache') forklart under.
 
 #### Slette nettleserdata/cache
-Klikk [her for et bilde](https://github.com/user-attachments/assets/7ce44ff9-0c32-43f3-8325-eaf81f12fd93) av hvordan man sletter cache for Chrome (siste døgn). 
+Klikk [her for et bilde](https://github.com/user-attachments/assets/7ce44ff9-0c32-43f3-8325-eaf81f12fd93) av hvordan man sletter cache for Chrome (siste døgn). Det du må gjøre er:
+1. Klikk på de tre prikkene øverst til høyre i Chrome-nettleseren din.
+1. Velg 'Slett nettlesingsdata'.
+1. I popup-boksen velger du for tidsperioden 'Siste døgn', og sørg for at 'Informasjonskapsler og andre nettstedsdata' er huket av. (Her kan du velge om du vil fjerne bl.a nettleserloggen din også)
+1. Deretter trykker du 'Slett fra denne enheten'.
 
-Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder mange nettlesere - pass gjerne på at du bare tar siste døgn ...
+Her er en mer [generell lenke på engelsk](https://its.uiowa.edu/services/how-clear-cache-and-cookies-your-web-browser) som gjelder flere nettlesere - pass gjerne på at du kun sletter cache for siste døgn.
 
 ### Hvordan kan jeg se andre kommuner enn min egen?
-Se avsnittet "Hvordan kan jeg gi meg selv tilgang til andre kommuner" på [FHI sin KoSy nettside](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/). 
-
-Om ikke det holder er det enda mer informasjon/eksempler på [denne siden](Selvbetjening-‐-Se-tall-fra-andre-kommuner)
+Dette kan du gjøre ved å bruke Kommuneplukkeren, som er en selvbetjeningsportal. Den er beskrevet nærmere under [Selvbetjening - Se tall fra andre kommuner](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Det er også beskrevet i avsnittet "Hvordan kan jeg gi meg selv tilgang til andre kommuner" på [FHI sin KoSy nettside](https://www.fhi.no/hd/kommunens-sykdomsoversikt--kosy/slik-far-du-tilgang-til-kosy/). 
 
 ### Hva om jeg er kommunelege for flere kommuner, er stedfortreder eller skal i permisjon?
-Det raskeste (men ikke beste, se under) er å gi deg selv tilgang ved hjelp av [selvbetjenings-funksjonaliteten](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Dette vil være midlertidig og du må da begrunne hvorfor du har bedt om denne tilgangen (stedfortreder/venter på tilgang fra kommunen). Egentlig bruker du en kommuneleges lovhjemmel til å se andre kommuner.
+Det raskeste (men ikke beste, se under) er å gi deg selv tilgang ved hjelp av [Kommuneplukkeren](Selvbetjening-‐-Se-tall-fra-andre-kommuner). Dette vil være midlertidig og du må da begrunne hvorfor du har bedt om denne tilgangen. Egentlig bruker du en kommuneoverleges lovhjemmel til å se andre kommuner.
 
-Det ryddigst og riktigst er at hver av kommunene gir deg tilgang på samme måte som du fikk tilgang til den første kommunen (altså at du må gjennom flere KS FIKS administratorer). 
-En sideefekt du må være klar over da, er at alle dashboards default vil vise deg samtlige kommuner som har gitt deg tilgang: I noen grafer vil du altså se summen av tilfeller i de kommunene du har ansvar for. 
+Det ryddigste er at hver av kommunene gir deg tilgang på samme måte som du fikk tilgang til den første kommunen (altså KS Fiks-administratorene i hver kommune må gi deg tilgang). 
+En sideeffekt du må være klar over da, er at alle dashboards default vil vise deg samtlige kommuner som har gitt deg tilgang. I noen grafer vil du altså se summen av tilfeller i de kommunene du har ansvar for. 
 
 Dersom du som stedfortreder blir gitt tilgang av kommunen, er det viktig at du minner kommunen på at de må fjerne tilgangen når stedfortreder-perioden er over. Når den du er stedfortreder for har et lengre fravær, skal kommunen fjerne de tilgangene som ikke lenger trengs. 
 
-
 ### Hvordan får jeg tilgang på data for landet/fylket?
-Det er mulig å se data for landet i et dashbord ved å trykke på filter -> organisation unit, og deretter fjerne avhukingen på __User organisation unit__ og huke av på __Nasjonalt sammenlikningsgrunnlag__. Du får da se landet (og kanskje i en fremtidig versjon fylker) ****i stedet**** for kommunen. Dersom du ikke fjerner __User organisation unit__ vil du feilaktig få tall for landet summert med kommunene du har valgt. 
+Det er mulig å se data for landet i et dashbord ved å trykke på Filter -> Organisation unit, og deretter fjerne avhukingen på __User organisation unit__ og huke av på __Nasjonalt sammenlikningsgrunnlag__. Du får da se landet (og kanskje i en fremtidig versjon fylker) *i stedet* for kommunen. Dersom du ikke fjerner __User organisation unit__ vil du feilaktig få tall for landet summert med kommunene du har valgt. 
 
-Dersom man er i et __dashbord for kommunesammenlikning__ trenger/bør man ikke å fjerne avhukingen for "User organisation unit", og vil da få se egen kommune opp mot nasjonale tall. Noen ganger vil sammenligning med nasjonale tall være bygd inn i dashboardet.
+Dersom man er i et __dashbord for kommunesammenlikning__ trenger/bør man ikke fjerne avhukingen for "User organisation unit", og vil da få se egen kommune opp mot nasjonale tall. Noen ganger vil sammenlikning med nasjonale tall være bygd inn i dashboardet.
 
 Man kan dessverre ikke få tilgang på eget fylke uten å ha gitt deg selv tilgang til alle kommuner i hele fylket. 
 [FHI Statistikk](https://statistikk.fhi.no/) har statistikker som er åpne for alle, og de vil som regel ha oppløsning på fylke/land. 
-Under [dataprodukter](Dataprodukt) har vi forsøkt å lage noen snarveier til relevante statistikker på [FHI Statistikk](https://www.fhi.no/hd/statistikkbanker/) for de som ønsker å se fylkesdata.
 
-### Kan jeg få tilgang til bydeler i min bydel?
-Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i løsningen som en 'organization'. Noen dataprodukter er alt brudt opp på bydeler, mens andre kun er det for de største byene. 
+### Kan jeg få tilgang til bydeler i min kommune?
+Datakildene kommer gradvis til å levere bydelsdata: Disse vil da dukke opp i løsningen som en 'Organisation unit'. Noen dataprodukter er alt delt opp på bydeler, mens andre kun er det for de største byene. 
 
 ![image](https://github.com/user-attachments/assets/fbbb029d-f146-4d47-bf77-12ec454a719e)
 
-
-Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo) under
+Dessverre er det i en overgangsperiode inkonsekvens i hvordan registrene leverer data, se [Gamle bydeler i Oslo](#user-content-gamle-bydeler-i-oslo) under.
 
 ### Når er dataene fra?
-Enkleste måte er å se når data er fra er å se på nyeste tidsperiode (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Men det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
+Den enkleste måten å se når data er fra, er å se på nyeste tidsperiode i visualiseringen (se [jeg mistenker at data ikke er oppdatert hvordan kan jeg sjekke](#user-content-jeg-mistenker-at-data-ikke-er-oppdatert-hvordan-kan-jeg-sjekke) under). Det er noen fallgruver her p.g.a den tunge veien fra rapportering til presentasjon. 
 
-DHIS2-tjeneren du bruker laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg 
-grunnet sen rapportering pasientjournal-system/Helfo/laboratoriesystemer.  Se dokumentasjon på dataprodukter for diskusjon om forsinkelser for noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
+DHIS2-tjenesten du bruker, laster data til de ulike [dataproduktene](Dataprodukt) på forskjellige tidspunkter. Dataproduktene har selv forsinkelser hos seg grunnet sen rapportering av pasientjournal-system/Helfo/laboratoriesystemer. Se dokumentasjon på dataprodukter for diskusjon om forsinkelser. For noen av dataproduktene er altså siste periode(r) ikke pålitelig. 
 
 Det kan være opp til 24 timer forsinkelse før data er lastet til de faktisk finnes i statistikkene.
 
