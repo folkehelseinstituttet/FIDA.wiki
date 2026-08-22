@@ -10,6 +10,8 @@ Det finnes to dashbord,
 Data vil ikke vises i DÅR dashboard før du har valgt riktig organisation unit. For å få tilgang til data må følgende gjøres:
 
 1. Åpne et DÅR dashboard i KoSy (nedtrekksmeny til venstre > Velg ‘DÅR’).
+<img style="width: 200px; height: auto;" alt="image" src="https://github.com/user-attachments/assets/4626a71d-11c6-4a88-93f0-1601d9e56606" />
+
 1. Trykk på Filter-nedtrekksmenyen øverst til høyre, og velg ‘Organisation unit’.
 1. I pop-up boksen må du huke av for DÅR-versjonen av din kommune (eks: ‘Drammen (DÅR)’), og velge ‘Confirm’.
 
