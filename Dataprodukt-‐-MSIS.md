@@ -18,7 +18,7 @@ Daglig.
 
 ## MSIS - Luftvei
 ### Dataelements
-- `MSIS-Covid-19`
+- `MSIS-Covid-19` (antall tilfeller 2020-2025 - for nyere data bruk MSISLab-Luftvei-SARS-CoV-2)
 - `MSIS-Kikhoste`
 
 ### Variable
