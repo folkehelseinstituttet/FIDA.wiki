@@ -4,10 +4,7 @@ Nasjonalt vaksinasjonsregister SYSVAK inneholder opplysninger om vaksinasjoner p
 Statistikk fra [SYSVAK](https://statistikk.fhi.no/sysvak/lVZP7gy37LbTSTh0xgF7rg) om vaksinasjon for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
-Data om influensa- og koronavaksinasjon.
-sesonger:
-2024/2025
-2025/2026 kommer
+Data om influensa- og koronavaksinasjon fra og med sesongen 2025/2026 til og med inneværende sesong.
 
  
 Vaksinasjoner mot andre sykdommer vil også komme etter hvert. 
@@ -19,7 +16,7 @@ Henvendelser om Nasjonalt vaksinasjonsregister SYSVAK kan sendes på e-post til:
 ## Anonymitetsvurderinger
 Se [anonymitetsvurderinger](Anonymitetsvurderinger) for generelle momenter. Trenger du hjelp for anonymitetsvurderinger, se 'Kontaktinformasjon' over. 
 
-For data fra SYSVAK er en vanlig problemstilling kombinasjonen av en liten kommune og høy vaksinasjonsdekning. Statistikk fra SYSVAK der antall vaksinerte eller ikke-vaksinerte er under 5, eller nevner er under 10, skal fjernes fra datasettet. Dette gjelder også i tilfeller der det ikke leveres andeler, men der data fra SYSVAK kan sammenstilles med befolkningstall som er offentlig tilgjengelig informasjon. 
+Hvis du ønsker å hente ut data fra KoSy, vær obs på at statistikk fra SYSVAK der antall vaksinerte eller ikke-vaksinerte er under 5, eller nevner er under 10, skal fjernes fra datasettet. Dette gjelder også i tilfeller der det ikke leveres andeler, men der data fra SYSVAK kan sammenstilles med befolkningstall som er offentlig tilgjengelig informasjon. 
 
 
 # Datagrunnlag
@@ -31,7 +28,7 @@ Det leveres data på vaksinasjon mot influensa og korona.
 - Kjønn
 - Tid (uke)
 - Preparat 
-- Årsak til vaksinasjon (**OBS!** Høy usikkerhet)
+- Årsak til vaksinasjon mot influensa og korona (**OBS!** Høy usikkerhet)
 
 For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med preparatnavn. Verken årsak til vaksinasjon eller preparat er obligatorisk i innmeldingen til SYSVAK, så variablene har dårlig kvalitet da de ikke alltid er utfylt. 
 
@@ -44,11 +41,15 @@ For korona oppgis preparat som SYSVAK-kode, mens for influensa oppgis det med pr
 - Ukjent årsak
 
 ## Oppdateringsfrekvens
-Daglig. Inneværende uke blir ikke korrekt før den er fullført.
-Dataoverføring for 2024/2025-sesongen for influensa- og koronavaksinasjoner ble stoppet i uke 24. Dvs. at dataene for influensa og koronavaksinasjon som ligger i KoSY for 2024/2025 ikke er oppdatert siden 2025 - uke 24. Dataene er fortsatt tilgjengelige som normalt. Det er ytterst få vaksinasjoner i månedene juni-september. I tillegg, siden vi kun leverer data for personer som er registrert som "bosatt" i folkeregisteret, ser vi at dekningen for influensa- og koronavaksinasjon daler da det er de eldste i befolkningen som får vaksine, og et visst frafall er å forvente i de eldste aldersgruppene.
+Daglig. Inneværende uke blir ikke komplett før mandag uka etter.
+
 
 ## Avvik fra annen publisert statistikk
-Tallene fra SYSVAK som vises på FHI statistikk og i KoSy og tallene i statusrapporten hentet fra Stat19 vil kunne være ulike. Dette skyldes at SYSVAK berikes med folkeregisteropplysninger fra Persontjenesten/Grunndata, mens Stat19 bruker opplysninger fra siste tilgjengelig versjon av Folkeregisteret hos Folkehelseinstituttet (‘FHIs gamle folkeregister’). Persontjenesten inneholder flere personer registrert som bosatt med fødselsnummer enn ‘FHIs gamle folkeregister’. Når vi kun inkluderer personer som er bosatt og har fødselsnummer (ved beregning av dekning og sammenstilling mot befolkningsgrunnlag), vil derfor vaksinasjonstallene direkte fra SYSVAK være høyere. Begge kildene bruker ‘FHIs gamle folkeregister’ som nevner, så befolkningsgrunnlaget for både SYSVAK og Stat19 er like. Løpende vaksinasjonsstatistikk vil kunne variere fra dag til dag, og må derfor betraktes som et estimat for den faktiske dekningen. 
+Tallene fra SYSVAK som vises på FHI statistikk og i KoSy og tallene i statusrapporten hentet fra Stat19 vil kunne være ulike. 
+* I KoSy vises det som til enhver tid er gjeldende i SYSVAK. Offisiell vaksinasjonsstatistikk, som publiseres årlig på FHI statistikk, er fryst ved en fast dato. 
+* SYSVAK berikes med folkeregisteropplysninger fra Persontjenesten/Grunndata, mens Stat19 bruker opplysninger fra siste tilgjengelige versjon av Folkeregisteret hos Folkehelseinstituttet (‘FHIs gamle folkeregister’). Persontjenesten inneholder flere personer registrert som bosatt med fødselsnummer enn ‘FHIs gamle folkeregister’. Når vi kun inkluderer personer som er bosatt og har fødselsnummer (ved beregning av dekning og sammenstilling mot befolkningsgrunnlag), vil derfor vaksinasjonstallene direkte fra SYSVAK være høyere. Begge kildene bruker ‘FHIs gamle folkeregister’ som nevner, så befolkningsgrunnlaget for både SYSVAK og Stat19 er like. 
+
+Løpende vaksinasjonsstatistikk vil kunne variere fra dag til dag, og må derfor betraktes som et estimat for den faktiske dekningen. 
 
 # Se og
 
