@@ -21,7 +21,7 @@ Kombinerte dashbord med vaksinasjons- og sykdomsoversikt:
 [Koronaoversikt](https://fida-kol.fhi.no/dhis-web-dashboard/#/A9c1vQ6S8Ba). 
 
 ### Dashbord for sesongen 2025/2026:
-[SYSVAK - antall influensa- og koronavaksinasjoner sesongen 2025/2026]https://fida-kol.fhi.no/apps/dashboard#/CGmA2uvOF8A
+[SYSVAK - antall influensa- og koronavaksinasjoner sesongen 2025/2026](https://fida-kol.fhi.no/apps/dashboard#/CGmA2uvOF8A)
 
 ### Vaksinasjoner fordelt på preparat:
 [Influensavaksinasjoner per uke fordelt på preparat](https://fida-kol.fhi.no/dhis-web-data-visualizer/#/iw7P0VmwtOC) og 
